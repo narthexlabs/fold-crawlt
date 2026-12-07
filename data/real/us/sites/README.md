@@ -273,8 +273,6 @@ Diocese directory probe: {'challenge': 73, 'rest-pages': 49, 'html': 41, 'open-r
 
 ## Chunk log
 
-- 2026-12-07T03:19:41+00:00: fetched {}; parsed 0 dioceses
-- 2026-12-07T03:19:49+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
 - 2026-12-07T03:20:02+00:00: fetched {}; parsed 0 dioceses
 - 2026-12-07T03:20:09+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
 - 2026-12-07T14:59:43+00:00: fetched {}; parsed 0 dioceses
@@ -288,3 +286,5 @@ Diocese directory probe: {'challenge': 73, 'rest-pages': 49, 'html': 41, 'open-r
 - 2026-12-07T15:01:01+00:00: fetched {}; parsed 0 dioceses
 - 2026-12-07T15:01:06+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
 - 2026-12-07T15:01:20+00:00: fetched {}; parsed 0 dioceses
+- 2026-12-07T15:01:25+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
+- 2026-12-07T15:01:46+00:00: fetched {}; parsed 0 dioceses
