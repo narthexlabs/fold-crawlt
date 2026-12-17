@@ -287,4 +287,4 @@ Diocese directory probe: {'challenge': 73, 'rest-pages': 49, 'html': 41, 'open-r
 - 2026-12-17T18:56:38+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
 - 2026-12-17T18:57:46+00:00: fetched {}; parsed 0 dioceses
 - 2026-12-17T18:57:50+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
-- 2026-12-17T18:58:01+00:00: fetched {}; parsed 0 dioceses
+- 2026-12-17T18:58:08+00:00: fetched {}; parsed 0 dioceses
