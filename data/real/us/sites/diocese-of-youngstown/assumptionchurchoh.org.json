@@ -35,6 +35,12 @@
    "class": "ok"
   },
   {
+   "category": "mass_times",
+   "url": "https://www.assumptionchurchoh.org/im-new-here",
+   "status": 200,
+   "class": "ok"
+  },
+  {
    "category": "ministries",
    "url": "https://www.assumptionchurchoh.org/faith-",
    "status": 200,
@@ -42,13 +48,19 @@
   },
   {
    "category": "bulletin",
-   "url": "https://www.assumptionchurchoh.org/publications",
+   "url": "https://www.assumptionchurchoh.org/bulletin",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "calendar",
-   "url": "https://www.assumptionchurchoh.org/events",
+   "url": "https://www.assumptionchurchoh.org/calendar",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "contact",
+   "url": "https://www.assumptionchurchoh.org/contact-us",
    "status": 200,
    "class": "ok"
   }
@@ -78,7 +90,26 @@
    "confidence": "medium"
   }
  ],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "assumptionchurchoh.org:ics:85a2a69a",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": null,
+   "page_url": "https://www.assumptionchurchoh.org/calendar",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (website-builder widget)",
+   "url_withheld": "calendar id is an e-mail address; not stored",
+   "feed_key": "85a2a69a46b6",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:00:30+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "facebook": [
@@ -86,11 +117,11 @@
   ]
  },
  "bulletin": {
-  "url": "https://container.parishesonline.com/bulletins/14/1499/20261101B.pdf",
-  "date": "2026-11-01",
-  "kind": "lpi_pdf",
-  "text": "",
-  "source_url": "https://www.assumptionchurchoh.org/publications"
+  "url": "https://www.4lpi.com/weconnect-sponsorship-advertising-form",
+  "date": null,
+  "kind": "lpi",
+  "text": "Visit Website",
+  "source_url": "https://www.assumptionchurchoh.org/"
  },
  "schedule_rows": [
   {
@@ -100,7 +131,7 @@
    "language": null,
    "raw": "Mass Schedule:: Saturday at 4:30",
    "source_url": "https://www.assumptionchurchoh.org/",
-   "fetched_at": "2026-11-01T02:09:39+00:00",
+   "fetched_at": "2026-12-22T09:58:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -113,7 +144,7 @@
    "language": null,
    "raw": "Mass Schedule:: Sunday at 9:00",
    "source_url": "https://www.assumptionchurchoh.org/",
-   "fetched_at": "2026-11-01T02:09:39+00:00",
+   "fetched_at": "2026-12-22T09:58:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -126,7 +157,7 @@
    "language": null,
    "raw": "CONFESSIONS: Saturdays: 3:00-4:00pm",
    "source_url": "https://www.assumptionchurchoh.org/",
-   "fetched_at": "2026-11-01T02:09:39+00:00",
+   "fetched_at": "2026-12-22T09:58:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -139,7 +170,7 @@
    "language": null,
    "raw": "Adoration Times: Friday 1:00 to 6:00pm",
    "source_url": "https://www.assumptionchurchoh.org/",
-   "fetched_at": "2026-11-01T02:09:39+00:00",
+   "fetched_at": "2026-12-22T09:58:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -152,7 +183,7 @@
    "language": null,
    "raw": "Mass Schedule:: Tuesday, Wednesday, & Thursday at 8:30 am",
    "source_url": "https://www.assumptionchurchoh.org/",
-   "fetched_at": "2026-11-01T02:09:39+00:00",
+   "fetched_at": "2026-12-22T09:58:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -160,7 +191,7 @@
   }
  ],
  "source_url": "https://www.assumptionchurchoh.org/",
- "fetched_at": "2026-11-01T02:10:19+00:00",
+ "fetched_at": "2026-12-22T09:58:27+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -181,8 +212,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -206,5 +237,14 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:58:27+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 5,
+  "rows_confirmed": 5,
+  "rows_new_held": 4,
+  "held_because": "christmas"
  }
 }
