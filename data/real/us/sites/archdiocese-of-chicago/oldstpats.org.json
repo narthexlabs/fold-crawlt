@@ -598,20 +598,14 @@
  ],
  "calendar_feeds": [
   {
-   "feed_id": "oldstpats.org:ics:51a19e0a",
-   "type": "ics",
+   "feed_id": "oldstpats.org:ccb_page:2d742a20",
+   "type": "ccb_page",
    "platform": "CCB / Pushpay ChMS",
-   "url": "https://osp.ccbchurch.com/w_calendar_sub.ics",
+   "url": "https://osp.ccbchurch.com/goto/events/public",
    "page_url": "https://www.oldstpats.org/events.html",
    "label": null,
-   "status": "active",
-   "note": "CCB public calendar iCal",
-   "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:27:19+00:00",
-    "events_in_window": 0,
-    "kept": 0
-   }
+   "status": "blocked",
+   "note": "CCB public events page: HTTP robots_disallowed"
   }
  ],
  "events": [],
@@ -681,7 +675,7 @@
    "language": null,
    "raw": "Sunday Mass at Old St. Patrick’s: 7 AM",
    "source_url": "https://www.oldstpats.org/mass-schedule.html",
-   "fetched_at": "2026-11-01T07:27:59+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -694,7 +688,7 @@
    "language": null,
    "raw": "Sunday Mass at Old St. Patrick’s: 9 AM (Livestream) & 11 AM",
    "source_url": "https://www.oldstpats.org/mass-schedule.html",
-   "fetched_at": "2026-11-01T07:27:59+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -707,7 +701,7 @@
    "language": null,
    "raw": "Sunday Mass at Old St. Patrick’s: 9 AM (Livestream) & 11 AM",
    "source_url": "https://www.oldstpats.org/mass-schedule.html",
-   "fetched_at": "2026-11-01T07:27:59+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -720,7 +714,7 @@
    "language": null,
    "raw": "Sunday Mass at Old St. Patrick’s: 5 PM",
    "source_url": "https://www.oldstpats.org/mass-schedule.html",
-   "fetched_at": "2026-11-01T07:27:59+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -733,7 +727,7 @@
    "language": null,
    "raw": "Sunday Mass at Old St. Patrick’s: 8 PM",
    "source_url": "https://www.oldstpats.org/mass-schedule.html",
-   "fetched_at": "2026-11-01T07:27:59+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -850,7 +844,7 @@
    "language": null,
    "raw": "Reconciliation ~ Wednesdays at 11:30 am, or upon request.",
    "source_url": "https://www.oldstpats.org/mass-schedule.html",
-   "fetched_at": "2026-11-01T07:27:59+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -858,7 +852,7 @@
   }
  ],
  "source_url": "https://www.oldstpats.org/",
- "fetched_at": "2026-11-01T07:28:18+00:00",
+ "fetched_at": "2026-12-22T09:48:07+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -917,14 +911,27 @@
   "unmatched": 5
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:47:55+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 14,
+  "rows_confirmed": 6,
+  "rows_new_held": 6,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 8
  },
  "office_contact": {
   "email": "info@oldstpats.org",
@@ -938,8 +945,5 @@
   },
   "fetched_at": "2026-11-01T07:28:18+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

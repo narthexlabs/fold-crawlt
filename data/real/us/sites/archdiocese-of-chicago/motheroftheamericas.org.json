@@ -21,26 +21,26 @@
   "Chicago"
  ],
  "home_url": "https://www.motheroftheamericas.org/",
- "final_url": "https://www.motheroftheamericas.org/",
+ "final_url": "https://www.tepeyacchicago.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
  "robots_note": "ok",
  "pages": [
   {
    "category": "home",
-   "url": "https://www.motheroftheamericas.org/",
+   "url": "https://www.tepeyacchicago.org/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "mass_times",
-   "url": "https://www.motheroftheamericas.org/horarios-de-ofiicina.html",
+   "url": "https://www.tepeyacchicago.org/horarios-de-ofiicina.html",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "mass_times",
-   "url": "https://www.motheroftheamericas.org/sacramentos.html",
+   "url": "https://www.tepeyacchicago.org/sacramentos.html",
    "status": 200,
    "class": "ok"
   },
@@ -58,19 +58,19 @@
   },
   {
    "category": "calendar",
-   "url": "https://www.motheroftheamericas.org/calendario.html",
+   "url": "https://www.tepeyacchicago.org/calendario.html",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "calendar",
-   "url": "https://www.motheroftheamericas.org/eventos-especiales.html",
+   "url": "https://www.tepeyacchicago.org/eventos-especiales.html",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "confession",
-   "url": "https://www.motheroftheamericas.org/sacraments.html",
+   "url": "https://www.tepeyacchicago.org/sacraments.html",
    "status": 200,
    "class": "ok"
   }
@@ -318,14 +318,14 @@
    "type": "ics",
    "platform": "Google Calendar",
    "url": "https://calendar.google.com/calendar/ical/02303f9a6785e2edb8ac1e6d14c67a1f6cf2f50400ec7b307b7bd1d8aa32418f%40group.calendar.google.com/public/basic.ics",
-   "page_url": "https://www.motheroftheamericas.org/calendario.html",
+   "page_url": "https://www.tepeyacchicago.org/calendario.html",
    "label": null,
    "status": "active",
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/Chicago",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:27:04+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:49:37+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -349,8 +349,8 @@
    "time": "06:00-07:00",
    "language": null,
    "raw": "Confession Schedule Every Tuesday from 6:00 to 7:00, Saturdays from 4:00 to 5:00, and between Masses on Sundays when a priest is available.",
-   "source_url": "https://www.motheroftheamericas.org/sacraments.html",
-   "fetched_at": "2026-11-02T04:41:35+00:00",
+   "source_url": "https://www.tepeyacchicago.org/sacraments.html",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -362,8 +362,8 @@
    "time": "16:00-17:00",
    "language": null,
    "raw": "Confession Schedule Every Tuesday from 6:00 to 7:00, Saturdays from 4:00 to 5:00, and between Masses on Sundays when a priest is available.",
-   "source_url": "https://www.motheroftheamericas.org/sacraments.html",
-   "fetched_at": "2026-11-02T04:41:35+00:00",
+   "source_url": "https://www.tepeyacchicago.org/sacraments.html",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -371,7 +371,7 @@
   }
  ],
  "source_url": "https://www.motheroftheamericas.org/",
- "fetched_at": "2026-11-01T07:28:04+00:00",
+ "fetched_at": "2026-12-22T09:48:02+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -409,14 +409,24 @@
   "unmatched": 2
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:47:55+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 2,
+  "rows_confirmed": 2
  },
  "office_contact": {
   "email": null,
@@ -429,8 +439,5 @@
   },
   "fetched_at": "2026-11-01T07:27:53+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

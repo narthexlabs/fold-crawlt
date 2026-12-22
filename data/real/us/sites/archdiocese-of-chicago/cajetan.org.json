@@ -86,6 +86,12 @@
    "url": "https://www.cajetan.org/contact-us",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.cajetan.org/im-new-here",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -339,8 +345,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "a087bd2889a1",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:26:16+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:49:09+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -367,7 +373,7 @@
    "language": null,
    "raw": "Mass Times: Saturday - 4:00 p.m.",
    "source_url": "https://www.cajetan.org/",
-   "fetched_at": "2026-11-01T07:27:52+00:00",
+   "fetched_at": "2026-12-22T09:48:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -380,7 +386,7 @@
    "language": null,
    "raw": "Mass Times: Sunday - 9:00 & 11:00 a.m.",
    "source_url": "https://www.cajetan.org/",
-   "fetched_at": "2026-11-01T07:27:52+00:00",
+   "fetched_at": "2026-12-22T09:48:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -393,7 +399,7 @@
    "language": null,
    "raw": "Mass Times: Sunday - 9:00 & 11:00 a.m.",
    "source_url": "https://www.cajetan.org/",
-   "fetched_at": "2026-11-01T07:27:52+00:00",
+   "fetched_at": "2026-12-22T09:48:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -406,7 +412,7 @@
    "language": null,
    "raw": "Mass Times: 8:30 a.m., Monday, Tuesday, Thursday",
    "source_url": "https://www.cajetan.org/",
-   "fetched_at": "2026-11-01T07:27:52+00:00",
+   "fetched_at": "2026-12-22T09:48:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -420,7 +426,7 @@
    "language": null,
    "raw": "Mass Times: 8:30 a.m., Monday, Tuesday, Thursday",
    "source_url": "https://www.cajetan.org/",
-   "fetched_at": "2026-11-01T07:27:52+00:00",
+   "fetched_at": "2026-12-22T09:48:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -436,7 +442,7 @@
    "language": null,
    "raw": "Mass Times: 8:30 a.m., Monday, Tuesday, Thursday",
    "source_url": "https://www.cajetan.org/",
-   "fetched_at": "2026-11-01T07:27:52+00:00",
+   "fetched_at": "2026-12-22T09:48:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -452,7 +458,7 @@
    "language": null,
    "raw": "Mass Times: 8:15 a.m., Monday, Wednesday, Friday",
    "source_url": "https://www.cajetan.org/",
-   "fetched_at": "2026-11-01T07:27:52+00:00",
+   "fetched_at": "2026-12-22T09:48:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -466,7 +472,7 @@
    "language": null,
    "raw": "Mass Times: 8:15 a.m., Monday, Wednesday, Friday",
    "source_url": "https://www.cajetan.org/",
-   "fetched_at": "2026-11-01T07:27:52+00:00",
+   "fetched_at": "2026-12-22T09:48:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -482,7 +488,7 @@
    "language": null,
    "raw": "Mass Times: 8:15 a.m., Monday, Wednesday, Friday",
    "source_url": "https://www.cajetan.org/",
-   "fetched_at": "2026-11-01T07:27:52+00:00",
+   "fetched_at": "2026-12-22T09:48:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -498,7 +504,7 @@
    "language": null,
    "raw": "Reconciliation: Saturday, 3:00 p.m. to 3:30 p.m.",
    "source_url": "https://www.cajetan.org/",
-   "fetched_at": "2026-11-01T07:27:52+00:00",
+   "fetched_at": "2026-12-22T09:48:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -506,7 +512,7 @@
   }
  ],
  "source_url": "https://www.cajetan.org/",
- "fetched_at": "2026-11-01T07:28:10+00:00",
+ "fetched_at": "2026-12-22T09:48:06+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -554,14 +560,24 @@
   "noise": 3
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:47:59+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 10,
+  "rows_confirmed": 10
  },
  "office_contact": {
   "email": null,
@@ -574,8 +590,5 @@
   },
   "fetched_at": "2026-11-01T07:28:09+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

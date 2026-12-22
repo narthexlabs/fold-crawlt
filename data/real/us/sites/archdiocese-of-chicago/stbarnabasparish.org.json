@@ -74,6 +74,18 @@
    "url": "https://www.stbarnabasparish.org/apps/pages/index.jsp?uREC_ID=1250312&type=d&pREC_ID=1475680",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.stbarnabasparish.org/apps/pages/index.jsp?uREC_ID=1250312&type=d&pREC_ID=2783420",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://www.stbarnabasparish.org/apps/pages/index.jsp?uREC_ID=4487352&type=d&pREC_ID=2782106&tota11y=true",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -160,6 +172,16 @@
   }
  ],
  "calendar_feeds": [
+  {
+   "feed_id": "stbarnabasparish.org:mce_page:16e2198e",
+   "type": "mce_page",
+   "platform": "MyChurchEvents",
+   "url": "https://www.mychurchevents.com/calendar/74107100",
+   "page_url": "https://www.stbarnabasparish.org/",
+   "label": null,
+   "status": "blocked",
+   "note": "MyChurchEvents public calendar: HTTP robots_disallowed"
+  },
   {
    "feed_id": "stbarnabasparish.org:mce_json:4938469d",
    "type": "mce_json",
@@ -2689,7 +2711,7 @@
    "language": null,
    "raw": "Please note Thursday 8:45 am is School Mass - all are welcome.",
    "source_url": "https://www.stbarnabasparish.org/",
-   "fetched_at": "2026-11-01T07:27:55+00:00",
+   "fetched_at": "2026-12-22T09:47:59+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -2702,7 +2724,7 @@
    "language": null,
    "raw": "Confessions Saturday 3-4 pm",
    "source_url": "https://www.stbarnabasparish.org/",
-   "fetched_at": "2026-11-01T07:27:55+00:00",
+   "fetched_at": "2026-12-22T09:47:59+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -2710,7 +2732,7 @@
   }
  ],
  "source_url": "https://stbarnabasparish.org/",
- "fetched_at": "2026-11-01T07:28:22+00:00",
+ "fetched_at": "2026-12-22T09:48:23+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -2749,20 +2771,17 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
-  "in_window": 370,
-  "kept_after_privacy": 282,
-  "stored": 191,
-  "liturgy_and_confession_instances_total": 121,
-  "excluded_by_reason": {
-   "private_booking": 62,
-   "names_person_shared_screen": 14,
-   "funeral_memorial": 6,
-   "baptism_individual": 4,
-   "wedding_quince": 1
-  }
+  "in_window": 0,
+  "kept_after_privacy": 0,
+  "stored": 0,
+  "liturgy_and_confession_instances_total": 0,
+  "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
  },
  "calendar_schedule_rows": [
   {
@@ -2794,6 +2813,13 @@
    "weeks_seen": 3
   }
  ],
+ "refresh": {
+  "at": "2026-12-22T09:47:57+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 2,
+  "rows_confirmed": 2
+ },
  "office_contact": {
   "email": null,
   "phone": "(773) 779-1166",
@@ -2805,8 +2831,5 @@
   },
   "fetched_at": "2026-11-01T07:27:55+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

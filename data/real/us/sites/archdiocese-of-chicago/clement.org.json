@@ -395,20 +395,14 @@
  ],
  "calendar_feeds": [
   {
-   "feed_id": "clement.org:ics:95d0ce04",
-   "type": "ics",
+   "feed_id": "clement.org:ccb_page:4914b245",
+   "type": "ccb_page",
    "platform": "CCB / Pushpay ChMS",
-   "url": "https://saintclement.ccbchurch.com/w_calendar_sub.ics",
+   "url": "https://saintclement.ccbchurch.com/goto/events/public",
    "page_url": "https://www.clement.org/",
    "label": null,
-   "status": "active",
-   "note": "CCB public calendar iCal",
-   "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:26:27+00:00",
-    "events_in_window": 0,
-    "kept": 0
-   }
+   "status": "blocked",
+   "note": "CCB public events page: HTTP robots_disallowed"
   }
  ],
  "events": [],
@@ -451,7 +445,7 @@
    "language": null,
    "raw": "Eucharistic Adoration: Thursdays from 6:30 p.m. - 7:30 p.m.",
    "source_url": "https://www.clement.org/worship-and-pray",
-   "fetched_at": "2026-11-01T07:27:56+00:00",
+   "fetched_at": "2026-12-22T09:47:57+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -463,8 +457,8 @@
    "time": "18:00",
    "language": null,
    "raw": "Eucharistic Adoration: Adoremus - monthly following 6 p.m. Mass",
-   "source_url": "https://www.clement.org/worship-and-pray",
-   "fetched_at": "2026-11-01T07:27:56+00:00",
+   "source_url": "https://www.clement.org/resources/sacraments-prayergroups",
+   "fetched_at": "2026-12-22T09:47:58+00:00",
    "needs_review": true,
    "review_reason": "relative_time",
    "confidence": "low",
@@ -480,7 +474,7 @@
    "language": null,
    "raw": "Tuesdays: Immediately following 8:30 a.m. Mass. Please arrive no later than 9:00 a.m.",
    "source_url": "https://www.clement.org/worship-and-pray",
-   "fetched_at": "2026-11-01T07:27:56+00:00",
+   "fetched_at": "2026-12-22T09:47:57+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -493,7 +487,7 @@
    "language": null,
    "raw": "Reconciliation: Thursdays: 6:30 - 7:30 p.m.",
    "source_url": "https://www.clement.org/worship-and-pray",
-   "fetched_at": "2026-11-01T07:27:56+00:00",
+   "fetched_at": "2026-12-22T09:47:57+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -506,7 +500,7 @@
    "language": null,
    "raw": "Reconciliation: Saturdays: 4 - 4:45 p.m.",
    "source_url": "https://www.clement.org/worship-and-pray",
-   "fetched_at": "2026-11-01T07:27:56+00:00",
+   "fetched_at": "2026-12-22T09:47:57+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -519,7 +513,7 @@
    "language": null,
    "raw": "Mass: Tuesdays, 6:30 a.m., in the Chapel",
    "source_url": "https://www.clement.org/resources/sacraments-prayergroups",
-   "fetched_at": "2026-11-01T07:27:58+00:00",
+   "fetched_at": "2026-12-22T09:47:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -532,7 +526,7 @@
    "language": null,
    "raw": "Mass: Fridays, 8:30 a.m., in 2E",
    "source_url": "https://www.clement.org/resources/sacraments-prayergroups",
-   "fetched_at": "2026-11-01T07:27:58+00:00",
+   "fetched_at": "2026-12-22T09:47:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -545,13 +539,13 @@
    "language": null,
    "raw": "NEXT: Sunday, November 8 at 7:00 p.m.",
    "source_url": "https://www.clement.org/worship-and-pray",
-   "fetched_at": "2026-11-01T07:27:56+00:00",
+   "fetched_at": "2026-12-22T09:47:57+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   }
  ],
  "source_url": "https://www.clement.org/",
- "fetched_at": "2026-11-01T07:28:08+00:00",
+ "fetched_at": "2026-12-22T09:47:59+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -599,14 +593,29 @@
   "schedule": 1
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "social_shared_links_removed": [
+  "https://www.facebook.com/2008"
+ ],
+ "refresh": {
+  "at": "2026-12-22T09:47:55+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 8,
+  "rows_confirmed": 8,
+  "rows_new_held": 10,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": null,
@@ -619,11 +628,5 @@
   },
   "fetched_at": "2026-11-01T07:27:51+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
- },
- "social_shared_links_removed": [
-  "https://www.facebook.com/2008"
- ]
+ }
 }

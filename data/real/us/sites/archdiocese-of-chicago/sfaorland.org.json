@@ -89,6 +89,12 @@
    "url": "https://www.sfaorland.org/contact.html",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.sfaorland.org/christmas-mass-times.html",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -584,8 +590,8 @@
    "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=sfaorland&jsenabled=0",
    "page_url": "https://www.sfaorland.org/",
    "label": null,
-   "status": "no_public_feed",
-   "note": "CalendarWiz calendar: no feed link found"
+   "status": "blocked",
+   "note": "CalendarWiz calendar: HTTP robots_disallowed"
   }
  ],
  "events": [],
@@ -623,7 +629,7 @@
    "language": null,
    "raw": "Regular Mass Schedule: Monday - Friday 8:30 AM",
    "source_url": "https://www.sfaorland.org/",
-   "fetched_at": "2026-11-01T07:27:54+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -637,7 +643,7 @@
    "language": null,
    "raw": "Regular Mass Schedule: Monday - Friday 8:30 AM",
    "source_url": "https://www.sfaorland.org/",
-   "fetched_at": "2026-11-01T07:27:54+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -653,7 +659,7 @@
    "language": null,
    "raw": "Regular Mass Schedule: Monday - Friday 8:30 AM",
    "source_url": "https://www.sfaorland.org/",
-   "fetched_at": "2026-11-01T07:27:54+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -669,7 +675,7 @@
    "language": null,
    "raw": "Regular Mass Schedule: Monday - Friday 8:30 AM",
    "source_url": "https://www.sfaorland.org/",
-   "fetched_at": "2026-11-01T07:27:54+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -685,7 +691,7 @@
    "language": null,
    "raw": "Regular Mass Schedule: Monday - Friday 8:30 AM",
    "source_url": "https://www.sfaorland.org/",
-   "fetched_at": "2026-11-01T07:27:54+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -701,7 +707,7 @@
    "language": null,
    "raw": "Saturday Vigil: 5:00 PM",
    "source_url": "https://www.sfaorland.org/",
-   "fetched_at": "2026-11-01T07:27:54+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -714,7 +720,7 @@
    "language": null,
    "raw": "Regular Mass Schedule: Sunday: 8:00 AM, 10:00 AM, 12:00 PM",
    "source_url": "https://www.sfaorland.org/",
-   "fetched_at": "2026-11-01T07:27:54+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -727,7 +733,7 @@
    "language": null,
    "raw": "Regular Mass Schedule: Sunday: 8:00 AM, 10:00 AM, 12:00 PM",
    "source_url": "https://www.sfaorland.org/",
-   "fetched_at": "2026-11-01T07:27:54+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -740,7 +746,7 @@
    "language": null,
    "raw": "Regular Mass Schedule: Sunday: 8:00 AM, 10:00 AM, 12:00 PM",
    "source_url": "https://www.sfaorland.org/",
-   "fetched_at": "2026-11-01T07:27:54+00:00",
+   "fetched_at": "2026-12-22T09:48:02+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -753,7 +759,7 @@
    "language": null,
    "raw": "Reconciliation: Saturday: 8:30 am",
    "source_url": "https://www.sfaorland.org/schedule.html",
-   "fetched_at": "2026-11-01T07:27:56+00:00",
+   "fetched_at": "2026-12-22T09:48:03+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -761,7 +767,7 @@
   }
  ],
  "source_url": "https://www.sfaorland.org/",
- "fetched_at": "2026-11-01T07:28:12+00:00",
+ "fetched_at": "2026-12-22T09:48:07+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -806,14 +812,24 @@
   "sentence": 1
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:48:00+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 10,
+  "rows_confirmed": 10
  },
  "office_contact": {
   "email": "parishoffice@sfaorland.org",
@@ -827,8 +843,5 @@
   },
   "fetched_at": "2026-11-01T07:28:12+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
