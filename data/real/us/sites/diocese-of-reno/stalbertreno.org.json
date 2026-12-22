@@ -298,8 +298,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "feca5218ad06",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-05T06:31:28+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:10:06+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -327,7 +327,7 @@
    "language": null,
    "raw": "Penance Schedule:: Wednesdays from 5:00—5:45 PM",
    "source_url": "https://www.stalbertreno.org/penance",
-   "fetched_at": "2026-11-01T07:20:05+00:00",
+   "fetched_at": "2026-12-22T10:06:24+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -340,7 +340,7 @@
    "language": null,
    "raw": "Penance Schedule:: Saturdays from 2:30—3:45 PM",
    "source_url": "https://www.stalbertreno.org/penance",
-   "fetched_at": "2026-11-01T07:20:05+00:00",
+   "fetched_at": "2026-12-22T10:06:24+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -353,7 +353,7 @@
    "language": null,
    "raw": "Albert the Great opens its doors for Adoration every Wednesday from 11 am to 8 pm.",
    "source_url": "https://www.stalbertreno.org/eucharistic-adoration",
-   "fetched_at": "2026-11-01T07:20:06+00:00",
+   "fetched_at": "2026-12-22T10:06:25+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -361,7 +361,7 @@
   }
  ],
  "source_url": "https://www.stalbertreno.org/",
- "fetched_at": "2026-11-01T07:20:13+00:00",
+ "fetched_at": "2026-12-22T10:06:27+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -401,14 +401,24 @@
   "label_not_group": 1
  },
  "event_counts": {
-  "window_start": "2026-11-05",
-  "window_end_exclusive": "2027-02-03",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:06:22+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 3,
+  "rows_confirmed": 3
  },
  "office_contact": {
   "email": "office@stalbertreno.org",
@@ -422,8 +432,5 @@
   },
   "fetched_at": "2026-11-01T07:20:12+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
