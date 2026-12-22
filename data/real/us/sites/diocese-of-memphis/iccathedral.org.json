@@ -18,7 +18,7 @@
  "final_url": "https://iccathedral.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "timeout",
+ "robots_note": "ok",
  "pages": [
   {
    "category": "home",
@@ -35,6 +35,12 @@
   {
    "category": "mass_times",
    "url": "https://iccathedral.org/facility-schedule/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://iccathedral.org/sacraments/",
    "status": 200,
    "class": "ok"
   },
@@ -69,10 +75,10 @@
    "class": "ok"
   },
   {
-   "category": "confession",
-   "url": "https://iccathedral.org/sacraments/",
-   "status": 200,
-   "class": "ok"
+   "category": "adoration",
+   "url": "https://iccathedral.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -178,7 +184,7 @@
    "language": null,
    "raw": "The Sacrament of Reconciliation is currently available on Saturday from 3:30–4:30 pm and on Sundays from 9:30–9:50 am and 11:30–11:50 am.",
    "source_url": "https://iccathedral.org/sacraments/",
-   "fetched_at": "2026-11-02T04:41:49+00:00",
+   "fetched_at": "2026-12-22T09:51:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -192,7 +198,7 @@
    "language": null,
    "raw": "The Sacrament of Reconciliation is currently available on Saturday from 3:30–4:30 pm and on Sundays from 9:30–9:50 am and 11:30–11:50 am.",
    "source_url": "https://iccathedral.org/sacraments/",
-   "fetched_at": "2026-11-02T04:41:49+00:00",
+   "fetched_at": "2026-12-22T09:51:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -206,7 +212,7 @@
    "language": null,
    "raw": "The Sacrament of Reconciliation is currently available on Saturday from 3:30–4:30 pm and on Sundays from 9:30–9:50 am and 11:30–11:50 am.",
    "source_url": "https://iccathedral.org/sacraments/",
-   "fetched_at": "2026-11-02T04:41:49+00:00",
+   "fetched_at": "2026-12-22T09:51:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -215,7 +221,7 @@
   }
  ],
  "source_url": "https://iccathedral.org/",
- "fetched_at": "2026-11-01T01:20:40+00:00",
+ "fetched_at": "2026-12-22T09:51:23+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -238,8 +244,8 @@
   "unmatched": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -264,5 +270,12 @@
   ],
   "rows_added": 3,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:51:23+00:00",
+  "status": "ok",
+  "pages_read": 9,
+  "rows_before": 3,
+  "rows_confirmed": 3
  }
 }
