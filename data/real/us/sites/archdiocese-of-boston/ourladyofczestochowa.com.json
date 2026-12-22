@@ -23,16 +23,40 @@
   "Massachusetts"
  ],
  "home_url": "http://ourladyofczestochowa.com/",
- "final_url": "https://www.ourladyofczestochowa.com/",
+ "final_url": "https://ourladyofczestochowa.com/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
  "robots_note": "ok",
  "pages": [
   {
    "category": "home",
-   "url": "https://www.ourladyofczestochowa.com/",
+   "url": "https://ourladyofczestochowa.com/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.ourladyofczestochowa.com/porzadek-nabozenstw/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://ourladyofczestochowa.com/porzadek-nabozenstw/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://ourladyofczestochowa.com/reconciliation/",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "adoration",
+   "url": "https://ourladyofczestochowa.com/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -45,17 +69,33 @@
  "groups": [],
  "calendar_feeds": [
   {
-   "feed_id": "ourladyofczestochowa.com:tribe_rest:421fe651",
+   "feed_id": "ourladyofczestochowa.com:tribe_rest:1ebc841d",
    "type": "tribe_rest",
    "platform": "The Events Calendar (WordPress)",
-   "url": "https://www.ourladyofczestochowa.com/wp-json/tribe/events/v1/events",
-   "page_url": "https://www.ourladyofczestochowa.com/",
+   "url": "https://ourladyofczestochowa.com/wp-json/tribe/events/v1/events",
+   "page_url": "https://ourladyofczestochowa.com/",
    "label": null,
    "status": "active",
    "note": "The Events Calendar (WordPress) REST API",
    "last_fetch": {
     "status": 200,
-    "fetched_at": "2026-11-01T03:39:42+00:00",
+    "fetched_at": "2026-12-22T09:53:05+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  },
+  {
+   "feed_id": "ourladyofczestochowa.com:tribe_rest:421fe651",
+   "type": "tribe_rest",
+   "platform": "The Events Calendar (WordPress)",
+   "url": "https://www.ourladyofczestochowa.com/wp-json/tribe/events/v1/events",
+   "page_url": "https://www.ourladyofczestochowa.com/porzadek-nabozenstw/",
+   "label": null,
+   "status": "active",
+   "note": "The Events Calendar (WordPress) REST API",
+   "last_fetch": {
+    "status": 200,
+    "fetched_at": "2026-12-22T09:53:06+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -76,7 +116,7 @@
  },
  "schedule_rows": [],
  "source_url": "http://ourladyofczestochowa.com/",
- "fetched_at": "2026-11-01T02:17:35+00:00",
+ "fetched_at": "2026-12-22T09:50:04+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -97,8 +137,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -120,5 +160,14 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:50:04+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 3,
+  "held_because": "christmas"
  }
 }
