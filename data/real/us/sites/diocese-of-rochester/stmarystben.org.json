@@ -79,6 +79,12 @@
    "url": "https://www.stmarystben.org",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.stmarystben.org/our-cemeteries/funerals/",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -142,8 +148,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "5d9746c56816",
    "last_fetch": {
-    "status": 404,
-    "fetched_at": "2026-11-02T23:32:28+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:09:31+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -163,7 +169,7 @@
   "url": "https://parishesonline.com/organization/st-marys-on-the-lake-st-benedicts",
   "date": null,
   "kind": "lpi",
-  "text": "Visit",
+  "text": "This Week’s Bulletin",
   "source_url": "https://www.stmarystben.org/"
  },
  "schedule_rows": [
@@ -174,7 +180,7 @@
    "language": null,
    "raw": "Mass Times: 5:00 pm Saturday",
    "source_url": "https://www.stmarystben.org/",
-   "fetched_at": "2026-11-01T17:21:51+00:00",
+   "fetched_at": "2026-12-22T10:06:54+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -187,7 +193,7 @@
    "language": null,
    "raw": "[St. Benedict] Mass Times: 8:00 am and 10:00 am Sunday",
    "source_url": "https://www.stmarystben.org/",
-   "fetched_at": "2026-11-01T17:21:51+00:00",
+   "fetched_at": "2026-12-22T10:06:54+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -201,7 +207,7 @@
    "language": null,
    "raw": "[St. Benedict] Mass Times: 8:00 am and 10:00 am Sunday",
    "source_url": "https://www.stmarystben.org/",
-   "fetched_at": "2026-11-01T17:21:51+00:00",
+   "fetched_at": "2026-12-22T10:06:54+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -210,7 +216,7 @@
   }
  ],
  "source_url": "https://www.stmarystben.org/",
- "fetched_at": "2026-11-01T17:22:03+00:00",
+ "fetched_at": "2026-12-22T10:07:00+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -255,14 +261,26 @@
   "label_not_group": 1
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:06:52+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 3,
+  "rows_confirmed": 3,
+  "rows_new_held": 8,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": null,
@@ -275,8 +293,5 @@
   },
   "fetched_at": "2026-11-01T17:22:03+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
