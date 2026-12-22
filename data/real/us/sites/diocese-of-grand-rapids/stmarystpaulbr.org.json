@@ -20,13 +20,79 @@
  "final_url": "https://stmarystpaulbr.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "ok",
+ "robots_note": "timeout",
  "pages": [
   {
    "category": "home",
    "url": "https://stmarystpaulbr.org/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://stmarystpaulbr.org/church/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://stmarystpaulbr.org/church/liturgies/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://stmarystpaulbr.org/church/liturgies/sacraments/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://stmarystpaulbr.org/church/153-hours-of-adoration-booking-form/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://stmarystpaulbr.org/church/get-involved/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://stmarystpaulbr.org/church/get-involved/parish-registration/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://stmarystpaulbr.org/church/get-involved/councils-committees/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "bulletin",
+   "url": "https://stmarystpaulbr.org/church/about-us/bulletin/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://stmarystpaulbr.org/church/about-us/calendar/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "contact",
+   "url": "https://stmarystpaulbr.org/church/contact-us/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://stmarystpaulbr.org/reconciliation/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -40,10 +106,16 @@
  "calendar_feeds": [],
  "events": [],
  "social": {},
- "bulletin": null,
+ "bulletin": {
+  "url": "https://diocesan.com/",
+  "date": null,
+  "kind": "discovermass",
+  "text": "Diocesan",
+  "source_url": "https://stmarystpaulbr.org/church/"
+ },
  "schedule_rows": [],
  "source_url": "http://www.stmarystpaulbr.org/",
- "fetched_at": "2026-11-01T01:39:41+00:00",
+ "fetched_at": "2026-12-22T10:00:06+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -64,8 +136,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -87,5 +159,14 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:00:06+00:00",
+  "status": "ok",
+  "pages_read": 11,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 13,
+  "held_because": "christmas"
  }
 }

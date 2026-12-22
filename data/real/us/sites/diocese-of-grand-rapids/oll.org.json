@@ -41,6 +41,18 @@
    "class": "ok"
   },
   {
+   "category": "confession",
+   "url": "https://oll.org/reconciliation/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://oll.org/adoration/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
    "category": "ministries",
    "url": "https://oll.org/liturgical-ministries/",
    "status": 200,
@@ -66,31 +78,19 @@
   },
   {
    "category": "calendar",
-   "url": "https://oll.org/calendar/",
+   "url": "https://oll.org/parish-events/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "calendar",
-   "url": "https://oll.org/parish-events/",
+   "url": "https://oll.org/calendar/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "contact",
    "url": "https://oll.org/contact-us/",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "confession",
-   "url": "https://oll.org/reconciliation/",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "adoration",
-   "url": "https://oll.org/adoration/",
    "status": 200,
    "class": "ok"
   }
@@ -262,11 +262,11 @@
   ]
  },
  "bulletin": {
-  "url": "https://diocesan.com/",
+  "url": "https://www.usccb.org/resources/Bulletin-Insert-Penance-ENG.pdf",
   "date": null,
-  "kind": "discovermass",
-  "text": "Diocesan",
-  "source_url": "https://oll.org/"
+  "kind": "pdf",
+  "text": "How To Guide",
+  "source_url": "https://oll.org/reconciliation/"
  },
  "schedule_rows": [
   {
@@ -275,8 +275,8 @@
    "time": "17:00",
    "language": null,
    "raw": "Saturday (Sunday Vigil): 5:00 p.m.",
-   "source_url": "https://oll.org/masstimes/",
-   "fetched_at": "2026-11-01T01:39:25+00:00",
+   "source_url": "https://oll.org/",
+   "fetched_at": "2026-12-22T09:55:19+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -289,7 +289,7 @@
    "language": null,
    "raw": "Confession: 6:30 p.m.",
    "source_url": "https://oll.org/",
-   "fetched_at": "2026-11-01T01:39:22+00:00",
+   "fetched_at": "2026-12-22T09:55:19+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -302,7 +302,7 @@
    "language": null,
    "raw": "Confession: 9:00 a.m.",
    "source_url": "https://oll.org/",
-   "fetched_at": "2026-11-01T01:39:22+00:00",
+   "fetched_at": "2026-12-22T09:55:19+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -315,7 +315,7 @@
    "language": null,
    "raw": "Thursday Adoration: 3:00 - 9:00 p.m. (Chapel)",
    "source_url": "https://oll.org/",
-   "fetched_at": "2026-11-01T01:39:22+00:00",
+   "fetched_at": "2026-12-22T09:55:19+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -328,7 +328,7 @@
    "language": null,
    "raw": "First Friday Adoration: 9:30 a.m. - 9:00 p.m. (Chapel)",
    "source_url": "https://oll.org/",
-   "fetched_at": "2026-11-01T01:39:22+00:00",
+   "fetched_at": "2026-12-22T09:55:19+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -350,7 +350,7 @@
   }
  ],
  "source_url": "http://www.oll.org/",
- "fetched_at": "2026-11-01T01:39:34+00:00",
+ "fetched_at": "2026-12-22T09:55:31+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -379,8 +379,8 @@
   "fragment": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -406,5 +406,15 @@
   ],
   "rows_added": 1,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:55:31+00:00",
+  "status": "ok",
+  "pages_read": 12,
+  "rows_before": 6,
+  "rows_confirmed": 5,
+  "rows_new_held": 6,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 1
  }
 }

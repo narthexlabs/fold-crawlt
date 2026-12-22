@@ -34,6 +34,48 @@
    "url": "https://ourcluster.org/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://ourcluster.org/homepage/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://ourcluster.org/mass-times/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://ourcluster.org/sacraments/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://ourcluster.org/ministries/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "bulletin",
+   "url": "https://ourcluster.org/bulletins/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "contact",
+   "url": "https://ourcluster.org/contact-us/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://ourcluster.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -44,13 +86,37 @@
  },
  "template": "wordpress-html",
  "groups": [],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "ourcluster.org:ics:8ac3cf02",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/c_14c8c958d05f034f57fb6b6c398557166989ec09ba624a9292e97441a88e4939%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://ourcluster.org/homepage/",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/New_York",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:59:27+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {},
- "bulletin": null,
+ "bulletin": {
+  "url": "https://www.diocesan.com",
+  "date": null,
+  "kind": "discovermass",
+  "text": "Diocesan",
+  "source_url": "https://ourcluster.org/homepage/"
+ },
  "schedule_rows": [],
  "source_url": "http://www.ourcluster.org/",
- "fetched_at": "2026-11-01T01:39:30+00:00",
+ "fetched_at": "2026-12-22T09:55:59+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -71,8 +137,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -94,5 +160,14 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:55:59+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 11,
+  "held_because": "christmas"
  }
 }

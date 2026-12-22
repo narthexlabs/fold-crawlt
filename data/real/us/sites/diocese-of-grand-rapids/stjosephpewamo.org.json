@@ -30,7 +30,37 @@
   },
   {
    "category": "mass_times",
+   "url": "https://www.stjosephpewamo.org/parish-site",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
    "url": "https://www.stjosephpewamo.org/intentions",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://www.stjosephpewamo.org/sacraments",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://www.stjosephpewamo.org/faith-formation",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://www.stjosephpewamo.org/ministries",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "bulletin",
+   "url": "https://www.stjosephpewamo.org/bulletins",
    "status": 200,
    "class": "ok"
   }
@@ -43,13 +73,37 @@
  },
  "template": "generic-html:wix",
  "groups": [],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "stjosephpewamo.org:ics:f6c954c0",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/grcss.org_bul9vavnk5gdvck5f6v50lsbgs%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://www.stjosephpewamo.org/parish-site",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/New_York",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:04:07+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {},
- "bulletin": null,
+ "bulletin": {
+  "url": "https://discovermass.com/church/st-joseph-pewamo-mi/",
+  "date": null,
+  "kind": "discovermass",
+  "text": "Sign up for emailed bulletins",
+  "source_url": "https://www.stjosephpewamo.org/bulletins"
+ },
  "schedule_rows": [],
  "source_url": "http://www.stjosephpewamo.org/",
- "fetched_at": "2026-11-01T01:39:34+00:00",
+ "fetched_at": "2026-12-22T09:59:57+00:00",
  "schedule_template": {
   "template": "wix",
   "version": "ca-sites/2",
@@ -70,8 +124,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -93,5 +147,14 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:59:57+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 14,
+  "held_because": "christmas"
  }
 }
