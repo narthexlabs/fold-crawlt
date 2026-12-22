@@ -413,8 +413,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "0ff89bf5fe4f",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-06T21:29:26+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:10:21+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -503,7 +503,7 @@
    "language": null,
    "raw": "Saturday Mass: 4:00 p.m.",
    "source_url": "https://www.ctkpueblo.org/",
-   "fetched_at": "2026-11-01T17:35:34+00:00",
+   "fetched_at": "2026-12-22T10:05:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -516,7 +516,7 @@
    "language": null,
    "raw": "Sunday Mass: 8:00 a.m., 11:00 a.m., 7:00 p.m.",
    "source_url": "https://www.ctkpueblo.org/",
-   "fetched_at": "2026-11-01T17:35:34+00:00",
+   "fetched_at": "2026-12-22T10:05:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -529,7 +529,7 @@
    "language": null,
    "raw": "Sunday Mass: 8:00 a.m., 11:00 a.m., 7:00 p.m.",
    "source_url": "https://www.ctkpueblo.org/",
-   "fetched_at": "2026-11-01T17:35:34+00:00",
+   "fetched_at": "2026-12-22T10:05:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -542,7 +542,7 @@
    "language": null,
    "raw": "Sunday Mass: 8:00 a.m., 11:00 a.m., 7:00 p.m.",
    "source_url": "https://www.ctkpueblo.org/",
-   "fetched_at": "2026-11-01T17:35:34+00:00",
+   "fetched_at": "2026-12-22T10:05:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -555,7 +555,7 @@
    "language": null,
    "raw": "Confession –: 2:45 p.m. – 3:45 p.m.",
    "source_url": "https://www.ctkpueblo.org/",
-   "fetched_at": "2026-11-01T17:35:34+00:00",
+   "fetched_at": "2026-12-22T10:05:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -563,7 +563,7 @@
   }
  ],
  "source_url": "https://www.ctkpueblo.org/",
- "fetched_at": "2026-11-01T17:35:50+00:00",
+ "fetched_at": "2026-12-22T10:05:12+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -601,14 +601,27 @@
   "unmatched": 3
  },
  "event_counts": {
-  "window_start": "2026-11-06",
-  "window_end_exclusive": "2027-02-04",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:05:06+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 9,
+  "rows_confirmed": 5,
+  "rows_new_held": 1,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 4
  },
  "office_contact": {
   "email": null,
@@ -620,8 +633,5 @@
   },
   "fetched_at": "2026-11-01T17:35:49+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
