@@ -107,8 +107,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "0768116b2e1b",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-07T01:52:53+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:17:49+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -131,7 +131,7 @@
    "language": null,
    "raw": "5:00 pm Mass",
    "source_url": "https://centralvacatholiccluster.org/mass-1",
-   "fetched_at": "2026-11-07T01:49:47+00:00",
+   "fetched_at": "2026-12-22T10:16:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -144,7 +144,7 @@
    "language": null,
    "raw": "6:00 pm Mass on First Fridays",
    "source_url": "https://centralvacatholiccluster.org/mass-1",
-   "fetched_at": "2026-11-07T01:49:47+00:00",
+   "fetched_at": "2026-12-22T10:16:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -157,7 +157,7 @@
    "language": null,
    "raw": "Tuesday, 5:30 pm Mass & Adoration",
    "source_url": "https://centralvacatholiccluster.org/mass-1",
-   "fetched_at": "2026-11-07T01:49:47+00:00",
+   "fetched_at": "2026-12-22T10:16:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -170,7 +170,7 @@
    "language": null,
    "raw": "Weekday Masses: Wednesday, 5:30 pm (NEW)",
    "source_url": "https://centralvacatholiccluster.org/mass-1",
-   "fetched_at": "2026-11-07T01:49:47+00:00",
+   "fetched_at": "2026-12-22T10:16:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -183,7 +183,7 @@
    "language": null,
    "raw": "Thursday, 9:00 am Mass",
    "source_url": "https://centralvacatholiccluster.org/mass-1",
-   "fetched_at": "2026-11-07T01:49:47+00:00",
+   "fetched_at": "2026-12-22T10:16:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -196,7 +196,7 @@
    "language": null,
    "raw": "Friday, 9:00 am Mass & Adoration",
    "source_url": "https://centralvacatholiccluster.org/mass-1",
-   "fetched_at": "2026-11-07T01:49:47+00:00",
+   "fetched_at": "2026-12-22T10:16:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -209,7 +209,7 @@
    "language": null,
    "raw": "9:00 am Mass on First Saturdays",
    "source_url": "https://centralvacatholiccluster.org/mass-1",
-   "fetched_at": "2026-11-07T01:49:47+00:00",
+   "fetched_at": "2026-12-22T10:16:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -222,7 +222,7 @@
    "language": null,
    "raw": "11:00 am ........ Mass",
    "source_url": "https://centralvacatholiccluster.org/mass-1",
-   "fetched_at": "2026-11-07T01:49:47+00:00",
+   "fetched_at": "2026-12-22T10:16:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -235,7 +235,7 @@
    "language": null,
    "raw": "12:00 pm Reconciliation",
    "source_url": "https://centralvacatholiccluster.org/mass-1",
-   "fetched_at": "2026-11-07T01:49:47+00:00",
+   "fetched_at": "2026-12-22T10:16:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -243,7 +243,7 @@
   }
  ],
  "source_url": "https://centralvacatholiccluster.org/sacred-heart",
- "fetched_at": "2026-11-07T01:49:52+00:00",
+ "fetched_at": "2026-12-22T10:16:52+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -298,14 +298,24 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-07",
-  "window_end_exclusive": "2027-02-05",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:16:48+00:00",
+  "status": "ok",
+  "pages_read": 4,
+  "rows_before": 9,
+  "rows_confirmed": 9
  },
  "office_contact": {
   "email": null,
@@ -317,8 +327,5 @@
   },
   "fetched_at": "2026-11-07T01:49:52+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
