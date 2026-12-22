@@ -39,13 +39,13 @@
   },
   {
    "category": "mass_times",
-   "url": "https://saintcyrils.church/discover/liturgy/confessions/",
+   "url": "https://saintcyrils.church/discover__trashed/liturgy__trashed/confessions/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "adoration",
-   "url": "https://saintcyrils.church/discover/liturgy/adoration/",
+   "url": "https://saintcyrils.church/discover__trashed/liturgy__trashed/adoration/",
    "status": 200,
    "class": "ok"
   },
@@ -70,6 +70,18 @@
   {
    "category": "bulletin",
    "url": "https://saintcyrils.church/discover/bulletins/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://saintcyrils.church/liturgical-schedule/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://saintcyrils.church/discover/faith-formation/sacraments/",
    "status": 200,
    "class": "ok"
   }
@@ -841,7 +853,7 @@
   }
  ],
  "source_url": "https://saintcyrils.church/",
- "fetched_at": "2026-11-03T21:44:43+00:00",
+ "fetched_at": "2026-12-22T10:06:29+00:00",
  "topup": {
   "kinds": [
    "confession",
@@ -881,14 +893,28 @@
   "unmatched": 1
  },
  "event_counts": {
-  "window_start": "2026-11-03",
-  "window_end_exclusive": "2027-02-01",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:06:22+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 34,
+  "rows_confirmed": 20,
+  "rows_kept_unconfirmed": 14,
+  "pages_failed": {
+   "not_found": 1
+  }
  },
  "office_contact": {
   "email": "parishoffice@saintcyrils.church",
@@ -902,8 +928,5 @@
   },
   "fetched_at": "2026-11-03T21:44:35+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
