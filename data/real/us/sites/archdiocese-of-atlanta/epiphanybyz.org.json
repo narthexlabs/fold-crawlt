@@ -23,7 +23,7 @@
  "final_url": "https://epiphanybyz.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "timeout",
+ "robots_note": "ok",
  "pages": [
   {
    "category": "home",
@@ -33,7 +33,7 @@
   },
   {
    "category": "mass_times",
-   "url": "https://epiphanybyz.org/sacraments-%26-events",
+   "url": "https://epiphanybyz.org/confession-guide",
    "status": 200,
    "class": "ok"
   },
@@ -46,8 +46,14 @@
   {
    "category": "bulletin",
    "url": "https://epiphanybyz.org/bulletins-%26-documents",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://epiphanybyz.org/events-calendar",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -94,7 +100,7 @@
  },
  "schedule_rows": [],
  "source_url": "https://epiphanybyz.org/",
- "fetched_at": "2026-11-01T02:03:06+00:00",
+ "fetched_at": "2026-12-22T09:51:44+00:00",
  "schedule_template": {
   "template": "godaddy",
   "version": "ca-sites/2",
@@ -119,8 +125,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -144,5 +150,12 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:51:44+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 0,
+  "rows_confirmed": 0
  }
 }
