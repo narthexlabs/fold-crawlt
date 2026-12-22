@@ -20,7 +20,7 @@
  "final_url": "https://www.stmaryelizabethil.org",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "ok",
+ "robots_note": "ssl_error",
  "pages": [
   {
    "category": "home",
@@ -67,6 +67,18 @@
   {
    "category": "confession",
    "url": "https://www.stmaryelizabethil.org/reconciliation",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.stmaryelizabethil.org/im-new-here",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://www.stmaryelizabethil.org/parish-calendar",
    "status": 200,
    "class": "ok"
   }
@@ -249,7 +261,26 @@
    "confidence": "medium"
   }
  ],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "stmaryelizabethil.org:ics:85a2a69a",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": null,
+   "page_url": "https://www.stmaryelizabethil.org/parish-calendar",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (website-builder widget)",
+   "url_withheld": "calendar id is an e-mail address; not stored",
+   "feed_key": "85a2a69a46b6",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:04:01+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "facebook": [
@@ -257,10 +288,10 @@
   ]
  },
  "bulletin": {
-  "url": "https://container.parishesonline.com/bulletins/01/1132/20261101B.pdf",
-  "date": "2026-11-01",
-  "kind": "lpi_pdf",
-  "text": "",
+  "url": "https://www.4lpi.com/weconnect-sponsorship-advertising-form",
+  "date": null,
+  "kind": "lpi",
+  "text": "Visit Website",
   "source_url": "https://www.stmaryelizabethil.org"
  },
  "schedule_rows": [
@@ -271,7 +302,7 @@
    "language": null,
    "raw": "Weekend Mass Times: Saturday 6:00pm",
    "source_url": "https://www.stmaryelizabethil.org",
-   "fetched_at": "2026-11-01T20:25:06+00:00",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -284,7 +315,7 @@
    "language": null,
    "raw": "Weekend Mass Times: Sunday 8:30am",
    "source_url": "https://www.stmaryelizabethil.org",
-   "fetched_at": "2026-11-01T20:25:06+00:00",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -297,7 +328,7 @@
    "language": null,
    "raw": "Daily Mass Times: Wednesday 8:30am",
    "source_url": "https://www.stmaryelizabethil.org",
-   "fetched_at": "2026-11-01T20:25:06+00:00",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -310,7 +341,7 @@
    "language": null,
    "raw": "Wednesday: Adoration of the Blessed Sacrament 9am-9:30am",
    "source_url": "https://www.stmaryelizabethil.org",
-   "fetched_at": "2026-11-01T20:25:06+00:00",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -323,7 +354,7 @@
    "language": null,
    "raw": "Daily Mass Times: Friday 8:30am",
    "source_url": "https://www.stmaryelizabethil.org",
-   "fetched_at": "2026-11-01T20:25:06+00:00",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -336,7 +367,7 @@
    "language": null,
    "raw": "First Friday 8:30am Healing Mass and Adoration",
    "source_url": "https://www.stmaryelizabethil.org",
-   "fetched_at": "2026-11-01T20:25:06+00:00",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -349,7 +380,7 @@
    "language": null,
    "raw": "Confession Times: Saturday from 5:30-5:50 or",
    "source_url": "https://www.stmaryelizabethil.org",
-   "fetched_at": "2026-11-01T20:25:06+00:00",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -362,7 +393,7 @@
    "language": null,
    "raw": "Confession Times: Saturday 9:00am",
    "source_url": "https://www.stmaryelizabethil.org/reconciliation",
-   "fetched_at": "2026-11-02T04:41:59+00:00",
+   "fetched_at": "2026-12-22T10:01:19+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -370,7 +401,7 @@
   }
  ],
  "source_url": "https://stmaryelizabethil.org/",
- "fetched_at": "2026-11-01T20:25:14+00:00",
+ "fetched_at": "2026-12-22T10:01:22+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -417,14 +448,27 @@
   "noise": 3
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:01:14+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 8,
+  "rows_confirmed": 8,
+  "pages_failed": {
+   "not_found": 1
+  }
  },
  "office_contact": {
   "email": null,
@@ -436,8 +480,5 @@
   },
   "fetched_at": "2026-11-01T20:25:13+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
