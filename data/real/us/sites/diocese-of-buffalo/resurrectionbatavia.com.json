@@ -31,7 +31,7 @@
  "final_url": "https://www.the12apostles.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "ssl_error",
+ "robots_note": "ok",
  "pages": [
   {
    "category": "home",
@@ -275,8 +275,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "85a2a69a46b6",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:27:13+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:54:46+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -291,8 +291,8 @@
    "status": "active",
    "note": "Google Calendar public feed (website-builder widget)",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:27:15+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:54:46+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -327,7 +327,7 @@
    "language": null,
    "raw": "[Resurrection - St. Mary Worship Site] Mass Times: Wednesdays: 6:30pm at St. Cecilia Site",
    "source_url": "https://www.the12apostles.org/mass-times",
-   "fetched_at": "2026-11-01T07:27:51+00:00",
+   "fetched_at": "2026-12-22T09:50:51+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -341,7 +341,7 @@
    "language": null,
    "raw": "[Resurrection - St. Mary Worship Site] TUESDAY: after 8:00am Mass concluding at 1:00pm",
    "source_url": "https://www.the12apostles.org/mass-times",
-   "fetched_at": "2026-11-01T07:27:51+00:00",
+   "fetched_at": "2026-12-22T09:50:51+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -355,7 +355,7 @@
    "language": null,
    "raw": "Adoration begins Thursday, after morning Mass at 7:30am and concludes at 6:30pm with Benediction.",
    "source_url": "https://www.the12apostles.org/adoration",
-   "fetched_at": "2026-11-02T04:41:38+00:00",
+   "fetched_at": "2026-12-22T09:50:55+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -368,7 +368,7 @@
    "language": null,
    "raw": "Adoration begins Thursday, after morning Mass at 7:30am and concludes at 6:30pm with Benediction.",
    "source_url": "https://www.the12apostles.org/adoration",
-   "fetched_at": "2026-11-02T04:41:38+00:00",
+   "fetched_at": "2026-12-22T09:50:55+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -376,7 +376,7 @@
   }
  ],
  "source_url": "https://www.resurrectionbatavia.com/",
- "fetched_at": "2026-11-01T07:27:59+00:00",
+ "fetched_at": "2026-12-22T09:50:55+00:00",
  "redirected_off_host": "the12apostles.org",
  "topup": {
   "kinds": [
@@ -421,14 +421,24 @@
   "noise": 1
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:50:49+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 4,
+  "rows_confirmed": 4
  },
  "office_contact": {
   "email": null,
@@ -441,8 +451,5 @@
   },
   "fetched_at": "2026-11-01T07:27:59+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

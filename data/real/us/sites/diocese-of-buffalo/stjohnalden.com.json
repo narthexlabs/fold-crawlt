@@ -418,8 +418,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "d88f5713f51c",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:27:42+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:58:53+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -446,7 +446,7 @@
    "language": null,
    "raw": "Mass Times: Saturday: 4:00pm",
    "source_url": "https://www.stjohnalden.com/",
-   "fetched_at": "2026-11-01T07:27:50+00:00",
+   "fetched_at": "2026-12-22T09:55:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -459,7 +459,7 @@
    "language": null,
    "raw": "Mass Times: Sunday: 8:00am & 11:00am",
    "source_url": "https://www.stjohnalden.com/",
-   "fetched_at": "2026-11-01T07:27:50+00:00",
+   "fetched_at": "2026-12-22T09:55:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -472,7 +472,7 @@
    "language": null,
    "raw": "Mass Times: Sunday: 8:00am & 11:00am",
    "source_url": "https://www.stjohnalden.com/",
-   "fetched_at": "2026-11-01T07:27:50+00:00",
+   "fetched_at": "2026-12-22T09:55:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -485,7 +485,7 @@
    "language": null,
    "raw": "Mass Times: Mondays: 7:00pm",
    "source_url": "https://www.stjohnalden.com/",
-   "fetched_at": "2026-11-01T07:27:50+00:00",
+   "fetched_at": "2026-12-22T09:55:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -498,7 +498,7 @@
    "language": null,
    "raw": "Mass Times: Tuesday–Friday: 8:30am",
    "source_url": "https://www.stjohnalden.com/",
-   "fetched_at": "2026-11-01T07:27:50+00:00",
+   "fetched_at": "2026-12-22T09:55:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -528,7 +528,7 @@
    "language": null,
    "raw": "Mass Times: Tuesday–Friday: 8:30am",
    "source_url": "https://www.stjohnalden.com/",
-   "fetched_at": "2026-11-01T07:27:50+00:00",
+   "fetched_at": "2026-12-22T09:55:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -618,7 +618,7 @@
    "language": null,
    "raw": "Reconciliation is offered at St. John's every Saturday from 3:15 - 3:45 pm and by request.",
    "source_url": "https://www.stjohnalden.com/reconciliation",
-   "fetched_at": "2026-11-01T07:27:52+00:00",
+   "fetched_at": "2026-12-22T09:55:10+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -626,7 +626,7 @@
   }
  ],
  "source_url": "https://www.stjohnalden.com/",
- "fetched_at": "2026-11-01T07:27:59+00:00",
+ "fetched_at": "2026-12-22T09:55:14+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -682,14 +682,27 @@
   "label_not_group": 1
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:55:06+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 13,
+  "rows_confirmed": 7,
+  "rows_new_held": 5,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 6
  },
  "office_contact": {
   "email": "parish.office@stjohnsalden.org",
@@ -703,8 +716,5 @@
   },
   "fetched_at": "2026-11-01T07:27:59+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

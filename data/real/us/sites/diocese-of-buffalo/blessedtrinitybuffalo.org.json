@@ -332,8 +332,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "de6a09694f55",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:26:28+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:54:09+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -361,7 +361,7 @@
    "language": null,
    "raw": "Weekend Masses: Saturday at 4:30 p.m., Sunday at 10:00 a.m.",
    "source_url": "https://blessedtrinitybuffalo.org/",
-   "fetched_at": "2026-11-01T07:27:55+00:00",
+   "fetched_at": "2026-12-22T09:50:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -374,7 +374,7 @@
    "language": null,
    "raw": "Weekend Masses: Saturday at 4:30 p.m., Sunday at 10:00 a.m.",
    "source_url": "https://blessedtrinitybuffalo.org/",
-   "fetched_at": "2026-11-01T07:27:55+00:00",
+   "fetched_at": "2026-12-22T09:50:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -387,7 +387,7 @@
    "language": null,
    "raw": "Weekday Masses: Monday – Wednesday & Friday at 11:00 a.m.",
    "source_url": "https://blessedtrinitybuffalo.org/",
-   "fetched_at": "2026-11-01T07:27:55+00:00",
+   "fetched_at": "2026-12-22T09:50:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -402,7 +402,7 @@
    "language": null,
    "raw": "Weekday Masses: Monday – Wednesday & Friday at 11:00 a.m.",
    "source_url": "https://blessedtrinitybuffalo.org/",
-   "fetched_at": "2026-11-01T07:27:55+00:00",
+   "fetched_at": "2026-12-22T09:50:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -417,7 +417,7 @@
    "language": null,
    "raw": "Weekday Masses: Monday – Wednesday & Friday at 11:00 a.m.",
    "source_url": "https://blessedtrinitybuffalo.org/",
-   "fetched_at": "2026-11-01T07:27:55+00:00",
+   "fetched_at": "2026-12-22T09:50:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -432,7 +432,7 @@
    "language": null,
    "raw": "Weekday Masses: Monday – Wednesday & Friday at 11:00 a.m.",
    "source_url": "https://blessedtrinitybuffalo.org/",
-   "fetched_at": "2026-11-01T07:27:55+00:00",
+   "fetched_at": "2026-12-22T09:50:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -445,7 +445,7 @@
    "language": null,
    "raw": "Reconciliation: Saturday at 4:00 p.m.",
    "source_url": "https://blessedtrinitybuffalo.org/",
-   "fetched_at": "2026-11-01T07:27:55+00:00",
+   "fetched_at": "2026-12-22T09:50:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -454,7 +454,7 @@
   }
  ],
  "source_url": "https://blessedtrinitybuffalo.org/",
- "fetched_at": "2026-11-01T07:28:22+00:00",
+ "fetched_at": "2026-12-22T09:50:55+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -490,14 +490,26 @@
   "unmatched": 5
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:50:37+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 7,
+  "rows_confirmed": 7,
+  "rows_new_held": 4,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": null,
@@ -509,8 +521,5 @@
   },
   "fetched_at": "2026-11-01T07:27:55+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

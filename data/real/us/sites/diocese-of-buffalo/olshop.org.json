@@ -100,6 +100,12 @@
    "url": "https://www.olshop.org/mass-schedule.html",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://www.olshop.org/special-events-at-our-parish.html",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -430,8 +436,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "ed46ea3de579",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:27:04+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:54:38+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -466,7 +472,7 @@
    "language": null,
    "raw": "9:00 AM Mass every Sunday",
    "source_url": "https://www.olshop.org/",
-   "fetched_at": "2026-11-01T07:27:50+00:00",
+   "fetched_at": "2026-12-22T09:50:38+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -479,7 +485,7 @@
    "language": null,
    "raw": "[Our Lady of the Sacred Heart] SATURDAY VIGIL: 4:30 PM",
    "source_url": "https://www.olshop.org/mass-schedule1.html",
-   "fetched_at": "2026-11-01T07:27:51+00:00",
+   "fetched_at": "2026-12-22T09:50:39+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -493,7 +499,7 @@
    "language": null,
    "raw": "[Our Lady of the Sacred Heart] Our Lady of the Sacred Heart Mass Schedule: SUNDAY: 9:00 AM and 11:00 AM",
    "source_url": "https://www.olshop.org/mass-schedule1.html",
-   "fetched_at": "2026-11-01T07:27:51+00:00",
+   "fetched_at": "2026-12-22T09:50:39+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -507,7 +513,7 @@
    "language": null,
    "raw": "[Our Lady of the Sacred Heart] Our Lady of the Sacred Heart Mass Schedule: DAILY: Monday to Friday, 8:30 AM in the Church",
    "source_url": "https://www.olshop.org/mass-schedule1.html",
-   "fetched_at": "2026-11-01T07:27:51+00:00",
+   "fetched_at": "2026-12-22T09:50:39+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -522,7 +528,7 @@
    "language": null,
    "raw": "[Our Lady of the Sacred Heart] Our Lady of the Sacred Heart Mass Schedule: DAILY: Monday to Friday, 8:30 AM in the Church",
    "source_url": "https://www.olshop.org/mass-schedule1.html",
-   "fetched_at": "2026-11-01T07:27:51+00:00",
+   "fetched_at": "2026-12-22T09:50:39+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -539,7 +545,7 @@
    "language": null,
    "raw": "[Our Lady of the Sacred Heart] Our Lady of the Sacred Heart Mass Schedule: DAILY: Monday to Friday, 8:30 AM in the Church",
    "source_url": "https://www.olshop.org/mass-schedule1.html",
-   "fetched_at": "2026-11-01T07:27:51+00:00",
+   "fetched_at": "2026-12-22T09:50:39+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -556,7 +562,7 @@
    "language": null,
    "raw": "[Our Lady of the Sacred Heart] Our Lady of the Sacred Heart Mass Schedule: DAILY: Monday to Friday, 8:30 AM in the Church",
    "source_url": "https://www.olshop.org/mass-schedule1.html",
-   "fetched_at": "2026-11-01T07:27:51+00:00",
+   "fetched_at": "2026-12-22T09:50:39+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -573,7 +579,7 @@
    "language": null,
    "raw": "[Our Lady of the Sacred Heart] Our Lady of the Sacred Heart Mass Schedule: DAILY: Monday to Friday, 8:30 AM in the Church",
    "source_url": "https://www.olshop.org/mass-schedule1.html",
-   "fetched_at": "2026-11-01T07:27:51+00:00",
+   "fetched_at": "2026-12-22T09:50:39+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -585,7 +591,7 @@
   }
  ],
  "source_url": "https://www.olshop.org/",
- "fetched_at": "2026-11-01T07:27:59+00:00",
+ "fetched_at": "2026-12-22T09:50:45+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -629,14 +635,29 @@
   "unmatched": 2
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:50:37+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 8,
+  "rows_confirmed": 8,
+  "rows_new_held": 5,
+  "held_because": "christmas",
+  "pages_failed": {
+   "not_found": 1
+  }
  },
  "office_contact": {
   "email": "rectory@olshop.org",
@@ -650,8 +671,5 @@
   },
   "fetched_at": "2026-11-01T07:27:50+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

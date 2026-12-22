@@ -25,7 +25,7 @@
  "final_url": "https://www.saintjohnvianney.com/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "timeout",
+ "robots_note": "ok",
  "pages": [
   {
    "category": "home",
@@ -84,6 +84,12 @@
   {
    "category": "confession",
    "url": "https://www.saintjohnvianney.com/reconciliation",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.saintjohnvianney.com/im-new-here",
    "status": 200,
    "class": "ok"
   }
@@ -263,8 +269,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "a5f3c6d58de1",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:27:26+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:58:38+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -291,7 +297,7 @@
    "language": null,
    "raw": "Confessions at St. John Vianney:: 5:00-5:30 PM",
    "source_url": "https://www.saintjohnvianney.com/",
-   "fetched_at": "2026-11-01T07:28:01+00:00",
+   "fetched_at": "2026-12-22T09:54:59+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -304,7 +310,7 @@
    "language": null,
    "raw": "confessions available at 5:00 pm",
    "source_url": "https://www.saintjohnvianney.com/mass-schedule",
-   "fetched_at": "2026-11-01T07:28:02+00:00",
+   "fetched_at": "2026-12-22T09:55:00+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -317,7 +323,7 @@
    "language": null,
    "raw": "at 6:00 PM",
    "source_url": "https://www.saintjohnvianney.com/",
-   "fetched_at": "2026-11-01T07:28:01+00:00",
+   "fetched_at": "2026-12-22T09:54:59+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   },
@@ -328,7 +334,7 @@
    "language": null,
    "raw": "Saturday - 4:00 & 5:30 PM",
    "source_url": "https://www.saintjohnvianney.com/",
-   "fetched_at": "2026-11-01T07:28:01+00:00",
+   "fetched_at": "2026-12-22T09:54:59+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   },
@@ -339,7 +345,7 @@
    "language": null,
    "raw": "Sunday - 8:00, 9:30 & 11:30 AM",
    "source_url": "https://www.saintjohnvianney.com/",
-   "fetched_at": "2026-11-01T07:28:01+00:00",
+   "fetched_at": "2026-12-22T09:54:59+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   },
@@ -350,7 +356,7 @@
    "language": null,
    "raw": "Please join us for our final Sunday Mass on May 24th at 9:30 AM.",
    "source_url": "https://www.saintjohnvianney.com/mass-schedule",
-   "fetched_at": "2026-11-01T07:28:02+00:00",
+   "fetched_at": "2026-12-22T09:55:00+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   },
@@ -361,7 +367,7 @@
    "language": null,
    "raw": "confessions available at 5:00 pm",
    "source_url": "https://www.saintjohnvianney.com/mass-schedule",
-   "fetched_at": "2026-11-01T07:28:02+00:00",
+   "fetched_at": "2026-12-22T09:55:00+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   },
@@ -372,13 +378,13 @@
    "language": null,
    "raw": "confessions available at 5:00 pm",
    "source_url": "https://www.saintjohnvianney.com/mass-schedule",
-   "fetched_at": "2026-11-01T07:28:02+00:00",
+   "fetched_at": "2026-12-22T09:55:00+00:00",
    "needs_review": true,
    "review_reason": "no_day,schedule_box"
   }
  ],
  "source_url": "https://www.saintjohnvianney.com/",
- "fetched_at": "2026-11-01T07:28:09+00:00",
+ "fetched_at": "2026-12-22T09:55:04+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -431,14 +437,24 @@
   "unmatched": 1
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:54:57+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 8,
+  "rows_confirmed": 8
  },
  "office_contact": {
   "email": null,
@@ -451,8 +467,5 @@
   },
   "fetched_at": "2026-11-01T07:28:09+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
