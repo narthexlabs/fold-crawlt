@@ -78,6 +78,18 @@
    "url": "https://www.immaculateconceptionbr.org/contact",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.immaculateconceptionbr.org/mass-schedule",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://www.immaculateconceptionbr.org/calendar",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -106,7 +118,27 @@
    "confidence": "low"
   }
  ],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "immaculateconceptionbr.org:ics:24c9b4be",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": null,
+   "page_url": "https://www.immaculateconceptionbr.org/calendar",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/Chicago",
+   "url_withheld": "calendar id is an e-mail address; not stored",
+   "feed_key": "24c9b4be585a",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:35:38+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "facebook": [
@@ -136,7 +168,7 @@
    "language": null,
    "raw": "4 PM Vigil Mass | Saturdays",
    "source_url": "https://www.immaculateconceptionbr.org/",
-   "fetched_at": "2026-11-01T17:27:44+00:00",
+   "fetched_at": "2026-12-22T09:32:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -149,7 +181,7 @@
    "language": null,
    "raw": "8 AM and 10:30 AM Masses | Sundays",
    "source_url": "https://www.immaculateconceptionbr.org/",
-   "fetched_at": "2026-11-01T17:27:44+00:00",
+   "fetched_at": "2026-12-22T09:32:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -162,7 +194,7 @@
    "language": null,
    "raw": "8 AM and 10:30 AM Masses | Sundays",
    "source_url": "https://www.immaculateconceptionbr.org/",
-   "fetched_at": "2026-11-01T17:27:44+00:00",
+   "fetched_at": "2026-12-22T09:32:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -183,7 +215,7 @@
   }
  ],
  "source_url": "https://www.immaculateconceptionbr.org/",
- "fetched_at": "2026-11-01T17:29:04+00:00",
+ "fetched_at": "2026-12-22T09:32:55+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -236,14 +268,30 @@
   "noise": 2
  },
  "event_counts": {
-  "window_start": "2026-11-04",
-  "window_end_exclusive": "2027-02-02",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:32:49+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 4,
+  "rows_confirmed": 3,
+  "rows_new_held": 7,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 1,
+  "pages_failed": {
+   "not_found": 3
+  }
  },
  "office_contact": {
   "email": null,
@@ -256,8 +304,5 @@
   },
   "fetched_at": "2026-11-01T17:29:04+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
