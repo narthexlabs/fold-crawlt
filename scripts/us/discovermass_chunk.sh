@@ -20,7 +20,6 @@ git commit -m "DiscoverMass national address book: ${n} church pages so far (sec
 
 Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01SXKUYETifPNNjUVPkZ7qG5"
-git pull --rebase --autostash origin main
-git push origin HEAD:main || { git pull --rebase --autostash origin main && git push origin HEAD:main; }
+bash scripts/push_main.sh
 [ "$rc" = 2 ] && exit 0   # 2 = time budget reached: a normal end
 exit "$rc"

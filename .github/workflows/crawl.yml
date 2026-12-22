@@ -26,6 +26,9 @@ on:
       only_states:
         description: 'sites/reparse: run only the matrix group whose states equal this (e.g. NY or IL,GA,UT); empty = all 14'
         default: ''
+      media_mode:
+        description: 'media: refresh = only re-read the newest videos of the channels already catalogued; full = find links and check ownership again first'
+        default: 'refresh'
       topup_minutes:
         description: 'sites: minutes of the chunk given to the confession / adoration / liturgy page top-up'
         default: '25'
@@ -193,7 +196,7 @@ jobs:
           python3 -I ingest/us/url_sources/gcatholic.py --build
           git add data/real/us/url_sources/gcatholic data/real/us/url_sources/gcatholic.json
           git commit -q -m "G8: GCatholic progress (Actions $(date -u +%FT%H:%MZ))" || true
-          git pull --rebase --autostash -q origin main && git push -q origin HEAD:main
+          bash scripts/push_main.sh
 
   commoncrawl:
     if: ${{ github.event_name == 'schedule' || github.event.inputs.job == 'all' || github.event.inputs.job == 'commoncrawl' }}
@@ -217,7 +220,7 @@ jobs:
           python3 -I ingest/us/url_sources/commoncrawl.py --build
           git add data/real/us/url_sources/commoncrawl data/real/us/url_sources/commoncrawl.json
           git commit -q -m "Common Crawl index: parish domains (Actions $(date -u +%FT%H:%MZ))" -m "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>" -m "Claude-Session: https://claude.ai/code/session_01SXKUYETifPNNjUVPkZ7qG5" || true
-          git pull --rebase --autostash -q origin main && git push -q origin HEAD:main
+          bash scripts/push_main.sh
 
   osm:
     # one-off style: not on the schedule; dispatch job=osm until every state is done (resumable per state)
@@ -245,7 +248,7 @@ jobs:
           python3 -I ingest/us/url_sources/osm_pbf.py --build
           git add data/real/us/url_sources/osm data/real/us/url_sources/osm.json
           git commit -q -m "OpenStreetMap (Geofabrik) parish websites (Actions $(date -u +%FT%H:%MZ))" -m "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>" -m "Claude-Session: https://claude.ai/code/session_01SXKUYETifPNNjUVPkZ7qG5" || true
-          git pull --rebase --autostash -q origin main && git push -q origin HEAD:main
+          bash scripts/push_main.sh
 
   wayback:
     # Dispatch only since 2026-11-01 22:20 (Matthew): Gemini URL-context now reads the blocked sites live; Wayback returns
@@ -371,7 +374,11 @@ jobs:
             data/raw/us/youtube
           key: raw-youtube-${{ github.run_id }}
           restore-keys: raw-youtube-
-      - name: YouTube catalog chunk (California, then national), commit, push, confirm on origin/main
+      # media_mode=refresh (default): national first, then California; only the /videos and /streams tabs of the channels already
+      # in data/real/**/media, read longest ago first; nothing about ownership is asked again. ~3,300 channels = ~4 h.
+      - name: YouTube catalog chunk, commit, push, confirm on origin/main
+        env:
+          MODE: ${{ github.event.inputs.media_mode || 'refresh' }}
         run: bash scripts/us/media_chunk.sh "$MINUTES"
       - uses: actions/cache/save@v4
         if: always()
@@ -401,7 +408,7 @@ jobs:
           set -e
           bash scripts/us/bulletins_chunk.sh "$MINUTES" || true
           git add data/real/us/bulletins && git commit -q -m "US parish bulletins (Actions $(date -u +%FT%H:%MZ))" || true
-          git pull --rebase --autostash -q origin main && git push -q origin HEAD:main
+          bash scripts/push_main.sh
 
   chain:
     # GitHub's cron has not fired on this repo, so each round dispatches the next one when its jobs are done

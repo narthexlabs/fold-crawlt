@@ -5,7 +5,9 @@
 # committed as _blocked.json (never worked around). Resumable: the YouTube page cache (data/raw/**/youtube/cache) and
 # resolved.json are kept between runs by actions/cache, so a second dispatch continues where the deadline stopped.
 #
-#   bash scripts/us/media_chunk.sh 110            # minutes
+#   bash scripts/us/media_chunk.sh 110            # minutes; MODE=full: resolve links, check ownership, then read the tabs
+#   MODE=refresh bash scripts/us/media_chunk.sh 330   # only re-read the /videos and /streams tabs of the channels already
+#                                                 # catalogued (newest items); saves every SLICE minutes (default 45)
 # Order: California (11 dioceses, Oakland excluded: its feed is data/real/media/) first, then national (ingest/us/media/).
 #
 # Saving is loud (2026-11-02): every save prints file count, size and the largest files, refuses any file over 50 MB,
@@ -39,6 +41,35 @@ save() {  # save PATH MESSAGE
   done
   echo "::error::'$msg' did not reach origin/main after 6 tries"; exit 1
 }
+
+# ---------------------------------------------------------------- refresh: known channels only
+if [ "${MODE:-full}" = "refresh" ]; then
+  END=$MEDIA_DEADLINE
+  CA_RAW=data/raw/california/youtube; CA_OUT=data/real/california/media
+  mkdir -p "$CA_RAW" data/raw/us/youtube
+  rm -f "$CA_RAW/blocked.json" data/raw/us/youtube/blocked.json
+  echo "== National: tabs of the catalogued channels"
+  while [ "$(date +%s)" -lt "$END" ]; do
+    MEDIA_DEADLINE=$(( $(date +%s) + ${SLICE:-45} * 60 )); [ "$MEDIA_DEADLINE" -gt "$END" ] && MEDIA_DEADLINE=$END
+    export MEDIA_DEADLINE
+    python3 -I -u ingest/us/media/run.py refresh || { echo "::error::national refresh exited non-zero"; save data/real/us/media "YouTube catalog: national refresh, partial"; exit 1; }
+    if [ -f data/raw/us/youtube/blocked.json ]; then cp data/raw/us/youtube/blocked.json data/real/us/media/_blocked.json; fi
+    save data/real/us/media "YouTube catalog: national refresh (Actions $(date -u +%FT%H:%MZ))"
+    [ -f data/raw/us/youtube/blocked.json ] && { echo "::warning::YouTube served a consent / bot page: stopped"; exit 0; }
+    read -r LEFT STOP <<< "$(python3 -c "import json;r=json.load(open('data/real/us/media/coverage.json'))['refreshes'][-1];print(r['dioceses_left'],r['stopped'] or '-')")"
+    case "$STOP" in -|deadline) ;; *) echo "::warning::stopped: $STOP"; exit 0;; esac
+    [ "$LEFT" = 0 ] && break
+  done
+  export MEDIA_DEADLINE=$END
+  if [ "$(date +%s)" -lt "$END" ]; then
+    echo "== California: tabs of the catalogued channels"
+    cp "$CA_OUT/_inputs/candidates.json" "$CA_OUT/_inputs/parish_index.json" "$CA_RAW/"
+    python3 -I ingest/california/media_known.py && python3 -I -u ingest/california/media_feed.py || echo "::warning::California refresh exited non-zero"
+    if [ -f "$CA_RAW/blocked.json" ]; then cp "$CA_RAW/blocked.json" "$CA_OUT/_blocked.json"; fi
+    save "$CA_OUT" "YouTube catalog: California refresh (Actions $(date -u +%FT%H:%MZ))"
+  fi
+  exit 0
+fi
 
 # ---------------------------------------------------------------- California
 CA_RAW=data/raw/california/youtube

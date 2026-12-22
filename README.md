@@ -28,6 +28,11 @@ Diocese lists land in `data/real/us/dioceses/<slug>/parishes.json` labelled `way
 their existing file with `crawl_status: wayback-<date>`, and their schedule rows stay `needs_review`. See
 `data/real/us/wayback/README.md`; resume with `python3 -u ingest/us/wayback/run.py --minutes 110 --git`.
 
+**Media refresh** (job `media`, input `media_mode=refresh`, the default; dispatch only): re-reads the public /videos and
+/streams tabs of the YouTube channels already catalogued, longest-ago first, one request every 2 s, one job. No link is
+resolved and no ownership is checked again (`media_mode=full` does that). A channel that cannot be read keeps its earlier
+entry. Each run's numbers: `refreshes` in `data/real/us/media/coverage.json`.
+
 **Privacy**: the crawl keeps institutional information only — parish names, addresses, office phone and office e-mail,
 websites, Mass and confession times, public groups and events. It does not keep anything about private individuals
 (parishioners, the sick, the deceased, donors, lay volunteers' names or contact details); `ingest/public/privacy.py`

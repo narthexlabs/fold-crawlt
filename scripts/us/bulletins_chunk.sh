@@ -7,10 +7,7 @@ set -u
 cd "$(git rev-parse --show-toplevel)"
 MIN="${1:-100}"
 TRAILER=$'\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01SXKUYETifPNNjUVPkZ7qG5'
-push() {
-  git pull --rebase --autostash -q origin main || { git rebase --abort 2>/dev/null; return 1; }
-  git push -q origin HEAD:main || { git pull --rebase --autostash -q origin main && git push -q origin HEAD:main; }
-}
+push() { bash scripts/push_main.sh; }
 exec 9>/tmp/bulletins_chunk.lock; flock -n 9 || { echo "another bulletins chunk is running"; exit 4; }
 git pull --rebase --autostash -q origin main
 python3 -I ingest/us/bulletins/run.py --minutes "$MIN"

@@ -5,7 +5,9 @@ ingest/california/media_*.py; Oakland: data/real/media/). Reuses the California 
     python3 -I ingest/us/media/run.py fetch     # network: each link -> its channel's public /about page (1 request / 2 s)
     python3 -I ingest/us/media/run.py verify    # offline: ownership check (verified / probable / unverified / borrowed)
     python3 -I ingest/us/media/run.py feed      # network: /videos + /streams tabs, privacy screen, ranking, per-diocese files
-    python3 -I ingest/us/media/run.py all       # the four in order (what the GitHub runner job `media` runs)
+    python3 -I ingest/us/media/run.py all       # the four in order (GitHub runner job `media`, media_mode=full)
+    python3 -I ingest/us/media/run.py refresh   # network: ONLY the tabs again, for the channels already catalogued in
+                                                # data/real/us/media/dioceses/*.json (media_mode=refresh, the default)
 
 The rules are the California ones (ingest/california/media_common.py): youtube.com only, one request every 2 s across the
 process, robots.txt honoured (/feeds/videos.xml and /results are disallowed and never requested), the honest FindTheChurch
@@ -18,6 +20,10 @@ own site. probable = the name matches with nothing else. Only verified and proba
 National differences: a parish is one crawled website (data/real/us/sites/<diocese>/<domain>.json; one site may serve
 several parishes, so every name/city pair on the site is tried); the "another city" check uses cities of the same state;
 a link found only on parishes of `unassigned-<st>` counts as compatible with the dioceses whose see is in that state.
+
+Refresh: ownership is not asked again. The committed diocese files name every verified / probable channel; the dioceses read
+longest ago come first, those read within MEDIA_TAB_MAX_AGE_H (default 72) are skipped, and a channel whose tabs could not be
+read this time keeps its earlier entry (its old `tabs_fetched_at` says so).
 
 Feed (per diocese, incremental): a diocese's file is written once all its channels' tabs are read, so a run that stops at
 the deadline still commits the dioceses it finished. Videos: the last 25 uploads; streams: live, upcoming and the last
@@ -54,6 +60,7 @@ DIOCESE_PAGES = OUT / "_inputs" / "diocese_pages.json"
 GEN = "ingest/us/media/run.py"
 
 UPLOADS, STREAMS_MAX, STREAM_DAYS = 25, 15, 30
+TAB_MAX_AGE_H = float(os.environ.get("MEDIA_TAB_MAX_AGE_H") or 72)      # a channel's listing pages older than this are read again
 CANDIDATES_PER_DIOCESE, RECENT_PER_CHANNEL, NATIONAL_TOP = 100, 6, 200
 
 
@@ -358,14 +365,18 @@ def _import_feed_modules():
     return fb, media_privacy, media_feed
 
 
-def read_channel(yt, fb, media_privacy, c: dict, owner: tuple, counts: collections.Counter) -> dict | None:
+def read_channel(yt, fb, media_privacy, c: dict, owner: tuple, counts: collections.Counter, keep_on_failure: bool = False) -> dict | None:
     """Both tabs of one channel -> {'items', 'quarantine', 'stats'}; None when the run stopped before reading it."""
     owner_id, owner_name, org_type, slug, parish_id = owner
     cid = c["channel_id"]
-    rv = yt.get(f"https://www.youtube.com/channel/{cid}/videos")
-    rs = yt.get(f"https://www.youtube.com/channel/{cid}/streams")
+    rv = yt.get(f"https://www.youtube.com/channel/{cid}/videos", max_age_h=TAB_MAX_AGE_H)
+    rs = yt.get(f"https://www.youtube.com/channel/{cid}/streams", max_age_h=TAB_MAX_AGE_H)
     if yt.stopped and yt.stopped in (rv.get("error"), rs.get("error")):
         return None
+    unread = [f"{t}: {r.get('error') or 'http ' + str(r.get('status'))}" for t, r in (("videos", rv), ("streams", rs))
+              if r.get("data") is None and r.get("status") != 404]
+    if unread and keep_on_failure:
+        return {"failed": "; ".join(unread)}
     items, quarantine = [], []
     vids = []
     for r, tab in ((rv, "videos"), (rs, "streams")):
@@ -446,24 +457,39 @@ def feed() -> None:
         by_dio[c["diocese"]].append(("diocese", c))
     for c in chans:
         by_dio[c["diocese"]].append(("parish", c))
-    ITEMS.mkdir(parents=True, exist_ok=True)
-    (OUT / "dioceses").mkdir(parents=True, exist_ok=True)
     yt = mc.YouTube()
     order = sorted(by_dio, key=lambda s: (s.startswith("unassigned-"), s))
-    done = 0
+    read_dioceses(by_dio, order, yt, fb, media_privacy, media_feed)
+    summarize(ver, by_dio, not yt.stopped, yt, media_feed)
+
+
+def read_dioceses(by_dio: dict, order: list[str], yt, fb, media_privacy, media_feed, old_docs: dict[str, dict] | None = None) -> collections.Counter:
+    """Read both tabs of every channel, diocese by diocese; a diocese's file is written when all its channels are read.
+    old_docs (refresh): the committed files; a channel that could not be read keeps its earlier entry, items and quarantine."""
+    ITEMS.mkdir(parents=True, exist_ok=True)
+    (OUT / "dioceses").mkdir(parents=True, exist_ok=True)
+    done, tally = 0, collections.Counter()
     for slug in order:
         counts = collections.Counter()
-        items, quarantine, ch_out = [], [], []
+        items, quarantine, ch_out, kept_cands, kept_quar = [], [], [], [], []
+        old = (old_docs or {}).get(slug)
         stopped = False
         for kind, c in by_dio[slug]:
             if kind == "diocese":
                 owner = (slug, DIO[slug]["name"], "diocese", slug, None)
             else:
                 owner = (c["owner_id"], c["owner_name"], c["owner_type"], slug, c["owner_id"])
-            got = read_channel(yt, fb, media_privacy, c, owner, counts)
+            got = read_channel(yt, fb, media_privacy, c, owner, counts, keep_on_failure=old is not None)
             if got is None:
                 stopped = True
                 break
+            if got.get("failed"):
+                counts["channels_kept_from_earlier_read"] += 1
+                ch_out.append({**c, "refresh_failed": {"at": mc.now_iso(), "why": got["failed"]}})
+                kept_cands += [x for x in old.get("candidates") or [] if x.get("org_id") == owner[0] and x.get("channel") == c["title"]]
+                kept_quar += [q for q in old.get("quarantine") or [] if q.get("org_id") == owner[0]]
+                continue
+            counts["channels_read"] += 1
             items += got["items"]
             quarantine += got["quarantine"]
             recent = sorted((i for i in got["items"] if i["published_at"]), key=lambda i: i["published_at"], reverse=True)[:RECENT_PER_CHANNEL]
@@ -488,15 +514,71 @@ def feed() -> None:
                           "excluded_by_reason": dict(collections.Counter((rk[i["id"]]["excluded_reason"] or "on feed").split(":")[0] for i in items)),
                           "by_content_type": dict(collections.Counter(rk[i["id"]]["content_type"] for i in items)),
                           "pipeline": dict(counts)},
-               "candidates": [media_feed.slim(i, rk[i["id"]]) for i in on[:CANDIDATES_PER_DIOCESE]],
+               "candidates": [media_feed.slim(i, rk[i["id"]]) for i in on[:CANDIDATES_PER_DIOCESE]] + kept_cands,
                "channels": ch_out,
-               "quarantine": [{k: q[k] for k in ("id", "org_id", "published_at", "reason", "title_redacted")} for q in quarantine]}
+               "quarantine": [{k: q[k] for k in ("id", "org_id", "published_at", "reason", "title_redacted")} for q in quarantine] + kept_quar}
+        if old is not None:
+            before, after = _ids(old), _ids(doc)
+            tally["items_new"] += len(after - before)
+            tally["channels_read"] += counts["channels_read"]
+            tally["channels_kept"] += counts["channels_kept_from_earlier_read"]
         (OUT / "dioceses" / f"{slug}.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")) + "\n")
         done += 1
         print(f"  {slug}: {len(ch_out)} channels, {len(items)} videos, {len(on)} on its list, {len(quarantine)} quarantined; "
               f"requests {yt.requests_made}, cache hits {yt.cache_hits}", flush=True)
-    complete = not yt.stopped
-    summarize(ver, by_dio, complete, yt, media_feed)
+    tally["dioceses"] = done
+    return tally
+
+
+def _ids(doc: dict) -> set[str]:
+    return {x["id"] for x in doc.get("candidates") or []} | {r["id"] for c in doc.get("channels") or [] for r in c.get("recent") or []}
+
+
+def _newest(docs) -> str:
+    now = mc.now_iso()
+    return max((r["published_at"] for d in docs for c in d["channels"] for r in c.get("recent") or []
+                if r.get("published_at") and not r.get("is_upcoming") and r["published_at"] <= now), default="")
+
+
+def refresh() -> int:
+    """Re-read the /videos and /streams tabs of the channels already catalogued. No link is resolved, no About page asked for."""
+    fb, media_privacy, media_feed = _import_feed_modules()
+    docs = {f.stem: json.loads(f.read_text()) for f in sorted((OUT / "dioceses").glob("*.json"))}
+    newest_before = _newest(docs.values())
+    by_dio = {s: [("diocese" if c.get("owner_type") == "diocese" else "parish", c) for c in d["channels"]] for s, d in docs.items()}
+
+    def oldest(slug: str) -> str:
+        return min((c.get("tabs_fetched_at") or "" for _, c in by_dio[slug]), default="")
+
+    def due(slug: str) -> bool:
+        # the file is fresh once every channel was read, or tried and kept, since the cut-off
+        cut = datetime.fromtimestamp(datetime.now(timezone.utc).timestamp() - TAB_MAX_AGE_H * 3600, timezone.utc).isoformat()
+        return any(max(c.get("tabs_fetched_at") or "", (c.get("refresh_failed") or {}).get("at") or "") < cut for _, c in by_dio[slug])
+
+    order = sorted((s for s in by_dio if due(s)), key=lambda s: (oldest(s)[:10], s.startswith("unassigned-"), s))
+    print(f"refresh: {len(order)} of {len(docs)} diocese files due, {sum(len(by_dio[s]) for s in order)} channels; newest item {newest_before}", flush=True)
+    yt = mc.YouTube()
+    tally = read_dioceses(by_dio, order, yt, fb, media_privacy, media_feed, old_docs=docs)
+    docs = {f.stem: json.loads(f.read_text()) for f in sorted((OUT / "dioceses").glob("*.json"))}
+    by_dio = {s: [(None, c) for c in d["channels"]] for s, d in docs.items()}
+    left = sum(1 for s in docs if due(s))
+    cov_f = OUT / "coverage.json"
+    cov = json.loads(cov_f.read_text()) if cov_f.exists() else {"dioceses": {}}
+    for s, d in docs.items():
+        cov["dioceses"].setdefault(s, {}).update(
+            videos_kept=d["counts"]["videos_kept"], on_feed_candidates=d["counts"]["on_feed"], quarantined=d["counts"]["quarantined"],
+            channels_active_45d=sum(1 for c in d["channels"] if c.get("activity_status") == "active"),
+            channels_streamed_last_30d=sum(1 for c in d["channels"] if (c.get("livestream") or {}).get("streams_last_30d")))
+    cov["totals"] = dict(sum((collections.Counter(v) for v in cov["dioceses"].values()), collections.Counter()))
+    line = {"at": mc.now_iso(), "newest_item_before": newest_before, "newest_item_after": _newest(docs.values()), **dict(tally),
+            "dioceses_left": left, "requests": yt.requests_made, "cache_hits": yt.cache_hits, "errors": yt.errors, "stopped": yt.stopped}
+    cov["generated_at"], cov["complete"] = line["at"], left == 0
+    cov["refreshes"] = ((cov.get("refreshes") or []) + [line])[-40:]
+    cov_f.write_text(json.dumps(cov, ensure_ascii=False, indent=1) + "\n")
+    print("REFRESH " + json.dumps(line), flush=True)
+    if not left and all((ITEMS / f"{s}.json").exists() for s in docs):
+        write_national(media_feed)
+    return left
 
 
 def summarize(ver: dict, by_dio: dict, complete: bool, yt, media_feed) -> None:
@@ -552,6 +634,10 @@ def summarize(ver: dict, by_dio: dict, complete: bool, yt, media_feed) -> None:
     if not complete:
         print("national ranking waits until every diocese is read", flush=True)
         return
+    write_national(media_feed)
+
+
+def write_national(media_feed) -> None:
     items = []
     for f in sorted(ITEMS.glob("*.json")):
         items += json.loads(f.read_text())["items"]
@@ -583,3 +669,5 @@ if __name__ == "__main__":
         verify()
     if cmd in ("feed", "all"):
         feed()
+    if cmd == "refresh":
+        refresh()
