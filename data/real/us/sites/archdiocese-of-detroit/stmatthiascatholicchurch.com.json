@@ -23,7 +23,7 @@
  "final_url": "https://stmatthiascatholicchurch.com/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "timeout",
+ "robots_note": "ok",
  "pages": [
   {
    "category": "home",
@@ -131,8 +131,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T21:47:47+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:53:36+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -168,7 +168,7 @@
    "language": null,
    "raw": "8:30 am Mass",
    "source_url": "https://stmatthiascatholicchurch.com/",
-   "fetched_at": "2026-11-01T22:15:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -181,7 +181,7 @@
    "language": "Spanish",
    "raw": "10:00 am Spanish Mass",
    "source_url": "https://stmatthiascatholicchurch.com/",
-   "fetched_at": "2026-11-01T22:15:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -194,7 +194,7 @@
    "language": null,
    "raw": "11:30 am Mass",
    "source_url": "https://stmatthiascatholicchurch.com/",
-   "fetched_at": "2026-11-01T22:15:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -207,7 +207,7 @@
    "language": null,
    "raw": "Daily Mass:: 9:00 am- Tuesday, Wednesday, Thursday",
    "source_url": "https://stmatthiascatholicchurch.com/",
-   "fetched_at": "2026-11-01T22:15:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -221,7 +221,7 @@
    "language": null,
    "raw": "Daily Mass:: 9:00 am- Tuesday, Wednesday, Thursday",
    "source_url": "https://stmatthiascatholicchurch.com/",
-   "fetched_at": "2026-11-01T22:15:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -237,7 +237,7 @@
    "language": null,
    "raw": "Daily Mass:: 9:00 am- Tuesday, Wednesday, Thursday",
    "source_url": "https://stmatthiascatholicchurch.com/",
-   "fetched_at": "2026-11-01T22:15:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -248,7 +248,7 @@
   }
  ],
  "source_url": "https://stmatthiascatholicchurch.com/",
- "fetched_at": "2026-11-01T22:15:52+00:00",
+ "fetched_at": "2026-12-22T09:48:42+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -297,14 +297,27 @@
   "private_name_risk": 2
  },
  "event_counts": {
-  "window_start": "2026-11-03",
-  "window_end_exclusive": "2027-02-01",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:48:38+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 7,
+  "rows_confirmed": 6,
+  "rows_new_held": 1,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 1
  },
  "office_contact": {
   "email": null,
@@ -317,8 +330,5 @@
   },
   "fetched_at": "2026-11-01T22:15:52+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

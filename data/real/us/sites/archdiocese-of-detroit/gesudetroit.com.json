@@ -319,8 +319,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:30:10+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:51:22+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -365,7 +365,7 @@
    "language": null,
    "raw": "Mass Times: Saturday 4:00 pm",
    "source_url": "https://gesudetroit.org/",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -378,7 +378,7 @@
    "language": null,
    "raw": "Mass Times: Sunday 8:00 am and 10:30 am",
    "source_url": "https://gesudetroit.org/",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -391,7 +391,7 @@
    "language": null,
    "raw": "Mass Times: Sunday 8:00 am and 10:30 am",
    "source_url": "https://gesudetroit.org/",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -404,7 +404,7 @@
    "language": null,
    "raw": "[Gesu] Weekday Mass is at 5:30 pm in the day chapel of Gesu Church.",
    "source_url": "https://gesudetroit.org/",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -419,7 +419,7 @@
    "language": null,
    "raw": "[Gesu] Weekday Mass is at 5:30 pm in the day chapel of Gesu Church.",
    "source_url": "https://gesudetroit.org/",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -434,7 +434,7 @@
    "language": null,
    "raw": "[Gesu] Weekday Mass is at 5:30 pm in the day chapel of Gesu Church.",
    "source_url": "https://gesudetroit.org/",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -449,7 +449,7 @@
    "language": null,
    "raw": "[Gesu] Weekday Mass is at 5:30 pm in the day chapel of Gesu Church.",
    "source_url": "https://gesudetroit.org/",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -464,7 +464,7 @@
    "language": null,
    "raw": "[Gesu] Weekday Mass is at 5:30 pm in the day chapel of Gesu Church.",
    "source_url": "https://gesudetroit.org/",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -479,7 +479,7 @@
    "language": null,
    "raw": "Confessions are heard in the church on Saturdays from 3:00 until 3:45 pm, or by appointment.",
    "source_url": "https://gesudetroit.org/",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -492,7 +492,7 @@
    "language": null,
    "raw": "Mass: Solemnity of ALL SAINTS, November 1, 2026 – 10:30AM",
    "source_url": "https://gesudetroit.org/live-streamed-masses/",
-   "fetched_at": "2026-11-01T18:51:48+00:00",
+   "fetched_at": "2026-12-22T09:48:42+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -501,7 +501,7 @@
   }
  ],
  "source_url": "http://gesudetroit.com/",
- "fetched_at": "2026-11-01T18:51:54+00:00",
+ "fetched_at": "2026-12-22T09:48:43+00:00",
  "redirected_off_host": "gesudetroit.org",
  "topup": {
   "kinds": [
@@ -551,14 +551,26 @@
   "label_not_group": 1
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:48:38+00:00",
+  "status": "ok",
+  "pages_read": 4,
+  "rows_before": 10,
+  "rows_confirmed": 10,
+  "rows_new_held": 1,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": "info@gesudetroit.org",
@@ -572,8 +584,5 @@
   },
   "fetched_at": "2026-11-01T18:51:53+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

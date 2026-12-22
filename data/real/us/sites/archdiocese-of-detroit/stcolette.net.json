@@ -81,6 +81,12 @@
    "url": "https://www.stcolette.net/sacraments",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://www.stcolette.net/copy-of-copy-of-calendar",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -286,8 +292,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "1a8b39ca8c34",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:30:59+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:53:05+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -321,7 +327,7 @@
    "language": null,
    "raw": "Mass: 4:00 PM Fr. Jim Smalarz",
    "source_url": "https://www.stcolette.net/liturgical-schedules",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -334,7 +340,7 @@
    "language": null,
    "raw": "Mass: 8:00 AM Fr. Jim Smalarz",
    "source_url": "https://www.stcolette.net/liturgical-schedules",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -347,7 +353,7 @@
    "language": null,
    "raw": "Mass: 10:00 AM Fr. Jim Smalarz",
    "source_url": "https://www.stcolette.net/liturgical-schedules",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -360,7 +366,7 @@
    "language": null,
    "raw": "Mass: 12:00 PM Fr. Jim Smalarz",
    "source_url": "https://www.stcolette.net/liturgical-schedules",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -373,7 +379,7 @@
    "language": null,
    "raw": "Saturday Vigil | 4pm",
    "source_url": "https://www.stcolette.net/mass-times",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:41+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -386,7 +392,7 @@
    "language": null,
    "raw": "Weekday Masses: Tuesday | 9am",
    "source_url": "https://www.stcolette.net/mass-times",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:41+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -399,7 +405,7 @@
    "language": null,
    "raw": "Weekday Masses: Wednesday | 9am",
    "source_url": "https://www.stcolette.net/mass-times",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:41+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -412,7 +418,7 @@
    "language": null,
    "raw": "Weekday Masses: Friday | 9am",
    "source_url": "https://www.stcolette.net/mass-times",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:41+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -425,7 +431,7 @@
    "language": null,
    "raw": "Confession: Saturday | 2pm - 2:45pm",
    "source_url": "https://www.stcolette.net/mass-times",
-   "fetched_at": "2026-11-01T18:51:45+00:00",
+   "fetched_at": "2026-12-22T09:48:41+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -433,7 +439,7 @@
   }
  ],
  "source_url": "http://stcolette.net/",
- "fetched_at": "2026-11-01T18:51:52+00:00",
+ "fetched_at": "2026-12-22T09:48:44+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -475,14 +481,29 @@
   "label_not_group": 4
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:48:38+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 9,
+  "rows_confirmed": 9,
+  "rows_new_held": 4,
+  "held_because": "christmas",
+  "pages_failed": {
+   "not_found": 1
+  }
  },
  "office_contact": {
   "email": "parishoffice@stcolette.net",
@@ -496,8 +517,5 @@
   },
   "fetched_at": "2026-11-01T18:51:51+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

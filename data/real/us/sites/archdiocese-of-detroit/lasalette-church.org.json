@@ -69,6 +69,16 @@
  "groups": [],
  "calendar_feeds": [
   {
+   "feed_id": "lasalette-church.org:calendarwiz_page:55d873d1",
+   "type": "calendarwiz_page",
+   "platform": "CalendarWiz",
+   "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=olls&jsenabled=0",
+   "page_url": "https://www.lasalette-church.org/calendar.html",
+   "label": null,
+   "status": "blocked",
+   "note": "CalendarWiz calendar: HTTP robots_disallowed"
+  },
+  {
    "feed_id": "lasalette-church.org:calendarwiz_rss:1eddb425",
    "type": "calendarwiz_rss",
    "platform": "CalendarWiz",
@@ -118,7 +128,7 @@
    "language": null,
    "raw": "MASS SCHEDULE: Saturday at 4:30 p.m.",
    "source_url": "https://www.lasalette-church.org/mass-times.html",
-   "fetched_at": "2026-11-01T07:19:48+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -131,7 +141,7 @@
    "language": null,
    "raw": "MASS SCHEDULE: Sunday at 9:30 a.m.",
    "source_url": "https://www.lasalette-church.org/mass-times.html",
-   "fetched_at": "2026-11-01T07:19:48+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -144,7 +154,7 @@
    "language": null,
    "raw": "Tuesday 9:00 a.m. [Mass intention withheld]",
    "source_url": "https://www.lasalette-church.org/mass-times.html",
-   "fetched_at": "2026-11-01T07:19:48+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -157,7 +167,7 @@
    "language": null,
    "raw": "MASS SCHEDULE: 7:00 p.m. Wednesday at La Salette in the Parish Activities Building Chapel",
    "source_url": "https://www.lasalette-church.org/mass-times.html",
-   "fetched_at": "2026-11-01T07:19:48+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -170,7 +180,7 @@
    "language": null,
    "raw": "Thursday 9:00 a.m. 7 p.m. Thursday [Mass intention withheld]",
    "source_url": "https://www.lasalette-church.org/mass-times.html",
-   "fetched_at": "2026-11-01T07:19:48+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -183,7 +193,7 @@
    "language": null,
    "raw": "MASS SCHEDULE: 8:45 a.m. Friday at La Salette in the Parish Activities Building Chapel",
    "source_url": "https://www.lasalette-church.org/mass-times.html",
-   "fetched_at": "2026-11-01T07:19:48+00:00",
+   "fetched_at": "2026-12-22T09:48:40+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -191,7 +201,7 @@
   }
  ],
  "source_url": "http://www.lasalette-church.org/",
- "fetched_at": "2026-11-01T07:19:53+00:00",
+ "fetched_at": "2026-12-22T09:48:43+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -229,14 +239,24 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:48:38+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 6,
+  "rows_confirmed": 6
  },
  "office_contact": {
   "email": "office@lasalette-church.org",
@@ -249,9 +269,5 @@
   },
   "fetched_at": "2026-11-01T07:19:46+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()",
-  "intentions_withheld": 2
  }
 }

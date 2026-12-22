@@ -75,8 +75,8 @@
    "status": "active",
    "note": "Google Calendar public feed (embedded on page)",
    "last_fetch": {
-    "status": 404,
-    "fetched_at": "2026-11-03T16:09:29+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:52:40+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -94,8 +94,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "5f51b2cde726",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T16:09:31+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:52:40+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -129,7 +129,7 @@
    "language": "English",
    "raw": "• 12:00 p.m. Sunday Mass (English)",
    "source_url": "https://saintmaryofredford.church/",
-   "fetched_at": "2026-11-01T22:15:25+00:00",
+   "fetched_at": "2026-12-22T09:48:39+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -142,7 +142,7 @@
    "language": "Latin/English",
    "raw": "• 5:00 p.m. Vespers & Benediction (Latin & English)",
    "source_url": "https://saintmaryofredford.church/",
-   "fetched_at": "2026-11-01T22:15:25+00:00",
+   "fetched_at": "2026-12-22T09:48:39+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -150,7 +150,7 @@
   }
  ],
  "source_url": "https://saintmaryofredford.church/",
- "fetched_at": "2026-11-01T22:15:36+00:00",
+ "fetched_at": "2026-12-22T09:48:42+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -186,14 +186,24 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-03",
-  "window_end_exclusive": "2027-02-01",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:48:38+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 2,
+  "rows_confirmed": 2
  },
  "office_contact": {
   "email": null,
@@ -205,8 +215,5 @@
   },
   "fetched_at": "2026-11-01T22:15:25+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
