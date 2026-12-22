@@ -23,7 +23,7 @@
  "final_url": "https://www.stannscarthage.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "ok",
+ "robots_note": "timeout",
  "pages": [
   {
    "category": "home",
@@ -243,8 +243,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "e03ece7bd242",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-05T06:34:34+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:08:57+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -272,7 +272,7 @@
    "language": null,
    "raw": "Weekend Mass Times: 4:00 pm",
    "source_url": "https://www.stannscarthage.org/",
-   "fetched_at": "2026-11-01T17:27:24+00:00",
+   "fetched_at": "2026-12-22T10:07:29+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -285,7 +285,7 @@
    "language": null,
    "raw": "Weekend Mass Times: 9:45am | 11:15am (Spanish)",
    "source_url": "https://www.stannscarthage.org/",
-   "fetched_at": "2026-11-01T17:27:24+00:00",
+   "fetched_at": "2026-12-22T10:07:29+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -298,7 +298,7 @@
    "language": "Spanish",
    "raw": "Weekend Mass Times: 9:45am | 11:15am (Spanish)",
    "source_url": "https://www.stannscarthage.org/",
-   "fetched_at": "2026-11-01T17:27:24+00:00",
+   "fetched_at": "2026-12-22T10:07:29+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -311,7 +311,7 @@
    "language": null,
    "raw": "Weekday Masses: Tuesday | 8:30 am",
    "source_url": "https://www.stannscarthage.org/",
-   "fetched_at": "2026-11-01T17:27:24+00:00",
+   "fetched_at": "2026-12-22T10:07:29+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -324,7 +324,7 @@
    "language": null,
    "raw": "Weekday Masses: Wednesday | 8:30 am",
    "source_url": "https://www.stannscarthage.org/",
-   "fetched_at": "2026-11-01T17:27:24+00:00",
+   "fetched_at": "2026-12-22T10:07:29+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -337,7 +337,7 @@
    "language": "Spanish",
    "raw": "Weekday Masses: Thursday | 6:00 pm (Spanish)",
    "source_url": "https://www.stannscarthage.org/",
-   "fetched_at": "2026-11-01T17:27:24+00:00",
+   "fetched_at": "2026-12-22T10:07:29+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -350,7 +350,7 @@
    "language": null,
    "raw": "Weekday Masses: Friday | 8:30 am",
    "source_url": "https://www.stannscarthage.org/",
-   "fetched_at": "2026-11-01T17:27:24+00:00",
+   "fetched_at": "2026-12-22T10:07:29+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -363,7 +363,7 @@
    "language": null,
    "raw": "Confession: Thursday | 5:00 - 5:50 pm",
    "source_url": "https://www.stannscarthage.org/",
-   "fetched_at": "2026-11-01T17:27:24+00:00",
+   "fetched_at": "2026-12-22T10:07:29+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -376,7 +376,7 @@
    "language": null,
    "raw": "Confession: Saturday | 3:00 - 3:50 pm",
    "source_url": "https://www.stannscarthage.org/",
-   "fetched_at": "2026-11-01T17:27:24+00:00",
+   "fetched_at": "2026-12-22T10:07:29+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -389,7 +389,7 @@
    "language": null,
    "raw": "Adoration: Thursday | 3:00pm - 5:45 pm",
    "source_url": "https://www.stannscarthage.org/",
-   "fetched_at": "2026-11-01T17:27:24+00:00",
+   "fetched_at": "2026-12-22T10:07:29+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -397,7 +397,7 @@
   }
  ],
  "source_url": "https://www.stannscarthage.org/",
- "fetched_at": "2026-11-01T17:27:32+00:00",
+ "fetched_at": "2026-12-22T10:07:30+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -433,14 +433,24 @@
   "sacrament_prep": 2
  },
  "event_counts": {
-  "window_start": "2026-11-05",
-  "window_end_exclusive": "2027-02-03",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:07:17+00:00",
+  "status": "ok",
+  "pages_read": 2,
+  "rows_before": 10,
+  "rows_confirmed": 10
  },
  "office_contact": {
   "email": "stannschurch@stannscarthage.com",
@@ -454,8 +464,5 @@
   },
   "fetched_at": "2026-11-01T17:27:31+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
