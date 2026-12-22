@@ -157,8 +157,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "a68bec2fc6f2",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:36:00+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:02:37+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -179,7 +179,7 @@
    "language": null,
    "raw": "Newman Center Mass Times: Sunday: 11 a.m.",
    "source_url": "https://newmantruman.org/faith/sacraments/",
-   "fetched_at": "2026-11-01T22:15:28+00:00",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -192,7 +192,7 @@
    "language": null,
    "raw": "Newman Center Mass Times: Wednesday: 8 p.m.",
    "source_url": "https://newmantruman.org/faith/sacraments/",
-   "fetched_at": "2026-11-01T22:15:28+00:00",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -205,7 +205,7 @@
    "language": null,
    "raw": "Mary Immaculate Mass Times: Saturday: 5:30 p.m.",
    "source_url": "https://newmantruman.org/faith/sacraments/",
-   "fetched_at": "2026-11-01T22:15:28+00:00",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -218,7 +218,7 @@
    "language": null,
    "raw": "Mary Immaculate Mass Times: Sunday: 9 a.m.",
    "source_url": "https://newmantruman.org/faith/sacraments/",
-   "fetched_at": "2026-11-01T22:15:28+00:00",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -231,7 +231,7 @@
    "language": null,
    "raw": "Mary Immaculate Mass Times: Tuesday: 5:30 p.m.",
    "source_url": "https://newmantruman.org/faith/sacraments/",
-   "fetched_at": "2026-11-01T22:15:28+00:00",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -244,7 +244,7 @@
    "language": null,
    "raw": "Mary Immaculate Mass Times: Thursday: 8 a.m.",
    "source_url": "https://newmantruman.org/faith/sacraments/",
-   "fetched_at": "2026-11-01T22:15:28+00:00",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -257,7 +257,7 @@
    "language": null,
    "raw": "Mary Immaculate Mass Times: Friday: 7 a.m.",
    "source_url": "https://newmantruman.org/faith/sacraments/",
-   "fetched_at": "2026-11-01T22:15:28+00:00",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -270,7 +270,7 @@
    "language": null,
    "raw": "Reconciliation: Newman Times: Wednesday 7:00 PM, or by appointment",
    "source_url": "https://newmantruman.org/faith/sacraments/",
-   "fetched_at": "2026-11-01T22:15:28+00:00",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -283,7 +283,7 @@
    "language": null,
    "raw": "Reconciliation: MI Times: Saturday 4:30 PM, or by appointment",
    "source_url": "https://newmantruman.org/faith/sacraments/",
-   "fetched_at": "2026-11-01T22:15:28+00:00",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -296,7 +296,7 @@
    "language": null,
    "raw": "Adoration of the Blessed Sacrament: Thursdays (9 a.m. – 9 p.m.), with Benediction at 9:00 PM when school is in session.",
    "source_url": "https://newmantruman.org/faith/sacraments/",
-   "fetched_at": "2026-11-01T22:15:28+00:00",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -304,7 +304,7 @@
   }
  ],
  "source_url": "http://www.newmantruman.org/",
- "fetched_at": "2026-11-01T22:15:36+00:00",
+ "fetched_at": "2026-12-22T09:55:30+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -351,14 +351,24 @@
   "unmatched": 1
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:55:26+00:00",
+  "status": "ok",
+  "pages_read": 4,
+  "rows_before": 10,
+  "rows_confirmed": 10
  },
  "office_contact": {
   "email": "info@newmantruman.org",
@@ -371,8 +381,5 @@
   },
   "fetched_at": "2026-11-01T22:15:35+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

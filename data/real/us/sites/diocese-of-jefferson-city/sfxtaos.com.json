@@ -20,7 +20,7 @@
  "final_url": "https://sfxtaos.com/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "timeout",
+ "robots_note": "ok",
  "pages": [
   {
    "category": "home",
@@ -37,26 +37,38 @@
   {
    "category": "ministries",
    "url": "https://sfxtaos.com/faith-formation/",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "calendar",
    "url": "https://sfxtaos.com/gym-calendar/",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "calendar",
    "url": "https://sfxtaos.com/home-lunch-calendars/",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "contact",
    "url": "https://sfxtaos.com/contact-us/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://sfxtaos.com/reconciliation/",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "adoration",
+   "url": "https://sfxtaos.com/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -67,11 +79,28 @@
  },
  "template": "wordpress-rest+html",
  "groups": [],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "sfxtaos.com:ics:50ac7d64",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/sfxtaos.com_e98ca24a8a650db3d94f009000de04f7%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://sfxtaos.com/gym-calendar/",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:02:50+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {},
  "bulletin": {
-  "url": "https://sfxtaos.com/wp-content/uploads/2026/10/Ministers-for-Bulletin-Nov-1028.pdf",
+  "url": "https://sfxtaos.com/wp-content/uploads/2026/12/Ministers-for-Bulletin-Dec-1.pdf",
   "date": null,
   "kind": "pdf",
   "text": "Lit. Ministers",
@@ -79,7 +108,7 @@
  },
  "schedule_rows": [],
  "source_url": "http://www.sfxtaos.com/",
- "fetched_at": "2026-11-01T02:15:33+00:00",
+ "fetched_at": "2026-12-22T09:55:38+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -100,8 +129,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -123,5 +152,12 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:55:38+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 0,
+  "rows_confirmed": 0
  }
 }
