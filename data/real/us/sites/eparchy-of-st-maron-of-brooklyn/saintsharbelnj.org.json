@@ -329,8 +329,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:32:42+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:12:22+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -354,7 +354,7 @@
    "language": "English",
    "raw": "Regular Mass Times: Saturday - 5 PM (English)",
    "source_url": "https://saintsharbelnj.org/",
-   "fetched_at": "2026-11-02T05:37:07+00:00",
+   "fetched_at": "2026-12-22T10:10:43+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -367,7 +367,7 @@
    "language": "English/Arabic",
    "raw": "Regular Mass Times: Sunday - 11 AM (English & Arabic)",
    "source_url": "https://saintsharbelnj.org/",
-   "fetched_at": "2026-11-02T05:37:07+00:00",
+   "fetched_at": "2026-12-22T10:10:43+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -380,7 +380,7 @@
    "language": null,
    "raw": "Eucharist Adoration takes place the first Thursday of every : in the Church for one hour 7 pm-8 pm",
    "source_url": "https://saintsharbelnj.org/divine-liturgy",
-   "fetched_at": "2026-11-02T05:37:08+00:00",
+   "fetched_at": "2026-12-22T10:10:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -393,7 +393,7 @@
    "language": null,
    "raw": "Eucharist Adoration takes place the first Thursday of every : in the Church for one hour 7 pm-8 pm",
    "source_url": "https://saintsharbelnj.org/divine-liturgy",
-   "fetched_at": "2026-11-02T05:37:08+00:00",
+   "fetched_at": "2026-12-22T10:10:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -406,7 +406,7 @@
    "language": null,
    "raw": "Divine Liturgy is celebrated in the Vigil of the Feast Day: (the evening before) 7:00 PM",
    "source_url": "https://saintsharbelnj.org/divine-liturgy",
-   "fetched_at": "2026-11-02T05:37:08+00:00",
+   "fetched_at": "2026-12-22T10:10:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -419,7 +419,7 @@
    "language": null,
    "raw": "Confessions: Saturday: 4:15 pm to 4:50 pm (before mass)",
    "source_url": "https://saintsharbelnj.org/divine-liturgy",
-   "fetched_at": "2026-11-02T05:37:08+00:00",
+   "fetched_at": "2026-12-22T10:10:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -432,7 +432,7 @@
    "language": null,
    "raw": "Confessions: Sunday: 10:15 am to 10:50 am (before mass)",
    "source_url": "https://saintsharbelnj.org/divine-liturgy",
-   "fetched_at": "2026-11-02T05:37:08+00:00",
+   "fetched_at": "2026-12-22T10:10:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -440,7 +440,7 @@
   }
  ],
  "source_url": "https://saintsharbelnj.org/",
- "fetched_at": "2026-11-02T05:37:14+00:00",
+ "fetched_at": "2026-12-22T10:10:47+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -488,14 +488,24 @@
   "noise": 8
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:10:41+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 7,
+  "rows_confirmed": 7
  },
  "office_contact": {
   "email": null,
@@ -508,8 +518,5 @@
   },
   "fetched_at": "2026-11-02T05:37:14+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
