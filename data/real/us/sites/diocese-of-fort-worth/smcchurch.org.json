@@ -41,6 +41,18 @@
    "class": "ok"
   },
   {
+   "category": "confession",
+   "url": "https://www.smcchurch.org/reconciliation6f690b19",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "liturgy",
+   "url": "https://www.smcchurch.org/new-page8df13a88",
+   "status": 200,
+   "class": "ok"
+  },
+  {
    "category": "ministries",
    "url": "https://www.smcchurch.org/getinvolved",
    "status": 200,
@@ -67,18 +79,6 @@
   {
    "category": "calendar",
    "url": "https://www.smcchurch.org/parish-events",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "confession",
-   "url": "https://www.smcchurch.org/reconciliation6f690b19",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "liturgy",
-   "url": "https://www.smcchurch.org/new-page8df13a88",
    "status": 200,
    "class": "ok"
   }
@@ -112,20 +112,14 @@
  ],
  "calendar_feeds": [
   {
-   "feed_id": "smcchurch.org:ics:71d23f10",
-   "type": "ics",
+   "feed_id": "smcchurch.org:ccb_page:0155a59d",
+   "type": "ccb_page",
    "platform": "CCB / Pushpay ChMS",
-   "url": "https://smcc.ccbchurch.com/w_calendar_sub.ics",
+   "url": "https://smcc.ccbchurch.com/goto/events/public",
    "page_url": "https://www.smcchurch.org/parish-calendar",
    "label": null,
-   "status": "active",
-   "note": "CCB public calendar iCal",
-   "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T01:27:06+00:00",
-    "events_in_window": 0,
-    "kept": 0
-   }
+   "status": "blocked",
+   "note": "CCB public events page: HTTP robots_disallowed"
   }
  ],
  "events": [],
@@ -157,8 +151,8 @@
    "time": "09:00-12:00",
    "language": null,
    "raw": "CLICK HERE to sign up for adoration!: Each remaining Friday in Nov, 9:00AM- 12:00PM",
-   "source_url": "https://www.smcchurch.org/eucharistic-adoration",
-   "fetched_at": "2026-11-01T01:26:02+00:00",
+   "source_url": "https://www.smcchurch.org/",
+   "fetched_at": "2026-12-22T09:53:19+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -171,7 +165,7 @@
    "language": "Spanish",
    "raw": "Saturday Vigil:5:00 PM: Sunday:7:30 AM, 9:00 AM, 11:00 AM, 1:00 PM (Español)",
    "source_url": "https://www.smcchurch.org/",
-   "fetched_at": "2026-11-01T01:26:00+00:00",
+   "fetched_at": "2026-12-22T09:53:19+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -184,7 +178,7 @@
    "language": null,
    "raw": "Confession Times: 4-6 PM",
    "source_url": "https://www.smcchurch.org/",
-   "fetched_at": "2026-11-01T01:26:00+00:00",
+   "fetched_at": "2026-12-22T09:53:19+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -197,7 +191,7 @@
    "language": null,
    "raw": "Confession Times: 9-11:00 AM",
    "source_url": "https://www.smcchurch.org/",
-   "fetched_at": "2026-11-01T01:26:00+00:00",
+   "fetched_at": "2026-12-22T09:53:19+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -210,7 +204,7 @@
    "language": "English",
    "raw": "What are Mass Times?: Saturday: 5:00PM (English)",
    "source_url": "https://www.smcchurch.org/im-new-here",
-   "fetched_at": "2026-11-01T01:26:02+00:00",
+   "fetched_at": "2026-12-22T09:53:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -223,7 +217,7 @@
    "language": "English",
    "raw": "What are Mass Times?: Sunday: 7:30AM (English)",
    "source_url": "https://www.smcchurch.org/im-new-here",
-   "fetched_at": "2026-11-01T01:26:02+00:00",
+   "fetched_at": "2026-12-22T09:53:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -236,7 +230,7 @@
    "language": "English",
    "raw": "What are Mass Times?: 9:00AM (English)",
    "source_url": "https://www.smcchurch.org/im-new-here",
-   "fetched_at": "2026-11-01T01:26:02+00:00",
+   "fetched_at": "2026-12-22T09:53:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -249,7 +243,7 @@
    "language": "English",
    "raw": "What are Mass Times?: 11:00AM (English)",
    "source_url": "https://www.smcchurch.org/im-new-here",
-   "fetched_at": "2026-11-01T01:26:02+00:00",
+   "fetched_at": "2026-12-22T09:53:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -262,7 +256,7 @@
    "language": "English",
    "raw": "What are Mass Times?: Weekdays: M, W-F: 8:30AM (English)",
    "source_url": "https://www.smcchurch.org/im-new-here",
-   "fetched_at": "2026-11-01T01:26:02+00:00",
+   "fetched_at": "2026-12-22T09:53:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -276,7 +270,7 @@
    "language": "English",
    "raw": "What are Mass Times?: Weekdays: M, W-F: 8:30AM (English)",
    "source_url": "https://www.smcchurch.org/im-new-here",
-   "fetched_at": "2026-11-01T01:26:02+00:00",
+   "fetched_at": "2026-12-22T09:53:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -290,7 +284,7 @@
    "language": "English",
    "raw": "What are Mass Times?: Weekdays: M, W-F: 8:30AM (English)",
    "source_url": "https://www.smcchurch.org/im-new-here",
-   "fetched_at": "2026-11-01T01:26:02+00:00",
+   "fetched_at": "2026-12-22T09:53:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -299,7 +293,7 @@
   }
  ],
  "source_url": "http://www.smcchurch.org/",
- "fetched_at": "2026-11-01T01:26:07+00:00",
+ "fetched_at": "2026-12-22T09:53:28+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -326,8 +320,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -362,5 +356,14 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:53:28+00:00",
+  "status": "ok",
+  "pages_read": 10,
+  "rows_before": 11,
+  "rows_confirmed": 11,
+  "rows_new_held": 1,
+  "held_because": "christmas"
  }
 }
