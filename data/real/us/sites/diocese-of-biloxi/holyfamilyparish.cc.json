@@ -29,10 +29,16 @@
    "class": "ok"
   },
   {
-   "category": "contact",
-   "url": "https://www.holyfamilyparish.cc/contact-us/",
-   "status": 404,
-   "class": "not_found"
+   "category": "mass_times",
+   "url": "https://www.holyfamilyparish.cc/?page_id=99",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.holyfamilyparish.cc/?page_id=299",
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "adoration",
@@ -41,10 +47,52 @@
    "class": "ok"
   },
   {
-   "category": "liturgy",
-   "url": "https://www.holyfamilyparish.cc/?page_id=299",
+   "category": "ministries",
+   "url": "https://www.holyfamilyparish.cc/?page_id=724",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://www.holyfamilyparish.cc/?page_id=212",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://www.holyfamilyparish.cc/?page_id=35",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "bulletin",
+   "url": "https://www.holyfamilyparish.cc/?page_id=27",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://www.holyfamilyparish.cc/?page_id=262",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://www.holyfamilyparish.cc/?page_id=687",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "contact",
+   "url": "https://www.holyfamilyparish.cc/?page_id=41",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://www.holyfamilyparish.cc/reconciliation/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -146,7 +194,63 @@
    "confidence": "medium"
   }
  ],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "holyfamilyparish.cc:ics:2fecc048",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": null,
+   "page_url": "https://www.holyfamilyparish.cc/?page_id=35",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/Chicago",
+   "url_withheld": "calendar id is an e-mail address; not stored",
+   "feed_key": "2fecc0483699",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:09:27+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  },
+  {
+   "feed_id": "holyfamilyparish.cc:ics:9c5b4fda",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": null,
+   "page_url": "https://www.holyfamilyparish.cc/?page_id=262",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/Chicago",
+   "url_withheld": "calendar id is an e-mail address; not stored",
+   "feed_key": "9c5b4fda04e4",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:09:27+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  },
+  {
+   "feed_id": "holyfamilyparish.cc:ics:ad0969c5",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/hg3sr4pd83cjlnclmcr5eqo1jc%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://www.holyfamilyparish.cc/?page_id=262",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/Chicago",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:09:27+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "facebook": [
@@ -163,15 +267,15 @@
   ]
  },
  "bulletin": {
-  "url": "https://www.holyfamilyparish.cc/?page_id=27",
-  "date": null,
-  "kind": "page",
-  "text": "Bulletins",
-  "source_url": "https://www.holyfamilyparish.cc/"
+  "url": "https://www.holyfamilyparish.cc/wp-content/uploads/2026/12/Weekly-Bulletin-2026-December-20th-2026.pdf",
+  "date": "2026-12-20",
+  "kind": "pdf",
+  "text": "Weekly Bulletin 2026 -December 20th, 2026",
+  "source_url": "https://www.holyfamilyparish.cc/?page_id=27"
  },
  "schedule_rows": [],
  "source_url": "http://www.holyfamilyparish.cc/",
- "fetched_at": "2026-11-01T04:00:17+00:00",
+ "fetched_at": "2026-12-22T10:07:36+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -192,8 +296,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -218,6 +322,15 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:07:36+00:00",
+  "status": "ok",
+  "pages_read": 10,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 8,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": null,
