@@ -149,8 +149,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "37f2f167c15a",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-04T09:07:53+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:00:21+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -178,7 +178,7 @@
    "language": null,
    "raw": "[St. Charles] Saturday Mass*: 5:00 PM",
    "source_url": "https://www.coracc.org/",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T09:56:54+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -192,7 +192,7 @@
    "language": null,
    "raw": "[St. Charles] Saturday Mass*: *Even months Sundays 8:30 AM",
    "source_url": "https://www.coracc.org/",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T09:56:54+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -206,7 +206,7 @@
    "language": null,
    "raw": "[St. Charles] Adoration Thursdays 7:30 AM",
    "source_url": "https://www.coracc.org/",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T09:56:54+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -220,7 +220,7 @@
    "language": null,
    "raw": "[St. Charles] Mass Thursdays, 8:30 AM",
    "source_url": "https://www.coracc.org/",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T09:56:54+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -234,7 +234,7 @@
    "language": null,
    "raw": "[St. Charles] Mass Wednesdays, 8:30 AM",
    "source_url": "https://www.coracc.org/",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T09:56:54+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -243,7 +243,7 @@
   }
  ],
  "source_url": "https://www.coracc.org/",
- "fetched_at": "2026-11-01T22:15:27+00:00",
+ "fetched_at": "2026-12-22T09:56:57+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -296,14 +296,24 @@
   "sacrament_prep": 1
  },
  "event_counts": {
-  "window_start": "2026-11-04",
-  "window_end_exclusive": "2027-02-02",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:56:52+00:00",
+  "status": "ok",
+  "pages_read": 4,
+  "rows_before": 5,
+  "rows_confirmed": 5
  },
  "office_contact": {
   "email": "olroffice@runestone.net",
@@ -317,8 +327,5 @@
   },
   "fetched_at": "2026-11-01T22:15:23+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
