@@ -301,8 +301,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "85a2a69a46b6",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:28:54+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:53:00+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -349,7 +349,7 @@
    "language": null,
    "raw": "Saturday vigil Mass:: 4:00 pm at All Saints Church",
    "source_url": "https://www.stkatharinedrexel-nj.org/",
-   "fetched_at": "2026-11-01T20:25:02+00:00",
+   "fetched_at": "2026-12-22T09:49:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -363,7 +363,7 @@
    "language": null,
    "raw": "Sunday Masses:: 8:00 am at All Saints Church",
    "source_url": "https://www.stkatharinedrexel-nj.org/",
-   "fetched_at": "2026-11-01T20:25:02+00:00",
+   "fetched_at": "2026-12-22T09:49:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -377,7 +377,7 @@
    "language": null,
    "raw": "[St. Paul [Part of St. Katherine Drexel Parish]] Sunday Masses:: 10:30 am at St. Paul Church",
    "source_url": "https://www.stkatharinedrexel-nj.org/",
-   "fetched_at": "2026-11-01T20:25:02+00:00",
+   "fetched_at": "2026-12-22T09:49:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -391,7 +391,7 @@
    "language": null,
    "raw": "Confessions are on Saturday mornings after the 8:00 am daily Mass and Saturday afternoon 3:00-3:45 before the vigil Mass.",
    "source_url": "https://www.stkatharinedrexel-nj.org/",
-   "fetched_at": "2026-11-01T20:25:02+00:00",
+   "fetched_at": "2026-12-22T09:49:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -399,7 +399,7 @@
   }
  ],
  "source_url": "https://www.stkatharinedrexel-nj.org/",
- "fetched_at": "2026-11-01T20:25:11+00:00",
+ "fetched_at": "2026-12-22T09:49:32+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -438,14 +438,24 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:49:27+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 4,
+  "rows_confirmed": 4
  },
  "office_contact": {
   "email": "parish@stkatharinedrexel-nj.org",
@@ -459,8 +469,5 @@
   },
   "fetched_at": "2026-11-01T20:25:11+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
