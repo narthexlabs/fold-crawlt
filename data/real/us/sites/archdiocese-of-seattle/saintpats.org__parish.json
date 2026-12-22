@@ -383,20 +383,14 @@
    "note": "The Events Calendar markers on the site, but its REST route is not available"
   },
   {
-   "feed_id": "saintpats.org/parish:ics:20ef17d4",
-   "type": "ics",
+   "feed_id": "saintpats.org/parish:ccb_page:ed9c3ccb",
+   "type": "ccb_page",
    "platform": "CCB / Pushpay ChMS",
-   "url": "https://archseattle.ccbchurch.com/w_calendar_sub.ics",
+   "url": "https://archseattle.ccbchurch.com/goto/events/public",
    "page_url": "https://www.saintpats.org/parish/parish-life/calendar/",
    "label": null,
-   "status": "active",
-   "note": "CCB public calendar iCal",
-   "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-06T15:56:16+00:00",
-    "events_in_window": 0,
-    "kept": 0
-   }
+   "status": "blocked",
+   "note": "CCB public events page: HTTP robots_disallowed"
   }
  ],
  "events": [],
@@ -420,7 +414,7 @@
    "language": null,
    "raw": "Adoration: Mondays | 3:00 pm – 6:45 pm",
    "source_url": "https://www.saintpats.org/parish/ministries/spiritual/eucharistic-adoration/",
-   "fetched_at": "2026-11-06T15:54:31+00:00",
+   "fetched_at": "2026-12-22T10:11:25+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -433,7 +427,7 @@
    "language": null,
    "raw": "Wednesday, Thursday, Friday | 9:00 am",
    "source_url": "https://www.saintpats.org/parish/parish-life/mass-schedule/",
-   "fetched_at": "2026-11-06T15:54:28+00:00",
+   "fetched_at": "2026-12-22T10:11:22+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   },
@@ -444,7 +438,7 @@
    "language": null,
    "raw": "Wednesday, Thursday, Friday | 9:00 am",
    "source_url": "https://www.saintpats.org/parish/parish-life/mass-schedule/",
-   "fetched_at": "2026-11-06T15:54:28+00:00",
+   "fetched_at": "2026-12-22T10:11:22+00:00",
    "needs_review": false,
    "review_reason": "schedule_box",
    "day_parsed": "Wednesday",
@@ -457,7 +451,7 @@
    "language": null,
    "raw": "Wednesday, Thursday, Friday | 9:00 am",
    "source_url": "https://www.saintpats.org/parish/parish-life/mass-schedule/",
-   "fetched_at": "2026-11-06T15:54:28+00:00",
+   "fetched_at": "2026-12-22T10:11:22+00:00",
    "needs_review": false,
    "review_reason": "schedule_box",
    "day_parsed": "Wednesday",
@@ -470,7 +464,7 @@
    "language": null,
    "raw": "First Friday Mass (Oct. – May) | 11:00 am",
    "source_url": "https://www.saintpats.org/parish/parish-life/mass-schedule/",
-   "fetched_at": "2026-11-06T15:54:28+00:00",
+   "fetched_at": "2026-12-22T10:11:22+00:00",
    "needs_review": true,
    "review_reason": "schedule_box,nth_of_month,seasonal",
    "nth": "first",
@@ -483,13 +477,13 @@
    "language": null,
    "raw": "Sundays | 6:15 pm",
    "source_url": "https://www.saintpats.org/parish/parish-life/mass-schedule/",
-   "fetched_at": "2026-11-06T15:54:28+00:00",
+   "fetched_at": "2026-12-22T10:11:22+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   }
  ],
  "source_url": "https://www.saintpats.org/parish/",
- "fetched_at": "2026-11-06T15:54:35+00:00",
+ "fetched_at": "2026-12-22T10:11:27+00:00",
  "topup": {
   "kinds": [
    "liturgy"
@@ -533,14 +527,24 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-06",
-  "window_end_exclusive": "2027-02-04",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:11:20+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 6,
+  "rows_confirmed": 6
  },
  "office_contact": {
   "email": "parish@saintpats.org",
@@ -554,8 +558,5 @@
   },
   "fetched_at": "2026-11-06T15:54:35+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
