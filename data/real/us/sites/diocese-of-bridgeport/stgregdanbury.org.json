@@ -407,19 +407,17 @@
  ],
  "calendar_feeds": [
   {
-   "feed_id": "stgregdanbury.org:ics:85a2a69a",
+   "feed_id": "stgregdanbury.org:ics:b062097e",
    "type": "ics",
    "platform": "Google Calendar",
-   "url": null,
+   "url": "https://calendar.google.com/calendar/ical/d546c473429201f903b8ea07cad214c9518e45dad6774bfd2430225ec7fd2c19%40group.calendar.google.com/public/basic.ics",
    "page_url": "https://www.stgregdanbury.org/calendar",
    "label": null,
    "status": "active",
    "note": "Google Calendar public feed (website-builder widget)",
-   "url_withheld": "calendar id is an e-mail address; not stored",
-   "feed_key": "85a2a69a46b6",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-05T23:39:11+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:05:45+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -529,7 +527,7 @@
    "language": null,
    "raw": "Confession:: Saturday: 3:00 - 3:45",
    "source_url": "https://www.stgregdanbury.org/",
-   "fetched_at": "2026-11-01T22:15:25+00:00",
+   "fetched_at": "2026-12-22T10:03:42+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -568,7 +566,7 @@
    "language": null,
    "raw": "Adoration every Wed. 8:30 am - 8:30 pm",
    "source_url": "https://www.stgregdanbury.org/",
-   "fetched_at": "2026-11-01T22:15:25+00:00",
+   "fetched_at": "2026-12-22T10:03:42+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -576,7 +574,7 @@
   }
  ],
  "source_url": "https://www.stgregdanbury.org/",
- "fetched_at": "2026-11-01T22:15:32+00:00",
+ "fetched_at": "2026-12-22T10:03:46+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -616,14 +614,25 @@
   "sentence": 1
  },
  "event_counts": {
-  "window_start": "2026-11-05",
-  "window_end_exclusive": "2027-02-03",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:03:41+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 10,
+  "rows_confirmed": 2,
+  "rows_kept_unconfirmed": 8
  },
  "office_contact": {
   "email": "office@stgregdanbury.org",
@@ -636,8 +645,5 @@
   },
   "fetched_at": "2026-11-01T22:15:32+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
