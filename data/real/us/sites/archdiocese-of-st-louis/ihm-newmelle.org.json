@@ -39,20 +39,20 @@
    "class": "ok"
   },
   {
-   "category": "ministries",
-   "url": "https://ihm-newmelle.org/Resources/Group-Directory",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "ministries",
+   "category": "confession",
    "url": "https://ihm-newmelle.org/Sacraments-and-Devotions/Sacraments",
    "status": 200,
    "class": "ok"
   },
   {
-   "category": "ministries",
+   "category": "adoration",
    "url": "https://ihm-newmelle.org/Sacraments-and-Devotions/Eucharistic-Adoration",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://ihm-newmelle.org/Resources/Group-Directory",
    "status": 200,
    "class": "ok"
   },
@@ -64,7 +64,7 @@
   },
   {
    "category": "calendar",
-   "url": "https://ihm-newmelle.org/Login?returnurl=%2fResources%2fCalendar%2fMid%2f2924%2fItemID%2f3841%2fmctl%2fEventDetails",
+   "url": "https://ihm-newmelle.org/Login?returnurl=%2fResources%2fCalendar%2fMid%2f2924%2fItemID%2f3849%2fmctl%2fEventDetails",
    "status": 200,
    "class": "ok"
   },
@@ -233,6 +233,16 @@
   }
  ],
  "calendar_feeds": [
+  {
+   "feed_id": "ihm-newmelle.org:mce_page:10825a99",
+   "type": "mce_page",
+   "platform": "MyChurchEvents",
+   "url": "https://www.mychurchevents.com/calendar/74101471",
+   "page_url": "https://ihm-newmelle.org/Resources/Calendar",
+   "label": null,
+   "status": "blocked",
+   "note": "MyChurchEvents public calendar: HTTP robots_disallowed"
+  },
   {
    "feed_id": "ihm-newmelle.org:mce_json:75cf8a29",
    "type": "mce_json",
@@ -3137,7 +3147,7 @@
  },
  "schedule_rows": [],
  "source_url": "http://www.ihm-newmelle.org/",
- "fetched_at": "2026-11-01T01:19:44+00:00",
+ "fetched_at": "2026-12-22T09:51:15+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -3162,16 +3172,14 @@
   "private_name_risk": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
-  "in_window": 472,
-  "kept_after_privacy": 418,
-  "stored": 220,
-  "liturgy_and_confession_instances_total": 228,
-  "excluded_by_reason": {
-   "names_person": 43
-  }
+  "in_window": 0,
+  "kept_after_privacy": 0,
+  "stored": 0,
+  "liturgy_and_confession_instances_total": 0,
+  "excluded_by_reason": {}
  },
  "privacy": {
   "screened_by": "ingest/public/privacy.py screen()"
@@ -3191,5 +3199,156 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "calendar_schedule_rows": [
+  {
+   "kind": "confession",
+   "day": "Monday",
+   "time": "05:30-05:50",
+   "language": null,
+   "raw": "Reconciliation (weekly in the parish calendar: 2 dates, 2026-11-02 to 2026-11-09)",
+   "source": "calendar",
+   "source_url": "https://ihm-newmelle.org/Resources/Calendar",
+   "fetched_at": "2026-11-01T01:22:27+00:00",
+   "needs_review": true,
+   "review_reason": "implausible_hour",
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "confession",
+   "day": "Tuesday",
+   "time": "05:30-05:50",
+   "language": null,
+   "raw": "Reconciliation (weekly in the parish calendar: 2 dates, 2026-11-03 to 2026-11-10)",
+   "source": "calendar",
+   "source_url": "https://ihm-newmelle.org/Resources/Calendar",
+   "fetched_at": "2026-11-01T01:22:27+00:00",
+   "needs_review": true,
+   "review_reason": "implausible_hour",
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "confession",
+   "day": "Wednesday",
+   "time": "05:30-05:50",
+   "language": null,
+   "raw": "Reconciliation (weekly in the parish calendar: 2 dates, 2026-11-04 to 2026-11-11)",
+   "source": "calendar",
+   "source_url": "https://ihm-newmelle.org/Resources/Calendar",
+   "fetched_at": "2026-11-01T01:22:27+00:00",
+   "needs_review": true,
+   "review_reason": "implausible_hour",
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "confession",
+   "day": "Saturday",
+   "time": "05:30-05:50",
+   "language": null,
+   "raw": "Reconciliation (weekly in the parish calendar: 2 dates, 2026-10-31 to 2026-11-07)",
+   "source": "calendar",
+   "source_url": "https://ihm-newmelle.org/Resources/Calendar",
+   "fetched_at": "2026-11-01T01:22:27+00:00",
+   "needs_review": true,
+   "review_reason": "implausible_hour",
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Monday",
+   "time": "06:00",
+   "language": null,
+   "raw": "Holy Mass (weekly in the parish calendar: 2 dates, 2026-11-02 to 2026-11-09)",
+   "source": "calendar",
+   "source_url": "https://ihm-newmelle.org/Resources/Calendar",
+   "fetched_at": "2026-11-01T01:22:27+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Tuesday",
+   "time": "06:00",
+   "language": null,
+   "raw": "Holy Mass (weekly in the parish calendar: 2 dates, 2026-11-03 to 2026-11-10)",
+   "source": "calendar",
+   "source_url": "https://ihm-newmelle.org/Resources/Calendar",
+   "fetched_at": "2026-11-01T01:22:27+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Wednesday",
+   "time": "06:00",
+   "language": null,
+   "raw": "Holy Mass (weekly in the parish calendar: 2 dates, 2026-11-04 to 2026-11-11)",
+   "source": "calendar",
+   "source_url": "https://ihm-newmelle.org/Resources/Calendar",
+   "fetched_at": "2026-11-01T01:22:27+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Saturday",
+   "time": "14:00",
+   "language": null,
+   "raw": "Vigil Mass (weekly in the parish calendar: 2 dates, 2026-10-31 to 2026-11-07)",
+   "source": "calendar",
+   "source_url": "https://ihm-newmelle.org/Resources/Calendar",
+   "fetched_at": "2026-11-01T01:22:27+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Sunday",
+   "time": "05:30",
+   "language": null,
+   "raw": "Holy Mass (weekly in the parish calendar: 2 dates, 2026-11-01 to 2026-11-08)",
+   "source": "calendar",
+   "source_url": "https://ihm-newmelle.org/Resources/Calendar",
+   "fetched_at": "2026-11-01T01:22:27+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Sunday",
+   "time": "08:00",
+   "language": null,
+   "raw": "Holy Mass (weekly in the parish calendar: 2 dates, 2026-11-01 to 2026-11-08)",
+   "source": "calendar",
+   "source_url": "https://ihm-newmelle.org/Resources/Calendar",
+   "fetched_at": "2026-11-01T01:22:27+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 2
+  }
+ ],
+ "refresh": {
+  "at": "2026-12-22T09:51:15+00:00",
+  "status": "ok",
+  "pages_read": 10,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 12,
+  "held_because": "christmas"
  }
 }

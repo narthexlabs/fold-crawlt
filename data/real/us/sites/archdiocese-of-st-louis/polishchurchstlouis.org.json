@@ -15,44 +15,50 @@
  ],
  "cities": [],
  "home_url": "http://www.polishchurchstlouis.org/",
- "final_url": "https://www.polishchurchstlouis.org/",
+ "final_url": "https://polishchurchstlouis.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "not_found",
+ "robots_note": "ok",
  "pages": [
   {
    "category": "home",
-   "url": "https://www.polishchurchstlouis.org/",
+   "url": "https://polishchurchstlouis.org/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "mass_times",
-   "url": "https://www.polishchurchstlouis.org/sacraments.html",
+   "url": "https://polishchurchstlouis.org/mass-times.html",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://polishchurchstlouis.org/sacraments.html",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "ministries",
-   "url": "https://www.polishchurchstlouis.org/church-groups.html",
+   "url": "https://polishchurchstlouis.org/devotions.html",
    "status": 200,
    "class": "ok"
   },
   {
-   "category": "bulletin",
-   "url": "https://www.polishchurchstlouis.org/newsletters.html",
+   "category": "ministries",
+   "url": "https://polishchurchstlouis.org/church-groups.html",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "calendar",
-   "url": "https://www.polishchurchstlouis.org/calendar.html",
+   "url": "https://polishchurchstlouis.org/calendar.html",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "contact",
-   "url": "https://www.polishchurchstlouis.org/contact.html",
+   "url": "https://polishchurchstlouis.org/contact.html",
    "status": 200,
    "class": "ok"
   }
@@ -69,16 +75,15 @@
    "type": "ics",
    "platform": "Google Calendar",
    "url": null,
-   "page_url": "https://www.polishchurchstlouis.org/calendar.html",
+   "page_url": "https://polishchurchstlouis.org/calendar.html",
    "label": null,
    "status": "active",
    "note": "Google Calendar public feed (embedded on page)",
-   "display_tz": "America/Chicago",
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "aaf222d7ba86",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T01:22:35+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:53:40+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -88,7 +93,7 @@
    "type": "ics",
    "platform": "Google Calendar",
    "url": null,
-   "page_url": "https://www.polishchurchstlouis.org/calendar.html",
+   "page_url": "https://polishchurchstlouis.org/calendar.html",
    "label": null,
    "status": "active",
    "note": "Google Calendar public feed (embedded on page)",
@@ -96,8 +101,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "808f3d652d82",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T01:22:37+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:53:40+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -108,7 +113,7 @@
  "bulletin": null,
  "schedule_rows": [],
  "source_url": "http://www.polishchurchstlouis.org/",
- "fetched_at": "2026-11-01T01:19:45+00:00",
+ "fetched_at": "2026-12-22T09:51:02+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -137,8 +142,8 @@
  "schedule_note": "schedule appears to be an image; times not read (needs_review)",
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -162,5 +167,14 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:51:02+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 17,
+  "held_because": "christmas"
  }
 }

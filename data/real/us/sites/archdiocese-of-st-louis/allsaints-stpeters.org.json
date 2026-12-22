@@ -39,6 +39,12 @@
    "class": "ok"
   },
   {
+   "category": "adoration",
+   "url": "https://allsaints-stpeters.org/About/St-John-Vianney-Adoration-Chapel",
+   "status": 200,
+   "class": "ok"
+  },
+  {
    "category": "ministries",
    "url": "https://allsaints-stpeters.org/Faith-Formation/Office-of-Faith-Formation",
    "status": 200,
@@ -77,12 +83,6 @@
   {
    "category": "contact",
    "url": "https://allsaints-stpeters.org/Contact-Us",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "adoration",
-   "url": "https://allsaints-stpeters.org/About/St-John-Vianney-Adoration-Chapel",
    "status": 200,
    "class": "ok"
   }
@@ -257,6 +257,16 @@
   }
  ],
  "calendar_feeds": [
+  {
+   "feed_id": "allsaints-stpeters.org:mce_page:c82a2153",
+   "type": "mce_page",
+   "platform": "MyChurchEvents",
+   "url": "https://www.mychurchevents.com/calendar/74093393",
+   "page_url": "https://allsaints-stpeters.org/Parish-Essentials/Calendar",
+   "label": null,
+   "status": "blocked",
+   "note": "MyChurchEvents public calendar: HTTP robots_disallowed"
+  },
   {
    "feed_id": "allsaints-stpeters.org:mce_json:a2c01039",
    "type": "mce_json",
@@ -3593,7 +3603,7 @@
  },
  "schedule_rows": [],
  "source_url": "http://www.allsaints-stpeters.org/",
- "fetched_at": "2026-11-01T01:19:40+00:00",
+ "fetched_at": "2026-12-22T09:51:06+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -3626,21 +3636,14 @@
   "noise": 3
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
-  "in_window": 457,
-  "kept_after_privacy": 389,
-  "stored": 252,
-  "liturgy_and_confession_instances_total": 167,
-  "excluded_by_reason": {
-   "names_person": 54,
-   "private_booking": 5,
-   "wedding_quince": 3,
-   "baptism_individual": 3,
-   "names_person_shared_screen": 1,
-   "funeral_memorial": 1
-  }
+  "in_window": 0,
+  "kept_after_privacy": 0,
+  "stored": 0,
+  "liturgy_and_confession_instances_total": 0,
+  "excluded_by_reason": {}
  },
  "privacy": {
   "screened_by": "ingest/public/privacy.py screen()"
@@ -3659,5 +3662,170 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "calendar_schedule_rows": [
+  {
+   "kind": "confession",
+   "day": "Tuesday",
+   "time": "17:00-18:00",
+   "language": null,
+   "raw": "Eucharistic Adoration & Confession (weekly in the parish calendar: 2 dates, 2026-11-03 to 2026-11-10)",
+   "source": "calendar",
+   "source_url": "https://allsaints-stpeters.org/Parish-Essentials/Calendar",
+   "fetched_at": "2026-11-01T01:21:58+00:00",
+   "needs_review": true,
+   "review_reason": "several_kinds",
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "confession",
+   "day": "Saturday",
+   "time": "14:00-15:00",
+   "language": null,
+   "raw": "Reconciliation (weekly in the parish calendar: 3 dates, 2026-10-31 to 2026-11-14)",
+   "source": "calendar",
+   "source_url": "https://allsaints-stpeters.org/Parish-Essentials/Calendar",
+   "fetched_at": "2026-11-01T01:21:58+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 3
+  },
+  {
+   "kind": "mass",
+   "day": "Monday",
+   "time": "06:00",
+   "language": null,
+   "raw": "Mass (weekly in the parish calendar: 2 dates, 2026-11-02 to 2026-11-09)",
+   "source": "calendar",
+   "source_url": "https://allsaints-stpeters.org/Parish-Essentials/Calendar",
+   "fetched_at": "2026-11-01T01:21:58+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Tuesday",
+   "time": "04:30",
+   "language": null,
+   "raw": "Mass (weekly in the parish calendar: 2 dates, 2026-11-03 to 2026-11-10)",
+   "source": "calendar",
+   "source_url": "https://allsaints-stpeters.org/Parish-Essentials/Calendar",
+   "fetched_at": "2026-11-01T01:21:58+00:00",
+   "needs_review": true,
+   "review_reason": "implausible_hour",
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Wednesday",
+   "time": "06:00",
+   "language": null,
+   "raw": "Mass (weekly in the parish calendar: 2 dates, 2026-11-04 to 2026-11-11)",
+   "source": "calendar",
+   "source_url": "https://allsaints-stpeters.org/Parish-Essentials/Calendar",
+   "fetched_at": "2026-11-01T01:21:58+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Thursday",
+   "time": "04:30",
+   "language": null,
+   "raw": "Mass (weekly in the parish calendar: 2 dates, 2026-11-05 to 2026-11-12)",
+   "source": "calendar",
+   "source_url": "https://allsaints-stpeters.org/Parish-Essentials/Calendar",
+   "fetched_at": "2026-11-01T01:21:58+00:00",
+   "needs_review": true,
+   "review_reason": "implausible_hour",
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Friday",
+   "time": "06:00",
+   "language": null,
+   "raw": "Mass (weekly in the parish calendar: 2 dates, 2026-11-06 to 2026-11-13)",
+   "source": "calendar",
+   "source_url": "https://allsaints-stpeters.org/Parish-Essentials/Calendar",
+   "fetched_at": "2026-11-01T01:21:58+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Saturday",
+   "time": "15:00",
+   "language": null,
+   "raw": "Mass (Vigil) (weekly in the parish calendar: 3 dates, 2026-10-31 to 2026-11-14)",
+   "source": "calendar",
+   "source_url": "https://allsaints-stpeters.org/Parish-Essentials/Calendar",
+   "fetched_at": "2026-11-01T01:21:58+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 3
+  },
+  {
+   "kind": "mass",
+   "day": "Sunday",
+   "time": "05:00",
+   "language": null,
+   "raw": "Mass (weekly in the parish calendar: 3 dates, 2026-11-01 to 2026-11-15)",
+   "source": "calendar",
+   "source_url": "https://allsaints-stpeters.org/Parish-Essentials/Calendar",
+   "fetched_at": "2026-11-01T01:21:58+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 3
+  },
+  {
+   "kind": "mass",
+   "day": "Sunday",
+   "time": "07:00",
+   "language": null,
+   "raw": "Mass (weekly in the parish calendar: 2 dates, 2026-11-01 to 2026-11-08)",
+   "source": "calendar",
+   "source_url": "https://allsaints-stpeters.org/Parish-Essentials/Calendar",
+   "fetched_at": "2026-11-01T01:21:58+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Sunday",
+   "time": "09:00",
+   "language": null,
+   "raw": "Mass (weekly in the parish calendar: 2 dates, 2026-11-01 to 2026-11-08)",
+   "source": "calendar",
+   "source_url": "https://allsaints-stpeters.org/Parish-Essentials/Calendar",
+   "fetched_at": "2026-11-01T01:21:58+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 2
+  }
+ ],
+ "refresh": {
+  "at": "2026-12-22T09:51:06+00:00",
+  "status": "ok",
+  "pages_read": 11,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 9,
+  "held_because": "christmas"
  }
 }

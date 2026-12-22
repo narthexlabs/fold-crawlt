@@ -39,6 +39,12 @@
    "class": "ok"
   },
   {
+   "category": "adoration",
+   "url": "https://stpstc.org/Faith/Adoration-Devotions/Adoration-and-Devotions",
+   "status": 200,
+   "class": "ok"
+  },
+  {
    "category": "ministries",
    "url": "https://stpstc.org/Get-Involved",
    "status": 200,
@@ -71,12 +77,6 @@
   {
    "category": "contact",
    "url": "https://stpstc.org/Contact",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "adoration",
-   "url": "https://stpstc.org/Faith/Adoration-Devotions/Adoration-and-Devotions",
    "status": 200,
    "class": "ok"
   }
@@ -161,6 +161,16 @@
   }
  ],
  "calendar_feeds": [
+  {
+   "feed_id": "stpstc.org:mce_page:b3496eaf",
+   "type": "mce_page",
+   "platform": "MyChurchEvents",
+   "url": "https://www.mychurchevents.com/calendar/74090947",
+   "page_url": "https://stpstc.org/",
+   "label": null,
+   "status": "blocked",
+   "note": "MyChurchEvents public calendar: HTTP robots_disallowed"
+  },
   {
    "feed_id": "stpstc.org:mce_json:54939e8f",
    "type": "mce_json",
@@ -1558,7 +1568,7 @@
  },
  "schedule_rows": [],
  "source_url": "http://www.stpstc.org/",
- "fetched_at": "2026-11-01T01:20:11+00:00",
+ "fetched_at": "2026-12-22T09:51:05+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -1581,19 +1591,14 @@
   "noise": 2
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
-  "in_window": 242,
-  "kept_after_privacy": 219,
-  "stored": 102,
-  "liturgy_and_confession_instances_total": 147,
-  "excluded_by_reason": {
-   "wedding_quince": 14,
-   "names_person": 7,
-   "baptism_individual": 1,
-   "funeral_memorial": 1
-  }
+  "in_window": 0,
+  "kept_after_privacy": 0,
+  "stored": 0,
+  "liturgy_and_confession_instances_total": 0,
+  "excluded_by_reason": {}
  },
  "privacy": {
   "screened_by": "ingest/public/privacy.py screen()"
@@ -1613,5 +1618,170 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "calendar_schedule_rows": [
+  {
+   "kind": "adoration",
+   "day": "Tuesday",
+   "time": "06:30",
+   "language": null,
+   "raw": "Eucharistic Adoration (weekly in the parish calendar: 13 dates, 2026-11-03 to 2027-01-26)",
+   "source": "calendar",
+   "source_url": "https://stpstc.org/",
+   "fetched_at": "2026-11-01T01:24:21+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 13
+  },
+  {
+   "kind": "confession",
+   "day": "Tuesday",
+   "time": "16:00",
+   "language": null,
+   "raw": "Sacrament of Penance (weekly in the parish calendar: 2 dates, 2026-11-03 to 2026-11-10)",
+   "source": "calendar",
+   "source_url": "https://stpstc.org/",
+   "fetched_at": "2026-11-01T01:24:21+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "confession",
+   "day": "Saturday",
+   "time": "12:30-13:45",
+   "language": null,
+   "raw": "Sacrament of Penance (weekly in the parish calendar: 3 dates, 2026-10-31 to 2026-11-14)",
+   "source": "calendar",
+   "source_url": "https://stpstc.org/",
+   "fetched_at": "2026-11-01T01:24:21+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 3
+  },
+  {
+   "kind": "mass",
+   "day": "Monday",
+   "time": "04:30",
+   "language": null,
+   "raw": "Daily Mass (weekly in the parish calendar: 3 dates, 2026-11-02 to 2026-11-16)",
+   "source": "calendar",
+   "source_url": "https://stpstc.org/",
+   "fetched_at": "2026-11-01T01:24:21+00:00",
+   "needs_review": true,
+   "review_reason": "implausible_hour",
+   "confidence": "medium",
+   "weeks_seen": 3
+  },
+  {
+   "kind": "mass",
+   "day": "Tuesday",
+   "time": "04:30",
+   "language": null,
+   "raw": "Daily Mass (weekly in the parish calendar: 3 dates, 2026-11-03 to 2026-11-17)",
+   "source": "calendar",
+   "source_url": "https://stpstc.org/",
+   "fetched_at": "2026-11-01T01:24:21+00:00",
+   "needs_review": true,
+   "review_reason": "implausible_hour",
+   "confidence": "medium",
+   "weeks_seen": 3
+  },
+  {
+   "kind": "mass",
+   "day": "Wednesday",
+   "time": "04:30",
+   "language": null,
+   "raw": "Daily Mass (weekly in the parish calendar: 2 dates, 2026-11-04 to 2026-11-11)",
+   "source": "calendar",
+   "source_url": "https://stpstc.org/",
+   "fetched_at": "2026-11-01T01:24:21+00:00",
+   "needs_review": true,
+   "review_reason": "implausible_hour",
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Thursday",
+   "time": "04:30",
+   "language": null,
+   "raw": "Daily Mass (weekly in the parish calendar: 2 dates, 2026-11-05 to 2026-11-12)",
+   "source": "calendar",
+   "source_url": "https://stpstc.org/",
+   "fetched_at": "2026-11-01T01:24:21+00:00",
+   "needs_review": true,
+   "review_reason": "implausible_hour",
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Friday",
+   "time": "04:30",
+   "language": null,
+   "raw": "Daily Mass (weekly in the parish calendar: 2 dates, 2026-11-06 to 2026-11-13)",
+   "source": "calendar",
+   "source_url": "https://stpstc.org/",
+   "fetched_at": "2026-11-01T01:24:21+00:00",
+   "needs_review": true,
+   "review_reason": "implausible_hour",
+   "confidence": "medium",
+   "weeks_seen": 2
+  },
+  {
+   "kind": "mass",
+   "day": "Saturday",
+   "time": "14:00",
+   "language": null,
+   "raw": "Vigil Mass (weekly in the parish calendar: 3 dates, 2026-10-31 to 2026-11-14)",
+   "source": "calendar",
+   "source_url": "https://stpstc.org/",
+   "fetched_at": "2026-11-01T01:24:21+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 3
+  },
+  {
+   "kind": "mass",
+   "day": "Sunday",
+   "time": "04:30",
+   "language": null,
+   "raw": "Mass (weekly in the parish calendar: 3 dates, 2026-11-01 to 2026-11-15)",
+   "source": "calendar",
+   "source_url": "https://stpstc.org/",
+   "fetched_at": "2026-11-01T01:24:21+00:00",
+   "needs_review": true,
+   "review_reason": "implausible_hour",
+   "confidence": "medium",
+   "weeks_seen": 3
+  },
+  {
+   "kind": "mass",
+   "day": "Sunday",
+   "time": "08:00",
+   "language": null,
+   "raw": "Mass (weekly in the parish calendar: 3 dates, 2026-11-01 to 2026-11-15)",
+   "source": "calendar",
+   "source_url": "https://stpstc.org/",
+   "fetched_at": "2026-11-01T01:24:21+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 3
+  }
+ ],
+ "refresh": {
+  "at": "2026-12-22T09:51:05+00:00",
+  "status": "ok",
+  "pages_read": 10,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 29,
+  "held_because": "christmas"
  }
 }
