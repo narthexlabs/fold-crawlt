@@ -27,6 +27,30 @@
    "url": "https://stfrancisoflumberton.org/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://stfrancisoflumberton.org/?page_id=35",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "contact",
+   "url": "https://stfrancisoflumberton.org/?page_id=2",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://stfrancisoflumberton.org/reconciliation/",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "adoration",
+   "url": "https://stfrancisoflumberton.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -47,6 +71,23 @@
    "label": null,
    "status": "no_public_feed",
    "note": "The Events Calendar markers on the site, but its REST route is not available"
+  },
+  {
+   "feed_id": "stfrancisoflumberton.org:ics:41546e0a",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/c_013b077e0848bb6831284e9d65ff89bd4d189c76728a225b2019cd659a3ef881%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://stfrancisoflumberton.org/?page_id=35",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/Denver",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:58:42+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
   }
  ],
  "events": [],
@@ -54,7 +95,7 @@
  "bulletin": null,
  "schedule_rows": [],
  "source_url": "https://stfrancisoflumberton.org/",
- "fetched_at": "2026-11-01T09:05:06+00:00",
+ "fetched_at": "2026-12-22T09:54:30+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -76,8 +117,8 @@
  "has_sunday": false,
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-01",
-  "window_end_exclusive": "2027-01-30",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -99,6 +140,13 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:54:30+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 0,
+  "rows_confirmed": 0
  },
  "office_contact": {
   "email": null,
