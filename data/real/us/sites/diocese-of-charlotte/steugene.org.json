@@ -30,13 +30,19 @@
   },
   {
    "category": "mass_times",
-   "url": "https://www.steugene.org/sacraments",
+   "url": "https://www.steugene.org/im-new-here",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "mass_times",
-   "url": "https://www.steugene.org/live-mass",
+   "url": "https://www.steugene.org/sacraments",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://www.steugene.org/penance",
    "status": 200,
    "class": "ok"
   },
@@ -59,16 +65,22 @@
    "class": "ok"
   },
   {
+   "category": "live",
+   "url": "https://www.steugene.org/live-mass",
+   "status": 200,
+   "class": "ok"
+  },
+  {
    "category": "contact",
    "url": "https://www.steugene.org/contact",
    "status": 200,
    "class": "ok"
   },
   {
-   "category": "confession",
-   "url": "https://www.steugene.org/penance",
-   "status": 200,
-   "class": "ok"
+   "category": "adoration",
+   "url": "https://www.steugene.org/adoration",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -645,7 +657,7 @@
    "language": null,
    "raw": "Saturday Vigil: 5:30 PM",
    "source_url": "https://www.steugene.org/",
-   "fetched_at": "2026-11-01T03:59:02+00:00",
+   "fetched_at": "2026-12-22T09:55:23+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -658,7 +670,7 @@
    "language": "Spanish",
    "raw": "Mass Times: Sunday: 7:30 AM (Spanish), 9:15 AM, 11:30 AM (Bilingual)",
    "source_url": "https://www.steugene.org/",
-   "fetched_at": "2026-11-01T03:59:02+00:00",
+   "fetched_at": "2026-12-22T09:55:23+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -671,7 +683,7 @@
    "language": null,
    "raw": "Mass Times: Sunday: 7:30 AM (Spanish), 9:15 AM, 11:30 AM (Bilingual)",
    "source_url": "https://www.steugene.org/",
-   "fetched_at": "2026-11-01T03:59:02+00:00",
+   "fetched_at": "2026-12-22T09:55:23+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -684,7 +696,7 @@
    "language": "Bilingual",
    "raw": "Mass Times: Sunday: 7:30 AM (Spanish), 9:15 AM, 11:30 AM (Bilingual)",
    "source_url": "https://www.steugene.org/",
-   "fetched_at": "2026-11-01T03:59:02+00:00",
+   "fetched_at": "2026-12-22T09:55:23+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -697,7 +709,7 @@
    "language": null,
    "raw": "Mass Times: Monday: 8:00 AM",
    "source_url": "https://www.steugene.org/",
-   "fetched_at": "2026-11-01T03:59:02+00:00",
+   "fetched_at": "2026-12-22T09:55:23+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -710,7 +722,7 @@
    "language": null,
    "raw": "Mass Times: Tuesday: 8:00 AM",
    "source_url": "https://www.steugene.org/",
-   "fetched_at": "2026-11-01T03:59:02+00:00",
+   "fetched_at": "2026-12-22T09:55:23+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -723,7 +735,7 @@
    "language": null,
    "raw": "Reconciliation Times: Wednesday: 6:00 PM",
    "source_url": "https://www.steugene.org/",
-   "fetched_at": "2026-11-01T03:59:02+00:00",
+   "fetched_at": "2026-12-22T09:55:23+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -736,7 +748,7 @@
    "language": null,
    "raw": "Reconciliation Times: Saturday: 4:00 PM to 5:00 PM",
    "source_url": "https://www.steugene.org/",
-   "fetched_at": "2026-11-01T03:59:02+00:00",
+   "fetched_at": "2026-12-22T09:55:23+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -744,7 +756,7 @@
   }
  ],
  "source_url": "http://www.steugene.org/",
- "fetched_at": "2026-11-01T03:59:11+00:00",
+ "fetched_at": "2026-12-22T09:55:32+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -774,8 +786,8 @@
   "private_name_risk": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -784,9 +796,7 @@
   "excluded_by_reason": {}
  },
  "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()",
-  "contacts_removed": 0,
-  "names_withheld": 1
+  "screened_by": "ingest/public/privacy.py screen()"
  },
  "schedule_notes": [
   {
@@ -810,6 +820,15 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:55:32+00:00",
+  "status": "ok",
+  "pages_read": 9,
+  "rows_before": 8,
+  "rows_confirmed": 8,
+  "rows_new_held": 3,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": null,
