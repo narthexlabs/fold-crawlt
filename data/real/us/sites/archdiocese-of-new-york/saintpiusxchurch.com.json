@@ -17,14 +17,14 @@
   "Village of Scarsdale"
  ],
  "home_url": "https://saintpiusxchurch.com/wp/",
- "final_url": "https://saintpiusxchurch.com/wp/",
+ "final_url": "http://saintpiusxchurch.com/wp/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
  "robots_note": "ok",
  "pages": [
   {
    "category": "home",
-   "url": "https://saintpiusxchurch.com/wp/",
+   "url": "http://saintpiusxchurch.com/wp/",
    "status": 200,
    "class": "ok"
   },
@@ -37,6 +37,12 @@
   {
    "category": "mass_times",
    "url": "https://saintpiusxchurch.com/wp/sacramental-preparation/reconciliation/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://saintpiusxchurch.com/wp/liturgical-ministries/eucharistic-adoration/",
    "status": 200,
    "class": "ok"
   },
@@ -60,15 +66,15 @@
   },
   {
    "category": "bulletin",
-   "url": "http://saintpiusxchurch.com/wp/sample-page/bulletin/",
-   "status": null,
-   "class": "dns"
+   "url": "https://saintpiusxchurch.com/wp/sample-page/bulletin/",
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "calendar",
-   "url": "http://saintpiusxchurch.com/wp/?post_type=tribe_events",
-   "status": null,
-   "class": "dns"
+   "url": "https://saintpiusxchurch.com/wp/?post_type=tribe_events",
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "live",
@@ -83,10 +89,10 @@
    "class": "ok"
   },
   {
-   "category": "adoration",
-   "url": "https://saintpiusxchurch.com/wp/liturgical-ministries/eucharistic-adoration/",
-   "status": 200,
-   "class": "ok"
+   "category": "confession",
+   "url": "https://saintpiusxchurch.com/reconciliation/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -226,11 +232,21 @@
  ],
  "calendar_feeds": [
   {
+   "feed_id": "saintpiusxchurch.com:tribe_rest:2c388446",
+   "type": "tribe_rest",
+   "platform": "The Events Calendar (WordPress)",
+   "url": "http://saintpiusxchurch.com/wp-json/tribe/events/v1/events",
+   "page_url": "http://saintpiusxchurch.com/wp/",
+   "label": null,
+   "status": "no_public_feed",
+   "note": "The Events Calendar markers on the site, but its REST route is not available"
+  },
+  {
    "feed_id": "saintpiusxchurch.com:tribe_rest:023d4b0c",
    "type": "tribe_rest",
    "platform": "The Events Calendar (WordPress)",
    "url": "https://saintpiusxchurch.com/wp-json/tribe/events/v1/events",
-   "page_url": "https://saintpiusxchurch.com/wp/",
+   "page_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
    "label": null,
    "status": "no_public_feed",
    "note": "The Events Calendar markers on the site, but its REST route is not available"
@@ -260,11 +276,11 @@
   ]
  },
  "bulletin": {
-  "url": "http://saintpiusxchurch.com/wp/wp-content/uploads/2025/12/bulletin-JournaOfEvents-2025-12-28.pdf",
-  "date": "2025-12-28",
+  "url": "https://www.jppc.net/onlinebulletins/492template.pdf",
+  "date": null,
   "kind": "pdf",
-  "text": "Journal of Events January – May 2026",
-  "source_url": "https://saintpiusxchurch.com/wp/"
+  "text": "WEEKLY BULLETIN, containing current events!",
+  "source_url": "http://saintpiusxchurch.com/wp/"
  },
  "schedule_rows": [
   {
@@ -274,7 +290,7 @@
    "language": null,
    "raw": "8:00 am & 11:30 am — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -288,7 +304,7 @@
    "language": null,
    "raw": "8:00 am & 11:30 am — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -302,7 +318,7 @@
    "language": null,
    "raw": "8:00 am & 11:30 am — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -316,7 +332,7 @@
    "language": null,
    "raw": "8:00 am & 11:30 am — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -330,7 +346,7 @@
    "language": null,
    "raw": "8:00 am & 11:30 am — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -344,7 +360,7 @@
    "language": null,
    "raw": "8:00 am & 11:30 am — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -358,7 +374,7 @@
    "language": null,
    "raw": "8:00 am & 11:30 am — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -372,7 +388,7 @@
    "language": null,
    "raw": "8:00 am & 11:30 am — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -386,7 +402,7 @@
    "language": null,
    "raw": "8:00 am & 11:30 am — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -400,7 +416,7 @@
    "language": null,
    "raw": "8:00 am & 11:30 am — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -414,7 +430,7 @@
    "language": null,
    "raw": "9:00 am — In-Person and Livestream Mass",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -427,7 +443,7 @@
    "language": null,
    "raw": "5:00 pm — In-Person and Livestream Mass",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -440,7 +456,7 @@
    "language": null,
    "raw": "Sunday Mass: 8:00 am — In-Person only",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -453,7 +469,7 @@
    "language": null,
    "raw": "9:15 am, 10:30 am (Family Mass/children’s homily) & 12 noon — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -466,7 +482,7 @@
    "language": null,
    "raw": "9:15 am, 10:30 am (Family Mass/children’s homily) & 12 noon — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -479,7 +495,7 @@
    "language": null,
    "raw": "9:15 am, 10:30 am (Family Mass/children’s homily) & 12 noon — In-Person and Livestream Masses",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -492,7 +508,7 @@
    "language": null,
    "raw": "Confession: By appointment only on Saturdays 4:00—4:30 pm",
    "source_url": "https://saintpiusxchurch.com/wp/sample-page/mass-schedule/",
-   "fetched_at": "2026-11-01T01:57:08+00:00",
+   "fetched_at": "2026-12-22T09:47:12+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -574,7 +590,7 @@
    "language": null,
    "raw": "Live Stream our Sunday Masses at 5pm Saturday and 8:00am, 9:15am, 10:30am & 12 noon Sunday, as well as 8:00am and 11:30am weekday Masses!",
    "source_url": "https://saintpiusxchurch.com/wp/let-us-pray-together/",
-   "fetched_at": "2026-11-01T01:57:23+00:00",
+   "fetched_at": "2026-12-22T09:47:34+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -587,7 +603,7 @@
    "language": null,
    "raw": "Live Stream our Sunday Masses at 5pm Saturday and 8:00am, 9:15am, 10:30am & 12 noon Sunday, as well as 8:00am and 11:30am weekday Masses!",
    "source_url": "https://saintpiusxchurch.com/wp/let-us-pray-together/",
-   "fetched_at": "2026-11-01T01:57:23+00:00",
+   "fetched_at": "2026-12-22T09:47:34+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -600,7 +616,7 @@
    "language": null,
    "raw": "Live Stream our Sunday Masses at 5pm Saturday and 8:00am, 9:15am, 10:30am & 12 noon Sunday, as well as 8:00am and 11:30am weekday Masses!",
    "source_url": "https://saintpiusxchurch.com/wp/let-us-pray-together/",
-   "fetched_at": "2026-11-01T01:57:23+00:00",
+   "fetched_at": "2026-12-22T09:47:34+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -613,7 +629,7 @@
    "language": null,
    "raw": "Live Stream our Sunday Masses at 5pm Saturday and 8:00am, 9:15am, 10:30am & 12 noon Sunday, as well as 8:00am and 11:30am weekday Masses!",
    "source_url": "https://saintpiusxchurch.com/wp/let-us-pray-together/",
-   "fetched_at": "2026-11-01T01:57:23+00:00",
+   "fetched_at": "2026-12-22T09:47:34+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -626,7 +642,7 @@
    "language": null,
    "raw": "Live Stream our Sunday Masses at 5pm Saturday and 8:00am, 9:15am, 10:30am & 12 noon Sunday, as well as 8:00am and 11:30am weekday Masses!",
    "source_url": "https://saintpiusxchurch.com/wp/let-us-pray-together/",
-   "fetched_at": "2026-11-01T01:57:23+00:00",
+   "fetched_at": "2026-12-22T09:47:34+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -639,7 +655,7 @@
    "language": null,
    "raw": "Live Stream our Sunday Masses at 5pm Saturday and 8:00am, 9:15am, 10:30am & 12 noon Sunday, as well as 8:00am and 11:30am weekday Masses!",
    "source_url": "https://saintpiusxchurch.com/wp/let-us-pray-together/",
-   "fetched_at": "2026-11-01T01:57:23+00:00",
+   "fetched_at": "2026-12-22T09:47:34+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -647,7 +663,7 @@
   }
  ],
  "source_url": "https://saintpiusxchurch.com/wp/",
- "fetched_at": "2026-11-01T01:57:25+00:00",
+ "fetched_at": "2026-12-22T09:47:38+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -676,8 +692,8 @@
   "noise": 2
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -711,5 +727,15 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:47:38+00:00",
+  "status": "ok",
+  "pages_read": 11,
+  "rows_before": 28,
+  "rows_confirmed": 23,
+  "rows_new_held": 5,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 5
  }
 }
