@@ -39,6 +39,12 @@
    "class": "ok"
   },
   {
+   "category": "confession",
+   "url": "https://www.sspj.org/reconcilation",
+   "status": 200,
+   "class": "ok"
+  },
+  {
    "category": "ministries",
    "url": "https://www.sspj.org/music-ministry",
    "status": 200,
@@ -59,12 +65,6 @@
   {
    "category": "bulletin",
    "url": "https://www.sspj.org/copy-of-bulletins-1",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "confession",
-   "url": "https://www.sspj.org/reconcilation",
    "status": 200,
    "class": "ok"
   }
@@ -151,6 +151,16 @@
   }
  ],
  "calendar_feeds": [
+  {
+   "feed_id": "sspj.org:mce_page:98101176",
+   "type": "mce_page",
+   "platform": "MyChurchEvents",
+   "url": "https://www.mychurchevents.com/calendar/73903299",
+   "page_url": "https://www.sspj.org/",
+   "label": null,
+   "status": "blocked",
+   "note": "MyChurchEvents public calendar: HTTP robots_disallowed"
+  },
   {
    "feed_id": "sspj.org:mce_json:7740700e",
    "type": "mce_json",
@@ -3493,7 +3503,7 @@
  },
  "schedule_rows": [],
  "source_url": "http://www.sspj.org/",
- "fetched_at": "2026-11-01T05:10:28+00:00",
+ "fetched_at": "2026-12-22T09:55:08+00:00",
  "schedule_template": {
   "template": "wix",
   "version": "ca-sites/2",
@@ -3517,17 +3527,14 @@
   "fragment": 1
  },
  "event_counts": {
-  "window_start": "2026-11-01",
-  "window_end_exclusive": "2027-01-30",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
-  "in_window": 410,
-  "kept_after_privacy": 405,
-  "stored": 254,
-  "liturgy_and_confession_instances_total": 4,
-  "excluded_by_reason": {
-   "wedding_quince": 3,
-   "names_person": 1
-  }
+  "in_window": 0,
+  "kept_after_privacy": 0,
+  "stored": 0,
+  "liturgy_and_confession_instances_total": 0,
+  "excluded_by_reason": {}
  },
  "privacy": {
   "screened_by": "ingest/public/privacy.py screen()"
@@ -3546,6 +3553,31 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "calendar_schedule_rows": [
+  {
+   "kind": "adoration",
+   "day": "Monday",
+   "time": "10:00-16:00",
+   "language": null,
+   "raw": "Eucharistic Adoration (weekly in the parish calendar: 7 dates, 2026-11-02 to 2026-12-14)",
+   "source": "calendar",
+   "source_url": "https://www.sspj.org/",
+   "fetched_at": "2026-11-01T05:21:43+00:00",
+   "needs_review": false,
+   "review_reason": null,
+   "confidence": "medium",
+   "weeks_seen": 7
+  }
+ ],
+ "refresh": {
+  "at": "2026-12-22T09:55:08+00:00",
+  "status": "ok",
+  "pages_read": 8,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 15,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": "info@sspj.org",
