@@ -916,7 +916,32 @@ def cmd_refresh(a) -> int:
     real_finalize = rd.finalize
     results: list[tuple[str, dict, dict]] = []
 
+    # Many parish sites share one hosting company's server (2026-12-22: 49 sites of one Joomla host answered 429 when a batch asked
+    # them side by side). At most two sites of one server at a time; after a 429 the server's other sites wait for a later run.
+    servers: dict[str, threading.Semaphore] = {}
+    server_429: set[str] = set()
+
+    def server_of(host: str) -> str:
+        import socket
+        try:
+            return socket.getaddrinfo(host, 443, proto=socket.IPPROTO_TCP)[0][4][0]
+        except OSError:
+            return host
+
     def work(item):
+        ip = server_of(urlparse(item[3]["home"]).hostname or item[3]["key"])
+        with lock:
+            sem = servers.setdefault(ip, threading.Semaphore(2))
+        with sem:
+            if ip in server_429:
+                with lock:
+                    tally["left_server_said_429"] += 1
+                return
+            ask(item)
+            if any(s is item[3] and m["refresh"].get("stopped") == "blocked_429" for _, s, m in list(results)):
+                server_429.add(ip)
+
+    def ask(item):
         _, _, dio, s = item
         nm = s["key"].replace("/", "__")
         m0, home = manifest(s["key"]), CF.https_only(s["home"])
@@ -952,7 +977,7 @@ def cmd_refresh(a) -> int:
             tally["requests_ok"] += m["refresh"]["pages_read"]
             results.append((dio, s, m))
 
-    BATCH, n_done = 160, 0
+    BATCH, n_done, left_429 = 160, 0, 0
     while queue and time.time() + max(90.0, seconds_per_batch * 1.2) < stop_at:
         batch, queue = queue[:BATCH], queue[BATCH:]
         results.clear()
@@ -1004,6 +1029,7 @@ def cmd_refresh(a) -> int:
         for dio, s, _ in results:
             shutil.rmtree(REFRESH / s["key"].replace("/", "__"), ignore_errors=True)
         n_done += len(results)
+        left_429 += len(batch) - len(results)
         fetch_s, parse_s = fetch_s + t2 - t1, parse_s + time.time() - t2
         seconds_per_batch = time.time() - t1
         log(f"  {n_done} of {due}: fetch {t2 - t1:.0f} s, parse {time.time() - t2:.0f} s; {dict(tally)}")
@@ -1018,6 +1044,8 @@ def cmd_refresh(a) -> int:
     REFRESH_REPORT.mkdir(parents=True, exist_ok=True)
     rp = REFRESH_REPORT / f"sites-{grp}.json"
     runs = json.loads(rp.read_text())["runs"] if rp.exists() else []
+    if left_429 and left == left_429:
+        left = 0                       # only sites of servers that said 429 remain: this round is over, the next one asks them first
     line = {"started_at": datetime.fromtimestamp(t0, timezone.utc).replace(microsecond=0).isoformat(), "ended_at": now_iso(), "season": season,
             "sites_asked": n_done, "sites_left": left, "fetch_seconds": round(fetch_s), "parse_seconds": round(parse_s), **dict(tally)}
     rp.write_text(json.dumps({"group": a.state or a.diocese or "all", "what": "ingest/us/sites/run_state.py refresh, one entry per run",
