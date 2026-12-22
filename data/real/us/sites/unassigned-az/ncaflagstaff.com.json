@@ -69,6 +69,12 @@
    "url": "https://ncaflagstaff.com/adoration/",
    "status": 404,
    "class": "not_found"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://ncaflagstaff.com/planning-a-visit/",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -301,16 +307,69 @@
    "note": "The Events Calendar (WordPress) REST API",
    "last_fetch": {
     "status": 200,
-    "fetched_at": "2026-11-02T23:29:14+00:00",
-    "events_in_window": 2,
-    "kept": 0,
+    "fetched_at": "2026-12-22T09:36:21+00:00",
+    "events_in_window": 5,
+    "kept": 4,
     "excluded": {
-     "names_person": 2
+     "names_person": 1
     }
    }
   }
  ],
- "events": [],
+ "events": [
+  {
+   "id": "0d51d46ffb2ba4ff",
+   "title": "Christmas Time Outreach",
+   "start": "2026-12-23T17:30:00-07:00",
+   "end": "2026-12-23T19:30:00-07:00",
+   "all_day": false,
+   "location": null,
+   "category": "charity_service",
+   "recurring": false,
+   "source_url": "https://ncaflagstaff.com/event/christmas-time-outreach/",
+   "feed_id": "ncaflagstaff.com:tribe_rest:bf499c33",
+   "fetched_at": "2026-12-22T09:36:21+00:00"
+  },
+  {
+   "id": "e951edb5a529febd",
+   "title": "Christmas Eve Service",
+   "start": "2026-12-24T17:00:00-07:00",
+   "end": "2026-12-24T18:00:00-07:00",
+   "all_day": false,
+   "location": null,
+   "category": "other",
+   "recurring": false,
+   "source_url": "https://ncaflagstaff.com/event/christmas-eve-service/",
+   "feed_id": "ncaflagstaff.com:tribe_rest:bf499c33",
+   "fetched_at": "2026-12-22T09:36:21+00:00"
+  },
+  {
+   "id": "07c42355511b0a86",
+   "title": "Meet the Pastors",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "all_day": true,
+   "location": "Green Room at NCA",
+   "category": "other",
+   "recurring": false,
+   "source_url": "https://ncaflagstaff.com/event/meet-the-pastors/",
+   "feed_id": "ncaflagstaff.com:tribe_rest:bf499c33",
+   "fetched_at": "2026-12-22T09:36:21+00:00"
+  },
+  {
+   "id": "592d782eb24b9710",
+   "title": "Prime Time Seniors Potluck",
+   "start": "2027-01-15T11:30:00-07:00",
+   "end": "2027-01-15T13:00:00-07:00",
+   "all_day": false,
+   "location": "Kids Church Classroom",
+   "category": "community",
+   "recurring": false,
+   "source_url": "https://ncaflagstaff.com/event/prime-time-seniors-potluck/",
+   "feed_id": "ncaflagstaff.com:tribe_rest:bf499c33",
+   "fetched_at": "2026-12-22T09:36:21+00:00"
+  }
+ ],
  "social": {
   "facebook": [
    "https://www.facebook.com/ncaflagstaff"
@@ -325,7 +384,7 @@
  "bulletin": null,
  "schedule_rows": [],
  "source_url": "https://ncaflagstaff.com/",
- "fetched_at": "2026-11-01T17:27:32+00:00",
+ "fetched_at": "2026-12-22T09:32:56+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -361,16 +420,26 @@
   "unmatched": 4
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
-  "in_window": 2,
-  "kept_after_privacy": 0,
-  "stored": 0,
+  "in_window": 5,
+  "kept_after_privacy": 4,
+  "stored": 4,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {
-   "names_person": 2
+   "names_person": 1
   }
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:32:49+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 0,
+  "rows_confirmed": 0
  },
  "office_contact": {
   "email": "ncaoffice@ncaflagstaff.com",
@@ -384,8 +453,5 @@
   },
   "fetched_at": "2026-11-01T17:27:29+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
