@@ -18,7 +18,7 @@
  "final_url": "https://strichard.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "timeout",
+ "robots_note": "ok",
  "pages": [
   {
    "category": "home",
@@ -35,8 +35,8 @@
   {
    "category": "contact",
    "url": "https://strichard.org/contact-us",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -61,8 +61,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "01c70471af1c",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T04:32:17+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:59:57+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -75,10 +75,10 @@
   ]
  },
  "bulletin": {
-  "url": "https://img1.wsimg.com/blobby/go/221ef74a-fe40-45f6-ad35-d66c00145d57/downloads/1a34fb8e-37c0-48e3-81e9-a6b663e53a4b/Twin%20Bulletin%20-%20StR%20and%20StJ23%20(10-25-2026).pdf?ver=1792952651235",
-  "date": "2026-10-25",
+  "url": "https://img1.wsimg.com/blobby/go/221ef74a-fe40-45f6-ad35-d66c00145d57/downloads/c9d45205-10fb-4329-b8d3-e3d500b9665c/Twin%20Bulletin%20-%20StR%20and%20StJ23%20(12-13-2026).pdf?ver=1797115566561",
+  "date": "2026-12-13",
   "kind": "pdf",
-  "text": "Twin Bulletin - StR and StJ23 (10-25-2026) (pdf) Download",
+  "text": "Twin Bulletin - StR and StJ23 (12-13-2026) (pdf) Download",
   "source_url": "https://strichard.org/bulletins"
  },
  "schedule_rows": [
@@ -89,7 +89,7 @@
    "language": null,
    "raw": "Sacrament of Reconciliation: Saturdays @ 5:00 pm -5:15 pm or call the rectory to schedule an appointment.",
    "source_url": "https://strichard.org/",
-   "fetched_at": "2026-11-01T03:59:31+00:00",
+   "fetched_at": "2026-12-22T09:57:34+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -97,7 +97,7 @@
   }
  ],
  "source_url": "https://strichard.org/",
- "fetched_at": "2026-11-01T03:59:48+00:00",
+ "fetched_at": "2026-12-22T09:57:36+00:00",
  "schedule_template": {
   "template": "godaddy",
   "version": "ca-sites/2",
@@ -121,8 +121,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -144,6 +144,15 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:57:36+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 1,
+  "rows_confirmed": 1,
+  "rows_new_held": 5,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": null,
