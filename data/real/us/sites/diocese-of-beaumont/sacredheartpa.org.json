@@ -41,8 +41,8 @@
    "class": "ok"
   },
   {
-   "category": "ministries",
-   "url": "https://www.sacredheartpa.org/youth-ministry/",
+   "category": "adoration",
+   "url": "https://www.sacredheartpa.org/adoration/",
    "status": 200,
    "class": "ok"
   },
@@ -54,37 +54,37 @@
   },
   {
    "category": "ministries",
-   "url": "https://www.sacredheartpa.org/altar-society/",
+   "url": "https://www.sacredheartpa.org/music-ministry/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://www.sacredheartpa.org/youth-ministry/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "bulletin",
-   "url": "https://www.sacredheartpa.org/about-us/bulletin-archived/",
+   "url": "https://www.sacredheartpa.org/bulletins/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "calendar",
-   "url": "https://www.sacredheartpa.org/all-events/",
+   "url": "https://www.sacredheartpa.org/events/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://www.sacredheartpa.org/events/first-friday-devotion-and-mass/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "contact",
    "url": "https://www.sacredheartpa.org/contact-us/",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "adoration",
-   "url": "https://www.sacredheartpa.org/adoration/",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "liturgy",
-   "url": "https://www.sacredheartpa.org/liturgy/",
    "status": 200,
    "class": "ok"
   }
@@ -244,29 +244,295 @@
  ],
  "calendar_feeds": [
   {
-   "feed_id": "sacredheartpa.org:tribe_rest:604100b1",
-   "type": "tribe_rest",
-   "platform": "The Events Calendar (WordPress)",
-   "url": "https://www.sacredheartpa.org/wp-json/tribe/events/v1/events",
-   "page_url": "https://www.sacredheartpa.org/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "type": "ics",
+   "platform": "iCal",
+   "url": "https://www.sacredheartpa.org/events.ics",
+   "page_url": "https://www.sacredheartpa.org/events/",
    "label": null,
    "status": "active",
-   "note": "The Events Calendar (WordPress) REST API",
+   "note": "iCal link on page",
    "last_fetch": {
     "status": 200,
-    "fetched_at": "2026-11-01T03:33:38+00:00",
-    "events_in_window": 0,
-    "kept": 0
+    "fetched_at": "2026-12-22T09:56:43+00:00",
+    "events_in_window": 19,
+    "kept": 19,
+    "calendar_name": "Sacred Heart Catholic Church"
+   }
+  },
+  {
+   "feed_id": "sacredheartpa.org:ics:4fce04f1",
+   "type": "ics",
+   "platform": "iCal",
+   "url": "https://www.sacredheartpa.org/events/first-friday-devotion-and-mass.ics",
+   "page_url": "https://www.sacredheartpa.org/events/first-friday-devotion-and-mass/",
+   "label": null,
+   "status": "active",
+   "note": "iCal link on page",
+   "last_fetch": {
+    "status": 200,
+    "fetched_at": "2026-12-22T09:56:43+00:00",
+    "events_in_window": 3,
+    "kept": 3,
+    "calendar_name": "First Friday Devotion & Mass"
    }
   }
  ],
- "events": [],
+ "events": [
+  {
+   "id": "14cf439fc985f717",
+   "title": "Legion of Mary Meeting",
+   "start": "2026-12-24T09:00:00-06:00",
+   "end": "2026-12-24T10:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "57166e91927bff5c",
+   "title": "Legion of Mary Meeting",
+   "start": "2026-12-31T09:00:00-06:00",
+   "end": "2026-12-31T10:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "13215f85ed5b3b0e",
+   "title": "First Friday Devotion & Mass",
+   "start": "2027-01-01T17:00:00-06:00",
+   "end": "2027-01-01T19:00:00-06:00",
+   "all_day": false,
+   "location": "Sacred Heart Catholic Church",
+   "category": "liturgy",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "7d111cff1c2f17df",
+   "title": "Legion of Mary Meeting",
+   "start": "2027-01-07T09:00:00-06:00",
+   "end": "2027-01-07T10:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "572d3a9bc2381b0e",
+   "title": "Legion of Mary Meeting",
+   "start": "2027-01-14T09:00:00-06:00",
+   "end": "2027-01-14T10:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "e55dd72a05c31e97",
+   "title": "Golden Age Monthly Meeting",
+   "start": "2027-01-18T18:00:00-06:00",
+   "end": "2027-01-18T19:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "meetings_governance",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "1fe42c44dee01f1c",
+   "title": "Legion of Mary Meeting",
+   "start": "2027-01-21T09:00:00-06:00",
+   "end": "2027-01-21T10:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "099aec9d8c47429f",
+   "title": "Legion of Mary Meeting",
+   "start": "2027-01-28T09:00:00-06:00",
+   "end": "2027-01-28T10:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "21b7830a1db1e31d",
+   "title": "Legion of Mary Meeting",
+   "start": "2027-02-04T09:00:00-06:00",
+   "end": "2027-02-04T10:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "e0d4089cd3a71085",
+   "title": "First Friday Devotion & Mass",
+   "start": "2027-02-05T17:00:00-06:00",
+   "end": "2027-02-05T19:00:00-06:00",
+   "all_day": false,
+   "location": "Sacred Heart Catholic Church",
+   "category": "liturgy",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "5d31775a44234105",
+   "title": "Legion of Mary Meeting",
+   "start": "2027-02-11T09:00:00-06:00",
+   "end": "2027-02-11T10:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "cb0aa0655bed0477",
+   "title": "Golden Age Monthly Meeting",
+   "start": "2027-02-15T18:00:00-06:00",
+   "end": "2027-02-15T19:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "meetings_governance",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "a68f2431797ad5dd",
+   "title": "Legion of Mary Meeting",
+   "start": "2027-02-18T09:00:00-06:00",
+   "end": "2027-02-18T10:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "bf851100767f6757",
+   "title": "Legion of Mary Meeting",
+   "start": "2027-02-25T09:00:00-06:00",
+   "end": "2027-02-25T10:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "63e766ad7774d195",
+   "title": "Legion of Mary Meeting",
+   "start": "2027-03-04T09:00:00-06:00",
+   "end": "2027-03-04T10:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "0bbafedce434795e",
+   "title": "First Friday Devotion & Mass",
+   "start": "2027-03-05T17:00:00-06:00",
+   "end": "2027-03-05T19:00:00-06:00",
+   "all_day": false,
+   "location": "Sacred Heart Catholic Church",
+   "category": "liturgy",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "41466693cdd9c393",
+   "title": "Legion of Mary Meeting",
+   "start": "2027-03-11T09:00:00-06:00",
+   "end": "2027-03-11T10:30:00-06:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "217469c8eb500068",
+   "title": "Golden Age Monthly Meeting",
+   "start": "2027-03-15T18:00:00-05:00",
+   "end": "2027-03-15T19:30:00-05:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "meetings_governance",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  },
+  {
+   "id": "fd589083816ac102",
+   "title": "Legion of Mary Meeting",
+   "start": "2027-03-18T09:00:00-05:00",
+   "end": "2027-03-18T10:30:00-05:00",
+   "all_day": false,
+   "location": "Sacristy, Sacred Heart Catholic Church",
+   "category": "devotion_prayer",
+   "recurring": true,
+   "source_url": "https://www.sacredheartpa.org/events/",
+   "feed_id": "sacredheartpa.org:ics:10c844e5",
+   "fetched_at": "2026-12-22T09:56:43+00:00"
+  }
+ ],
  "social": {},
  "bulletin": {
-  "url": "https://www.sacredheartpa.org/about-us/bulletin-archived/",
+  "url": "https://www.sacredheartpa.org/bulletins/77/file.pdf?dl=1",
   "date": null,
-  "kind": "page",
-  "text": "Bulletins",
+  "kind": "pdf",
+  "text": "Download PDF",
   "source_url": "https://www.sacredheartpa.org/"
  },
  "schedule_rows": [
@@ -276,8 +542,8 @@
    "time": "16:00-16:30",
    "language": null,
    "raw": "Thus we have confessions on Saturdays 4:00 pm – 4:30 pm, and on Sundays 8:30 am – 9:00 am.",
-   "source_url": "https://www.sacredheartpa.org/confessions/",
-   "fetched_at": "2026-11-01T03:05:15+00:00",
+   "source_url": "https://www.sacredheartpa.org/",
+   "fetched_at": "2026-12-22T09:56:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -289,8 +555,8 @@
    "time": "08:30-09:00",
    "language": null,
    "raw": "Thus we have confessions on Saturdays 4:00 pm – 4:30 pm, and on Sundays 8:30 am – 9:00 am.",
-   "source_url": "https://www.sacredheartpa.org/confessions/",
-   "fetched_at": "2026-11-01T03:05:15+00:00",
+   "source_url": "https://www.sacredheartpa.org/",
+   "fetched_at": "2026-12-22T09:56:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -311,7 +577,7 @@
   }
  ],
  "source_url": "https://www.sacredheartpa.org/",
- "fetched_at": "2026-11-01T03:05:27+00:00",
+ "fetched_at": "2026-12-22T09:56:12+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -335,13 +601,13 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
-  "in_window": 0,
-  "kept_after_privacy": 0,
-  "stored": 0,
-  "liturgy_and_confession_instances_total": 0,
+  "in_window": 22,
+  "kept_after_privacy": 19,
+  "stored": 19,
+  "liturgy_and_confession_instances_total": 3,
   "excluded_by_reason": {}
  },
  "privacy": {
@@ -371,5 +637,15 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:56:12+00:00",
+  "status": "ok",
+  "pages_read": 13,
+  "rows_before": 3,
+  "rows_confirmed": 2,
+  "rows_new_held": 16,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 1
  }
 }
