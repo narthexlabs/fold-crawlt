@@ -77,6 +77,18 @@
    "url": "https://www.mtpstalphonsus.org/reconciliation",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.mtpstalphonsus.org/christmas---new-years-masses",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://www.mtpstalphonsus.org/calendar",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -202,7 +214,25 @@
    "confidence": "medium"
   }
  ],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "mtpstalphonsus.org:ics:0d5ab080",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/c_9c69f47e04b0d240128b2b63a2a84d6ad2f2eb1c4e0c600bb85159ac99d566bb%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://www.mtpstalphonsus.org/calendar",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/Chicago",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:55:14+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "facebook": [
@@ -224,7 +254,7 @@
    "language": null,
    "raw": "Tuesday: 8:30am Adoration 9am to 10am",
    "source_url": "https://www.mtpstalphonsus.org/mass-schedule",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T09:51:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -237,7 +267,7 @@
    "language": null,
    "raw": "Mass Times: Thursday: 8:30am",
    "source_url": "https://www.mtpstalphonsus.org/mass-schedule",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T09:51:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -250,7 +280,7 @@
    "language": null,
    "raw": "Saturday, Confessions: 10:00am",
    "source_url": "https://www.mtpstalphonsus.org/mass-schedule",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T09:51:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -263,7 +293,7 @@
    "language": null,
    "raw": "Mass Times: Saturday: 6:00pm",
    "source_url": "https://www.mtpstalphonsus.org/mass-schedule",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T09:51:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -276,7 +306,7 @@
    "language": null,
    "raw": "Mass Times: Sunday: 8:00am",
    "source_url": "https://www.mtpstalphonsus.org/mass-schedule",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T09:51:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -289,7 +319,7 @@
    "language": "Spanish",
    "raw": "Spanish Mass: 11:00am, 2nd Sunday each month",
    "source_url": "https://www.mtpstalphonsus.org/mass-schedule",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T09:51:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -297,7 +327,7 @@
   }
  ],
  "source_url": "https://www.mtpstalphonsus.org/",
- "fetched_at": "2026-11-01T22:15:28+00:00",
+ "fetched_at": "2026-12-22T09:51:50+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -346,14 +376,24 @@
   "noise": 3
  },
  "event_counts": {
-  "window_start": "2026-11-05",
-  "window_end_exclusive": "2027-02-03",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:51:44+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 6,
+  "rows_confirmed": 6
  },
  "office_contact": {
   "email": null,
@@ -366,8 +406,5 @@
   },
   "fetched_at": "2026-11-01T22:15:28+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
