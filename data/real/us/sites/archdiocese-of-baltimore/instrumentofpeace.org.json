@@ -20,7 +20,7 @@
  "final_url": "https://www.instrumentofpeace.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "ok",
+ "robots_note": "ssl_error",
  "pages": [
   {
    "category": "home",
@@ -37,6 +37,12 @@
   {
    "category": "mass_times",
    "url": "https://www.instrumentofpeace.org/sacraments",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://www.instrumentofpeace.org/penance",
    "status": 200,
    "class": "ok"
   },
@@ -73,12 +79,6 @@
   {
    "category": "contact",
    "url": "https://www.instrumentofpeace.org/contact",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "confession",
-   "url": "https://www.instrumentofpeace.org/penance",
    "status": 200,
    "class": "ok"
   }
@@ -355,8 +355,8 @@
    "status": "active",
    "note": "Google Calendar public feed (website-builder widget)",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T02:52:21+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:54:28+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -394,11 +394,11 @@
   ]
  },
  "bulletin": {
-  "url": "https://www.instrumentofpeace.org/bulletin",
-  "date": null,
-  "kind": "page",
-  "text": "BULLETIN",
-  "source_url": "https://www.instrumentofpeace.org/"
+  "url": "https://parishesonline.com/organization/st-francis-of-assisi-church-20759",
+  "date": "2026-11-29",
+  "kind": "lpi",
+  "text": "St. Francis of Assisi Bulletins - 11/29/2026 - to present Starting November 29, ",
+  "source_url": "https://www.instrumentofpeace.org/bulletin"
  },
  "schedule_rows": [
   {
@@ -408,7 +408,7 @@
    "language": null,
    "raw": "Weekend Masses: Saturday, 5:00 pm",
    "source_url": "https://www.instrumentofpeace.org/",
-   "fetched_at": "2026-11-01T02:04:07+00:00",
+   "fetched_at": "2026-12-22T09:49:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -421,7 +421,7 @@
    "language": null,
    "raw": "Weekend Masses: Sunday, 9:00 am & 11:00 am & 5:00 pm",
    "source_url": "https://www.instrumentofpeace.org/",
-   "fetched_at": "2026-11-01T02:04:07+00:00",
+   "fetched_at": "2026-12-22T09:49:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -434,7 +434,7 @@
    "language": null,
    "raw": "Weekend Masses: Sunday, 9:00 am & 11:00 am & 5:00 pm",
    "source_url": "https://www.instrumentofpeace.org/",
-   "fetched_at": "2026-11-01T02:04:07+00:00",
+   "fetched_at": "2026-12-22T09:49:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -447,7 +447,7 @@
    "language": null,
    "raw": "Weekend Masses: Sunday, 9:00 am & 11:00 am & 5:00 pm",
    "source_url": "https://www.instrumentofpeace.org/",
-   "fetched_at": "2026-11-01T02:04:07+00:00",
+   "fetched_at": "2026-12-22T09:49:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -460,7 +460,7 @@
    "language": null,
    "raw": "9am Mass Livestream",
    "source_url": "https://www.instrumentofpeace.org/",
-   "fetched_at": "2026-11-01T02:04:07+00:00",
+   "fetched_at": "2026-12-22T09:49:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -474,7 +474,7 @@
    "language": null,
    "raw": "9am Mass Livestream",
    "source_url": "https://www.instrumentofpeace.org/",
-   "fetched_at": "2026-11-01T02:04:07+00:00",
+   "fetched_at": "2026-12-22T09:49:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -488,7 +488,7 @@
    "language": null,
    "raw": "9am Mass Livestream",
    "source_url": "https://www.instrumentofpeace.org/",
-   "fetched_at": "2026-11-01T02:04:07+00:00",
+   "fetched_at": "2026-12-22T09:49:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -502,7 +502,7 @@
    "language": null,
    "raw": "9am Mass Livestream",
    "source_url": "https://www.instrumentofpeace.org/",
-   "fetched_at": "2026-11-01T02:04:07+00:00",
+   "fetched_at": "2026-12-22T09:49:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -516,7 +516,7 @@
    "language": null,
    "raw": "9am Mass Livestream",
    "source_url": "https://www.instrumentofpeace.org/",
-   "fetched_at": "2026-11-01T02:04:07+00:00",
+   "fetched_at": "2026-12-22T09:49:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -530,7 +530,7 @@
    "language": null,
    "raw": "Confessions: Monday, 7:30 pm",
    "source_url": "https://www.instrumentofpeace.org/",
-   "fetched_at": "2026-11-01T02:04:07+00:00",
+   "fetched_at": "2026-12-22T09:49:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -538,7 +538,7 @@
   }
  ],
  "source_url": "https://www.instrumentofpeace.org/",
- "fetched_at": "2026-11-01T02:04:15+00:00",
+ "fetched_at": "2026-12-22T09:50:07+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -566,8 +566,8 @@
   "unmatched": 4
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -591,5 +591,12 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:50:07+00:00",
+  "status": "ok",
+  "pages_read": 10,
+  "rows_before": 10,
+  "rows_confirmed": 10
  }
 }
