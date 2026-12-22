@@ -78,7 +78,19 @@
   },
   {
    "category": "confession",
-   "url": "https://smip.org/sacraments/reconciliation/",
+   "url": "https://smip.org/reconciliation/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://smip.org/mass-times/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://smip.org/sacraments/",
    "status": 200,
    "class": "ok"
   }
@@ -403,7 +415,7 @@
   ]
  },
  "bulletin": {
-  "url": "http://diocesan.com/",
+  "url": "https://diocesan.com/",
   "date": null,
   "kind": "discovermass",
   "text": "Diocesan",
@@ -417,7 +429,7 @@
    "language": "English",
    "raw": "Mass Times: 7:30 am (English)",
    "source_url": "https://smip.org/",
-   "fetched_at": "2026-11-01T07:28:14+00:00",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -430,7 +442,7 @@
    "language": "English",
    "raw": "Mass Times: 9:00 am (English)",
    "source_url": "https://smip.org/",
-   "fetched_at": "2026-11-01T07:28:14+00:00",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -443,7 +455,7 @@
    "language": "English",
    "raw": "Mass Times: 10:45 am (English)",
    "source_url": "https://smip.org/",
-   "fetched_at": "2026-11-01T07:28:14+00:00",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -456,7 +468,7 @@
    "language": "English",
    "raw": "Mass Times: 12:15 pm (English)",
    "source_url": "https://smip.org/",
-   "fetched_at": "2026-11-01T07:28:14+00:00",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -481,8 +493,8 @@
    "time": "17:30",
    "language": "Spanish",
    "raw": "Weekend Masses: 5:30 PM Español",
-   "source_url": "https://smip.org/masstimes/",
-   "fetched_at": "2026-11-01T07:28:18+00:00",
+   "source_url": "https://smip.org/",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -494,8 +506,8 @@
    "time": "12:15",
    "language": "Spanish",
    "raw": "Weekend Masses: 12:15 PM Español",
-   "source_url": "https://smip.org/masstimes/",
-   "fetched_at": "2026-11-01T07:28:18+00:00",
+   "source_url": "https://smip.org/",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -537,8 +549,8 @@
    "time": "06:30",
    "language": "English",
    "raw": "Daily Mass:: 6:30 AM Tuesday, Thursday, & Friday in English",
-   "source_url": "https://smip.org/masstimes/",
-   "fetched_at": "2026-11-01T07:28:18+00:00",
+   "source_url": "https://smip.org/",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -553,8 +565,8 @@
    "time": "18:15",
    "language": "Spanish",
    "raw": "Daily Mass:: 6:15 PM Miércoles, en Español",
-   "source_url": "https://smip.org/masstimes/",
-   "fetched_at": "2026-11-01T07:28:18+00:00",
+   "source_url": "https://smip.org/",
+   "fetched_at": "2026-12-22T10:01:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -698,7 +710,7 @@
   }
  ],
  "source_url": "https://smip.org/",
- "fetched_at": "2026-11-01T07:28:29+00:00",
+ "fetched_at": "2026-12-22T10:01:21+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -742,14 +754,29 @@
   "noise": 3
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:01:14+00:00",
+  "status": "ok",
+  "pages_read": 4,
+  "rows_before": 20,
+  "rows_confirmed": 20,
+  "rows_new_held": 1,
+  "held_because": "christmas",
+  "pages_failed": {
+   "not_found": 2
+  }
  },
  "office_contact": {
   "email": "info@smip.org",
@@ -762,8 +789,5 @@
   },
   "fetched_at": "2026-11-01T07:28:28+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
