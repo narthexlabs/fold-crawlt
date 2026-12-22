@@ -75,6 +75,18 @@
    "url": "https://www.christcathedral.org/contact-2/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://www.christcathedral.org/reconciliation/",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "adoration",
+   "url": "https://www.christcathedral.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -112,8 +124,17 @@
    "url": "https://www.christcathedral.org/wp-json/tribe/events/v1/events",
    "page_url": "https://www.christcathedral.org/",
    "label": null,
-   "status": "no_public_feed",
-   "note": "The Events Calendar markers on the site, but its REST route is not available"
+   "status": "active",
+   "note": "The Events Calendar (WordPress) REST API",
+   "last_fetch": {
+    "status": 200,
+    "fetched_at": "2026-12-22T10:03:24+00:00",
+    "events_in_window": 16,
+    "kept": 15,
+    "excluded": {
+     "names_person_shared_screen": 1
+    }
+   }
   },
   {
    "feed_id": "christcathedral.org:ics:93e45899",
@@ -126,14 +147,210 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/Chicago",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T03:48:10+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:03:24+00:00",
     "events_in_window": 0,
     "kept": 0
    }
   }
  ],
- "events": [],
+ "events": [
+  {
+   "id": "a16b17d934c86f3e",
+   "title": "Christmas Eve & Christmas Service Times",
+   "start": "2026-12-24T13:00:00-06:00",
+   "end": "2026-12-25T11:00:00-06:00",
+   "all_day": false,
+   "location": "Christ Church Cathedral",
+   "category": "other",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/christmas-eve-christmas-service-times/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "6d742fbe95164f2c",
+   "title": "College Christmas Gathering",
+   "start": "2026-12-28T18:00:00-06:00",
+   "end": "2026-12-28T18:00:00-06:00",
+   "all_day": false,
+   "location": null,
+   "category": "other",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/college-christmas-gathering/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "0baf0bd5d4e5a7b2",
+   "title": "Adult Formation: Facing Evil, Finding Hope",
+   "start": "2027-01-03T10:00:00-06:00",
+   "end": "2027-02-07T11:00:00-06:00",
+   "all_day": false,
+   "location": "Christ Church Cathedral",
+   "category": "formation",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/adult-formation-facing-evil-finding-hope/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "f47b23dffaf7c951",
+   "title": "Church in the Yard and Lunch Ministry",
+   "start": "2027-01-03T13:00:00-06:00",
+   "end": "2027-01-03T13:00:00-06:00",
+   "all_day": false,
+   "location": "Holy Trinity Episcopal Church, Nashville",
+   "category": "community",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/church-in-the-yard-and-lunch-ministry/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "48b145beca8506d0",
+   "title": "Monthly Mobile Meals Ministry (4M)",
+   "start": "2027-01-09T09:00:00-06:00",
+   "end": "2027-01-09T09:00:00-06:00",
+   "all_day": false,
+   "location": "St. Anselm’s Episcopal Church, Nashville",
+   "category": "charity_service",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/monthly-mobile-meals-ministry-4m/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "580716e3c60871a7",
+   "title": "LGBTQ+ Faith Alliance Monthly Meeting",
+   "start": "2027-01-09T10:00:00-06:00",
+   "end": "2027-01-09T10:00:00-06:00",
+   "all_day": false,
+   "location": "Christ Church Cathedral",
+   "category": "meetings_governance",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/lgbtq-faith-alliance-monthly-meeting/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "4c885f8310c5fdd1",
+   "title": "Newcomer Talk & Tour",
+   "start": "2027-01-10T10:00:00-06:00",
+   "end": "2027-01-10T11:00:00-06:00",
+   "all_day": false,
+   "location": "Christ Church Cathedral",
+   "category": "formation",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/talk-tour/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "d61eb7ea1967d277",
+   "title": "Theology on Tap (20s & 30s)",
+   "start": "2027-01-13T19:00:00-06:00",
+   "end": "2027-01-13T19:00:00-06:00",
+   "all_day": false,
+   "location": null,
+   "category": "other",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/theology-on-tap/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "cbd6abc843614958",
+   "title": "Youth Discovery Weekend",
+   "start": "2027-01-15T18:00:00-06:00",
+   "end": "2027-01-17T10:00:00-06:00",
+   "all_day": false,
+   "location": "Christ Church Cathedral",
+   "category": "youth_young_adults",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/youth-discovery-weekend/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "a76e29ead7b5a02e",
+   "title": "MLK Day March",
+   "start": "2027-01-18T09:00:00-06:00",
+   "end": "2027-01-18T09:00:00-06:00",
+   "all_day": false,
+   "location": "Jefferson Street Missionary Baptist Church, Nashville",
+   "category": "other",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/mlk-day-march/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "f14882b9928d8581",
+   "title": "Men’s Fellowship Breakfast",
+   "start": "2027-01-19T07:00:00-06:00",
+   "end": "2027-01-19T08:00:00-06:00",
+   "all_day": false,
+   "location": "Christ Church Cathedral",
+   "category": "community",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/mens-fellowship-breakfast/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "22d9d2e519e51499",
+   "title": "Chamber Music City with",
+   "start": "2027-01-19T19:30:00-06:00",
+   "end": "2027-01-19T19:30:00-06:00",
+   "all_day": false,
+   "location": "Christ Church Cathedral",
+   "category": "other",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/chamber-music-city-with-clarice-jensen/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "f52c7fd44564b04d",
+   "title": "Book Club",
+   "start": "2027-01-21T14:00:00-06:00",
+   "end": "2027-01-21T20:00:00-06:00",
+   "all_day": false,
+   "location": "Christ Church Cathedral",
+   "category": "formation",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/daytime-book-club/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "b2bed87caa867c5c",
+   "title": "Annual Parish Meeting",
+   "start": "2027-01-24T10:00:00-06:00",
+   "end": "2027-01-24T12:00:00-06:00",
+   "all_day": false,
+   "location": "Christ Church Cathedral",
+   "category": "meetings_governance",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/annual-parish-meeting-2027/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  },
+  {
+   "id": "03bc2f742708281f",
+   "title": "Farewell Reception for Bishop Bauerschmidt",
+   "start": "2027-01-29T18:30:00-06:00",
+   "end": "2027-01-29T20:30:00-06:00",
+   "all_day": false,
+   "location": "The Parthenon, Nashville",
+   "category": "community",
+   "recurring": false,
+   "source_url": "https://www.christcathedral.org/event/farewell-reception-for-bishop-bauerschmidt/",
+   "feed_id": "christcathedral.org:tribe_rest:0222d170",
+   "fetched_at": "2026-12-22T10:03:24+00:00"
+  }
+ ],
  "social": {
   "facebook": [
    "https://www.facebook.com/ChristCathedralNashville"
@@ -162,10 +379,10 @@
   ]
  },
  "bulletin": {
-  "url": "https://www.christcathedral.org/wp-content/uploads/2026/10/110126-7_30-a.m.-Rite-I-Year-A-All-Saints-Day.pdf",
+  "url": "https://www.christcathedral.org/wp-content/uploads/2026/12/122426-1_00-p.m.-Christmas-Eve-Rite-II-Year-B.pdf",
   "date": null,
   "kind": "pdf",
-  "text": "7:30 AM Bulletin",
+  "text": "1:00 PM Bulletin",
   "source_url": "https://www.christcathedral.org/worship/"
  },
  "schedule_rows": [
@@ -176,7 +393,7 @@
    "language": null,
    "raw": "Mass: 7:30 AM",
    "source_url": "https://www.christcathedral.org/worship/",
-   "fetched_at": "2026-11-01T02:19:01+00:00",
+   "fetched_at": "2026-12-22T09:59:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -189,7 +406,7 @@
    "language": null,
    "raw": "Midday Eucharist",
    "source_url": "https://www.christcathedral.org/worship/",
-   "fetched_at": "2026-11-01T02:19:01+00:00",
+   "fetched_at": "2026-12-22T09:59:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -203,7 +420,7 @@
    "language": null,
    "raw": "Midday Eucharist",
    "source_url": "https://www.christcathedral.org/worship/",
-   "fetched_at": "2026-11-01T02:19:01+00:00",
+   "fetched_at": "2026-12-22T09:59:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -217,7 +434,7 @@
    "language": null,
    "raw": "Midday Eucharist",
    "source_url": "https://www.christcathedral.org/worship/",
-   "fetched_at": "2026-11-01T02:19:01+00:00",
+   "fetched_at": "2026-12-22T09:59:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -231,7 +448,7 @@
    "language": null,
    "raw": "Midday Eucharist",
    "source_url": "https://www.christcathedral.org/worship/",
-   "fetched_at": "2026-11-01T02:19:01+00:00",
+   "fetched_at": "2026-12-22T09:59:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -245,7 +462,7 @@
    "language": null,
    "raw": "Midday Eucharist",
    "source_url": "https://www.christcathedral.org/worship/",
-   "fetched_at": "2026-11-01T02:19:01+00:00",
+   "fetched_at": "2026-12-22T09:59:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -254,7 +471,7 @@
   }
  ],
  "source_url": "http://www.christcathedral.org/",
- "fetched_at": "2026-11-01T02:19:11+00:00",
+ "fetched_at": "2026-12-22T10:00:10+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -286,14 +503,16 @@
   "noise": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
-  "in_window": 0,
-  "kept_after_privacy": 0,
-  "stored": 0,
+  "in_window": 16,
+  "kept_after_privacy": 15,
+  "stored": 15,
   "liturgy_and_confession_instances_total": 0,
-  "excluded_by_reason": {}
+  "excluded_by_reason": {
+   "names_person_shared_screen": 1
+  }
  },
  "privacy": {
   "screened_by": "ingest/public/privacy.py screen()"
@@ -309,5 +528,14 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:00:10+00:00",
+  "status": "ok",
+  "pages_read": 11,
+  "rows_before": 6,
+  "rows_confirmed": 6,
+  "rows_new_held": 10,
+  "held_because": "christmas"
  }
 }
