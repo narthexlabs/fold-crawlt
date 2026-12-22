@@ -23,11 +23,23 @@
  "final_url": "https://stjamesthelessrc.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "ok",
+ "robots_note": "not_found",
  "pages": [
   {
    "category": "home",
    "url": "https://stjamesthelessrc.org/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://stjamesthelessrc.org/masstimes.html",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://stjamesthelessrc.org/sacraments.html",
    "status": 200,
    "class": "ok"
   }
@@ -38,13 +50,37 @@
  },
  "template": "generic-html:unknown",
  "groups": [],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "stjamesthelessrc.org:ics:f1f05c29",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/b4bac00c1acb5b67b70a8885a794df7c0662f9ba40adb842c71b6abc97529d25%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://stjamesthelessrc.org/masstimes.html",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/New_York",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:56:54+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {},
- "bulletin": null,
+ "bulletin": {
+  "url": "https://stjamesthelessrc.org/bulletin.html",
+  "date": null,
+  "kind": "page",
+  "text": "Bulletin",
+  "source_url": "https://stjamesthelessrc.org/"
+ },
  "schedule_rows": [],
  "source_url": "https://stjamesthelessrc.org/",
- "fetched_at": "2026-11-01T20:25:02+00:00",
+ "fetched_at": "2026-12-22T09:53:09+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -77,8 +113,8 @@
  "has_sunday": false,
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -88,5 +124,14 @@
  },
  "privacy": {
   "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:53:06+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 24,
+  "held_because": "christmas"
  }
 }
