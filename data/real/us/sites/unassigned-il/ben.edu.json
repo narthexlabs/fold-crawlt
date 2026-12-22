@@ -148,42 +148,41 @@
    "note": "The Events Calendar (WordPress) REST API",
    "last_fetch": {
     "status": 200,
-    "fetched_at": "2026-11-02T23:38:12+00:00",
+    "fetched_at": "2026-12-22T10:06:43+00:00",
     "events_in_window": 4,
     "kept": 2,
     "excluded": {
-     "names_person": 1,
-     "names_person_shared_screen": 1
+     "names_person": 2
     }
    }
   }
  ],
  "events": [
   {
-   "id": "085cc8411317a188",
-   "title": "Gold Mass and Lecture",
-   "start": "2026-11-12T16:00:00-08:00",
-   "end": "2026-11-12T19:00:00-08:00",
-   "all_day": false,
-   "location": "St. Benedict Chapel, Lisle",
-   "category": "liturgy",
-   "recurring": false,
-   "source_url": "https://ben.edu/event/gold-mass-and-lecture/",
-   "feed_id": "ben.edu:tribe_rest:b982eed4",
-   "fetched_at": "2026-11-02T23:38:12+00:00"
-  },
-  {
-   "id": "3d5c0f7a3b71b8e6",
+   "id": "9a61db9bbd6709f5",
    "title": "Winter Visit Day",
-   "start": "2027-01-18T08:00:00-08:00",
-   "end": "2027-01-18T11:00:00-08:00",
+   "start": "2027-01-18T14:00:00-06:00",
+   "end": "2027-01-18T17:00:00-06:00",
    "all_day": false,
    "location": "Goodwin Hall of Business, Lisle",
    "category": "youth_young_adults",
    "recurring": false,
    "source_url": "https://ben.edu/event/winter-visit-day/",
    "feed_id": "ben.edu:tribe_rest:b982eed4",
-   "fetched_at": "2026-11-02T23:38:12+00:00"
+   "fetched_at": "2026-12-22T10:06:43+00:00"
+  },
+  {
+   "id": "000853795a2ec40f",
+   "title": "Mesa Visit Day",
+   "start": "2027-01-30T11:00:00-06:00",
+   "end": "2027-01-30T13:30:00-06:00",
+   "all_day": false,
+   "location": "Gillett Hall, Mesa",
+   "category": "school",
+   "recurring": false,
+   "source_url": "https://ben.edu/event/mesa-visit-day/",
+   "feed_id": "ben.edu:tribe_rest:b982eed4",
+   "fetched_at": "2026-12-22T10:06:43+00:00"
   }
  ],
  "social": {
@@ -207,7 +206,7 @@
    "language": null,
    "raw": "Mass Schedule: Monday-Friday | 12:30 p.m.",
    "source_url": "https://ben.edu/campus-ministry/lisle-campus-ministry/",
-   "fetched_at": "2026-11-01T20:25:05+00:00",
+   "fetched_at": "2026-12-22T10:05:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -285,7 +284,7 @@
    "language": null,
    "raw": "Mass Schedule: Sunday | 4 p.m.",
    "source_url": "https://ben.edu/campus-ministry/lisle-campus-ministry/",
-   "fetched_at": "2026-11-01T20:25:05+00:00",
+   "fetched_at": "2026-12-22T10:05:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -306,7 +305,7 @@
   }
  ],
  "source_url": "https://ben.edu/campus-ministry/lisle-campus-ministry/",
- "fetched_at": "2026-11-01T20:25:19+00:00",
+ "fetched_at": "2026-12-22T10:05:14+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -347,17 +346,27 @@
   "unmatched": 1
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 4,
   "kept_after_privacy": 2,
   "stored": 2,
-  "liturgy_and_confession_instances_total": 1,
+  "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {
-   "names_person": 1,
-   "names_person_shared_screen": 1
+   "names_person": 2
   }
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:05:07+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 7,
+  "rows_confirmed": 2,
+  "rows_kept_unconfirmed": 5
  },
  "office_contact": {
   "email": null,
@@ -370,8 +379,5 @@
   },
   "fetched_at": "2026-11-01T20:25:05+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
