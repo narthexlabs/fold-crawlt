@@ -28,13 +28,19 @@
   },
   {
    "category": "mass_times",
-   "url": "https://www.stmarydorrance.org/sacraments",
+   "url": "https://www.stmarydorrance.org/mass-schedule",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "mass_times",
-   "url": "https://www.stmarydorrance.org/events/11/2026/",
+   "url": "https://www.stmarydorrance.org/im-new-here",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://www.stmarydorrance.org/sacraments",
    "status": 200,
    "class": "ok"
   },
@@ -58,13 +64,13 @@
   },
   {
    "category": "calendar",
-   "url": "https://www.stmarydorrance.org/events",
+   "url": "https://www.stmarydorrance.org/calendar",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "contact",
-   "url": "https://www.stmarydorrance.org/contact",
+   "url": "https://www.stmarydorrance.org/contact-us",
    "status": 200,
    "class": "ok"
   }
@@ -130,7 +136,24 @@
    "confidence": "medium"
   }
  ],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "stmarydorrance.org:ics:5426f823",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/0sv3lv1geq4fqrnhofvng92aus%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://www.stmarydorrance.org/calendar",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (website-builder widget)",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:00:00+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "youtube": [
@@ -138,15 +161,15 @@
   ]
  },
  "bulletin": {
-  "url": "https://uploads.weconnect.com/mce/fd93ac461456a118d38a8d6b4d18f6741682f3eb/Bulletins/10-25-2026%20W.pdf",
-  "date": "2026-10-25",
+  "url": "https://irp.cdn-website.com/f8c9fed9/files/uploaded/Bulletin+08-16-2026.pdf",
+  "date": "2026-08-16",
   "kind": "pdf",
-  "text": "October 25, 2026",
+  "text": "08-16-2026",
   "source_url": "https://www.stmarydorrance.org/bulletins"
  },
  "schedule_rows": [],
  "source_url": "https://www.stmarydorrance.org/",
- "fetched_at": "2026-11-01T04:00:02+00:00",
+ "fetched_at": "2026-12-22T09:58:07+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -171,8 +194,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -196,6 +219,15 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:58:07+00:00",
+  "status": "ok",
+  "pages_read": 9,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 2,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": null,
