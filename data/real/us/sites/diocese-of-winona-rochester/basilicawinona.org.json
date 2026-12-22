@@ -158,8 +158,8 @@
    "status": "active",
    "note": "Google Calendar public feed (website-builder widget)",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:30:10+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:06:32+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -193,8 +193,8 @@
    "time": "15:15-15:45",
    "language": null,
    "raw": "Confession in the Basilica: Saturday: 3:15–3:45 pm",
-   "source_url": "https://www.basilicawinona.org/",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "source_url": "https://www.basilicawinona.org/reconciliation",
+   "fetched_at": "2026-12-22T10:03:21+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -207,7 +207,7 @@
    "language": null,
    "raw": "Saturday Vigil: 4:00 pm",
    "source_url": "https://www.basilicawinona.org/",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T10:03:17+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   },
@@ -218,7 +218,7 @@
    "language": null,
    "raw": "Sunday Mass: 8:00 am, 10:00 am",
    "source_url": "https://www.basilicawinona.org/",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T10:03:17+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   },
@@ -229,13 +229,13 @@
    "language": null,
    "raw": "Sunday Mass: 8:00 am, 10:00 am",
    "source_url": "https://www.basilicawinona.org/",
-   "fetched_at": "2026-11-01T22:15:23+00:00",
+   "fetched_at": "2026-12-22T10:03:17+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   }
  ],
  "source_url": "https://www.basilicawinona.org/",
- "fetched_at": "2026-11-01T22:15:30+00:00",
+ "fetched_at": "2026-12-22T10:03:21+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -276,14 +276,26 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:03:15+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 4,
+  "rows_confirmed": 4,
+  "rows_new_held": 1,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": null,
@@ -296,8 +308,5 @@
   },
   "fetched_at": "2026-11-01T22:15:30+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
