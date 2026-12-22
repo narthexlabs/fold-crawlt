@@ -31,8 +31,8 @@
   {
    "category": "ministries",
    "url": "https://bengalcatholics.com/our-patron-%26-devotions",
-   "status": null,
-   "class": "timeout"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "ministries",
@@ -55,8 +55,8 @@
   {
    "category": "calendar",
    "url": "https://bengalcatholics.com/calendar",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "contact",
@@ -120,6 +120,23 @@
    "label": null,
    "status": "not_ingested",
    "note": "calendar page embeds a third-party Mass-intentions service; intentions name private people"
+  },
+  {
+   "feed_id": "bengalcatholics.com:ics:510c5cc6",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/c_e8a79753e87b2a5ea570ff114c5384e50f9e6e2449718d364326dc11da6e939a%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://bengalcatholics.com/calendar",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/Boise",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:00:43+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
   }
  ],
  "events": [],
@@ -140,7 +157,7 @@
  },
  "schedule_rows": [],
  "source_url": "https://bengalcatholics.com/",
- "fetched_at": "2026-11-01T02:13:12+00:00",
+ "fetched_at": "2026-12-22T09:57:50+00:00",
  "schedule_template": {
   "template": "godaddy",
   "version": "ca-sites/2",
@@ -165,8 +182,8 @@
   "unmatched": 2
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -188,5 +205,12 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:57:50+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 0,
+  "rows_confirmed": 0
  }
 }
