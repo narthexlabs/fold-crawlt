@@ -49,6 +49,18 @@
    "url": "https://saintteresahutchinson.com/sacraments/reconciliation",
    "status": null,
    "class": "timeout"
+  },
+  {
+   "category": "calendar",
+   "url": "https://saintteresahutchinson.com/news/calendar",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://saintteresahutchinson.com/news",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -155,7 +167,25 @@
    "confidence": "medium"
   }
  ],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "saintteresahutchinson.com:ics:91a71cd2",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/0bef2e4a4acae4f865c14a3c7f111e2b115ddfac8dd9f5fb43fb7984ae55fda6%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://saintteresahutchinson.com/news/calendar",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/Chicago",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:35:28+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "facebook": [
@@ -183,7 +213,7 @@
    "language": null,
    "raw": "Saturday Vigil: 4:00pm",
    "source_url": "https://saintteresahutchinson.com/",
-   "fetched_at": "2026-11-01T17:28:16+00:00",
+   "fetched_at": "2026-12-22T09:32:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -196,7 +226,7 @@
    "language": null,
    "raw": "Weekend Masses: Sunday: 8:00am, 10:30am",
    "source_url": "https://saintteresahutchinson.com/",
-   "fetched_at": "2026-11-01T17:28:16+00:00",
+   "fetched_at": "2026-12-22T09:32:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -209,7 +239,7 @@
    "language": null,
    "raw": "Weekend Masses: Sunday: 8:00am, 10:30am",
    "source_url": "https://saintteresahutchinson.com/",
-   "fetched_at": "2026-11-01T17:28:16+00:00",
+   "fetched_at": "2026-12-22T09:32:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -222,7 +252,7 @@
    "language": null,
    "raw": "Daily Masses: Monday: 7:00am",
    "source_url": "https://saintteresahutchinson.com/",
-   "fetched_at": "2026-11-01T17:28:16+00:00",
+   "fetched_at": "2026-12-22T09:32:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -235,7 +265,7 @@
    "language": null,
    "raw": "Daily Masses: Tuesday & Wednesday: 5:30pm",
    "source_url": "https://saintteresahutchinson.com/",
-   "fetched_at": "2026-11-01T17:28:16+00:00",
+   "fetched_at": "2026-12-22T09:32:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -249,7 +279,7 @@
    "language": null,
    "raw": "Daily Masses: Tuesday & Wednesday: 5:30pm",
    "source_url": "https://saintteresahutchinson.com/",
-   "fetched_at": "2026-11-01T17:28:16+00:00",
+   "fetched_at": "2026-12-22T09:32:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -265,7 +295,7 @@
    "language": null,
    "raw": "Daily Masses: Thursday: 7:00am",
    "source_url": "https://saintteresahutchinson.com/",
-   "fetched_at": "2026-11-01T17:28:16+00:00",
+   "fetched_at": "2026-12-22T09:32:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -278,7 +308,7 @@
    "language": null,
    "raw": "Daily Masses: Friday: 12:05pm",
    "source_url": "https://saintteresahutchinson.com/",
-   "fetched_at": "2026-11-01T17:28:16+00:00",
+   "fetched_at": "2026-12-22T09:32:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -291,7 +321,7 @@
    "language": null,
    "raw": "Reconciliation: Saturday: 2:30-3:30pm",
    "source_url": "https://saintteresahutchinson.com/",
-   "fetched_at": "2026-11-01T17:28:16+00:00",
+   "fetched_at": "2026-12-22T09:32:50+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -299,7 +329,7 @@
   }
  ],
  "source_url": "https://saintteresahutchinson.com/",
- "fetched_at": "2026-11-01T17:28:18+00:00",
+ "fetched_at": "2026-12-22T09:32:52+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -341,14 +371,24 @@
  "has_sunday": true,
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:32:49+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 9,
+  "rows_confirmed": 9
  },
  "office_contact": {
   "email": null,
@@ -361,8 +401,5 @@
   },
   "fetched_at": "2026-11-01T17:28:16+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
