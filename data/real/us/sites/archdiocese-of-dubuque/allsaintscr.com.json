@@ -30,15 +30,21 @@
   },
   {
    "category": "mass_times",
-   "url": "https://www.allsaintscr.com/index.html",
-   "status": null,
-   "class": "conn_error"
+   "url": "https://www.allsaintscr.com/help-at-mass",
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "mass_times",
-   "url": "https://www.allsaintscr.com/mass-intentions.html",
-   "status": null,
-   "class": "conn_error"
+   "url": "https://www.allsaintscr.com/mass-intentions",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://www.allsaintscr.com/youth-sacraments",
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "ministries",
@@ -48,9 +54,9 @@
   },
   {
    "category": "ministries",
-   "url": "https://www.allsaintscr.com/groups.html",
-   "status": null,
-   "class": "conn_error"
+   "url": "https://www.allsaintscr.com/groups",
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "bulletin",
@@ -59,10 +65,10 @@
    "class": "ok"
   },
   {
-   "category": "confession",
-   "url": "https://www.allsaintscr.com/youth-sacraments",
-   "status": 200,
-   "class": "ok"
+   "category": "adoration",
+   "url": "https://www.allsaintscr.com/adoration",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -111,6 +117,16 @@
   }
  ],
  "calendar_feeds": [
+  {
+   "feed_id": "allsaintscr.com:calendarwiz_page:f2e18230",
+   "type": "calendarwiz_page",
+   "platform": "CalendarWiz",
+   "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=allsaintscr&jsenabled=0",
+   "page_url": "https://www.allsaintscr.com/",
+   "label": null,
+   "status": "blocked",
+   "note": "CalendarWiz calendar: HTTP robots_disallowed"
+  },
   {
    "feed_id": "allsaintscr.com:calendarwiz_rss:b16b0d8c",
    "type": "calendarwiz_rss",
@@ -162,10 +178,10 @@
   ]
  },
  "bulletin": {
-  "url": "https://files.ecatholic.com/24837/bulletins/20261025.pdf",
-  "date": "2026-10-25",
+  "url": "https://files.ecatholic.com/24837/bulletins/20261220.pdf",
+  "date": "2026-12-20",
   "kind": "ecatholic_pdf",
-  "text": "Latest Bulletin",
+  "text": "December 20 Bulletin",
   "source_url": "https://www.allsaintscr.com/"
  },
  "schedule_rows": [
@@ -176,7 +192,7 @@
    "language": null,
    "raw": "Mass Times: Monday - 5:30pm",
    "source_url": "https://www.allsaintscr.com/",
-   "fetched_at": "2026-11-01T05:15:30+00:00",
+   "fetched_at": "2026-12-22T09:51:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -189,7 +205,7 @@
    "language": null,
    "raw": "Mass Times: Wednesday - 8:30am",
    "source_url": "https://www.allsaintscr.com/",
-   "fetched_at": "2026-11-01T05:15:30+00:00",
+   "fetched_at": "2026-12-22T09:51:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -202,7 +218,7 @@
    "language": null,
    "raw": "Mass Times: Thursday - 8:30am",
    "source_url": "https://www.allsaintscr.com/",
-   "fetched_at": "2026-11-01T05:15:30+00:00",
+   "fetched_at": "2026-12-22T09:51:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -215,7 +231,7 @@
    "language": null,
    "raw": "Reconciliation: 7:30–7:45 AM",
    "source_url": "https://www.allsaintscr.com/",
-   "fetched_at": "2026-11-01T05:15:30+00:00",
+   "fetched_at": "2026-12-22T09:51:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -228,7 +244,7 @@
    "language": null,
    "raw": "Adoration: 8:30–9:30 AM",
    "source_url": "https://www.allsaintscr.com/",
-   "fetched_at": "2026-11-01T05:15:30+00:00",
+   "fetched_at": "2026-12-22T09:51:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -236,7 +252,7 @@
   }
  ],
  "source_url": "http://www.allsaintscr.com/",
- "fetched_at": "2026-11-01T05:15:56+00:00",
+ "fetched_at": "2026-12-22T09:51:26+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -257,8 +273,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-01",
-  "window_end_exclusive": "2027-01-30",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -282,6 +298,15 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:51:26+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 5,
+  "rows_confirmed": 5,
+  "rows_new_held": 3,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": "officemgr@allsaintscr.com",

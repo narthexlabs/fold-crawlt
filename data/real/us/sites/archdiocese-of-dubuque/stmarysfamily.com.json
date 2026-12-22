@@ -37,8 +37,8 @@
   {
    "category": "mass_times",
    "url": "https://www.stmarysfamily.com/mass-times--resources.html",
-   "status": 429,
-   "class": "challenge"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "confession",
@@ -49,6 +49,36 @@
   {
    "category": "liturgy",
    "url": "https://www.stmarysfamily.com/schedule-of-faith-formation-classes.html",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://www.stmarysfamily.com/parish-life-committee.html",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://www.stmarysfamily.com/tuesday-rosary-group.html",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://www.stmarysfamily.com/liturgical-ministries.html",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "bulletin",
+   "url": "https://www.stmarysfamily.com/weekly-bulletins.html",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://www.stmarysfamily.com/calendar.html",
    "status": 200,
    "class": "ok"
   }
@@ -134,7 +164,42 @@
    "confidence": "medium"
   }
  ],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "stmarysfamily.com:ics:71b4d2f4",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/2d010qan42n2upski3cg60qqlc%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://www.stmarysfamily.com/schedule-of-faith-formation-classes.html",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/Chicago",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:55:06+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  },
+  {
+   "feed_id": "stmarysfamily.com:ics:2ae56294",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/585f3aq4g83ecpd5760eslr1fo%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://www.stmarysfamily.com/calendar.html",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/Chicago",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:55:06+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "facebook": [
@@ -145,11 +210,11 @@
   ]
  },
  "bulletin": {
-  "url": "https://www.parishesonline.com/organization/st-mary-church-50677",
-  "date": null,
-  "kind": "lpi",
-  "text": "Weekly Bulletin",
-  "source_url": "https://www.stmarysfamily.com/"
+  "url": "https://www.stmarysfamily.com/uploads/3/1/6/5/31659063/2026-12-20_pastorate_bulletin.pdf",
+  "date": "2026-12-20",
+  "kind": "pdf",
+  "text": "",
+  "source_url": "https://www.stmarysfamily.com/weekly-bulletins.html"
  },
  "schedule_rows": [
   {
@@ -158,8 +223,8 @@
    "time": "17:00",
    "language": null,
    "raw": "Saturday: Mass 5:00 pm",
-   "source_url": "https://www.stmarysfamily.com/mass-times.html",
-   "fetched_at": "2026-11-01T05:15:53+00:00",
+   "source_url": "https://www.stmarysfamily.com/",
+   "fetched_at": "2026-12-22T09:51:13+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -172,7 +237,7 @@
    "language": null,
    "raw": "Saturday: Reconciliation 4:004:45 pm: Sunday: 9:00 am",
    "source_url": "https://www.stmarysfamily.com/mass-times.html",
-   "fetched_at": "2026-11-01T05:15:53+00:00",
+   "fetched_at": "2026-12-22T09:51:14+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -185,7 +250,7 @@
    "language": null,
    "raw": "Tuesday: Reconciliation, 4:45-5:15 pm",
    "source_url": "https://www.stmarysfamily.com/mass-times.html",
-   "fetched_at": "2026-11-01T05:15:53+00:00",
+   "fetched_at": "2026-12-22T09:51:14+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -197,8 +262,8 @@
    "time": "17:30",
    "language": null,
    "raw": "Tuesday: Mass 5:30 pm",
-   "source_url": "https://www.stmarysfamily.com/mass-times.html",
-   "fetched_at": "2026-11-01T05:15:53+00:00",
+   "source_url": "https://www.stmarysfamily.com/",
+   "fetched_at": "2026-12-22T09:51:13+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -210,8 +275,8 @@
    "time": "08:00",
    "language": null,
    "raw": "Friday: Mass 8:00 am",
-   "source_url": "https://www.stmarysfamily.com/mass-times.html",
-   "fetched_at": "2026-11-01T05:15:53+00:00",
+   "source_url": "https://www.stmarysfamily.com/",
+   "fetched_at": "2026-12-22T09:51:13+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -224,7 +289,7 @@
    "language": null,
    "raw": "First Friday of the Month: Mass 8am, Reconciliation & Adoration 8:30am",
    "source_url": "https://www.stmarysfamily.com/mass-times.html",
-   "fetched_at": "2026-11-01T05:15:53+00:00",
+   "fetched_at": "2026-12-22T09:51:14+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -237,7 +302,7 @@
    "language": null,
    "raw": "First Friday of the Month: Mass 8am, Reconciliation & Adoration 8:30am",
    "source_url": "https://www.stmarysfamily.com/mass-times.html",
-   "fetched_at": "2026-11-01T05:15:53+00:00",
+   "fetched_at": "2026-12-22T09:51:14+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -245,7 +310,7 @@
   }
  ],
  "source_url": "http://www.stmarysfamily.com/",
- "fetched_at": "2026-11-01T05:15:54+00:00",
+ "fetched_at": "2026-12-22T09:51:22+00:00",
  "schedule_template": {
   "template": "weebly",
   "version": "ca-sites/2",
@@ -272,8 +337,8 @@
   "noise": 3
  },
  "event_counts": {
-  "window_start": "2026-11-01",
-  "window_end_exclusive": "2027-01-30",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -298,6 +363,15 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:51:22+00:00",
+  "status": "ok",
+  "pages_read": 10,
+  "rows_before": 7,
+  "rows_confirmed": 7,
+  "rows_new_held": 3,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": "office@stmarysfamily.com",
