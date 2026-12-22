@@ -22,8 +22,11 @@ import gzip
 import hashlib
 import importlib.util
 import json
+import os
 import re
 import sys
+import time
+import urllib.robotparser
 from collections import Counter
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -33,6 +36,7 @@ ROOT = Path(__file__).resolve().parents[3]
 CAL = ROOT / "ingest" / "connectors" / "calendars"
 sys.path.insert(0, str(ROOT / "ingest" / "public"))
 sys.path.append(str(CAL))
+import requests  # noqa: E402
 import adapters  # noqa: E402
 import discover  # noqa: E402
 from categorize import guess_category  # noqa: E402
@@ -74,6 +78,62 @@ def host_of(u: str) -> str:
     return h[4:] if h.startswith("www.") else h
 
 
+class PoliteFetcher(adapters.Fetcher):
+    """Third-party calendar hosts (Outlook, CCB, MyChurchEvents, CalendarWiz ...): robots.txt read once per host and honoured,
+    one attempt per address (no retry on 429 / 5xx), and a host that answers 403 or 429 is not asked again in this process.
+    calendar.google.com disallows everything but its home page, so Google feeds come back as `robots_disallowed`
+    (2026-12-22: before this the feed reader never looked at a calendar host's robots.txt).
+    CALENDAR_HOST_DELAY (seconds): spacing per host when several runners work at once (14 runners x 14 s = one request a second)."""
+    _state: dict = {"last": {}, "robots": {}, "refused": {}}
+
+    def __init__(self, delay: float = 1.0, timeout: int = 25):
+        super().__init__(delay=max(delay, float(os.environ.get("CALENDAR_HOST_DELAY") or 0)), timeout=timeout)
+        self._last = self._state["last"]
+
+    def _once(self, url: str, params=None, accept=None):
+        host = urlparse(url).netloc.lower()
+        rb = self._state["robots"].get(host)
+        wait = max(self.delay, rb["delay"] if rb else 0) - (time.time() - self._last.get(host, 0))
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            r = self.s.get(url, params=params, timeout=self.timeout, headers={"Accept": accept} if accept else None)
+            return r.status_code, r.content, r.headers.get("content-type", ""), r.url
+        except requests.RequestException as e:
+            return f"error:{type(e).__name__}", b"", "", url
+        finally:
+            self._last[host] = time.time()
+
+    def _robots(self, url: str) -> dict:
+        p = urlparse(url)
+        host = p.netloc.lower()
+        if host not in self._state["robots"]:
+            st, body, _, _ = self._once(f"{p.scheme}://{p.netloc}/robots.txt")
+            rb = {"rp": None, "delay": 0.0, "unreadable": not isinstance(st, int) or st >= 500}
+            if st == 200 and b"<html" not in body[:600].lower():
+                rp = urllib.robotparser.RobotFileParser()
+                rp.parse(body.decode("utf-8-sig", "replace").splitlines())
+                rb.update(rp=rp, delay=float(rp.crawl_delay("*") or 0))
+            self._state["robots"][host] = rb
+        return self._state["robots"][host]
+
+    def get(self, url, params=None, accept=None):
+        host = urlparse(url).netloc.lower()
+        if host in self._state["refused"]:
+            return self._state["refused"][host], b"", "", url
+        rb = self._robots(url)
+        if rb["unreadable"]:
+            return "robots_unreadable", b"", "", url
+        if rb["rp"] is not None and not rb["rp"].can_fetch("FindTheChurch", url + ("?" + urlencode(params) if params else "")):
+            return "robots_disallowed", b"", "", url
+        if rb["delay"] > 30:
+            return "crawl_delay_over_30s", b"", "", url
+        out = self._once(url, params, accept)
+        if out[0] in (403, 429):
+            self._state["refused"][host] = out[0]
+        return out
+
+
 class CachedFetcher(adapters.Fetcher):
     """Serves the same-site feed pages fetch_site.py cached; third-party hosts go to the shared live Fetcher.
 
@@ -90,7 +150,6 @@ class CachedFetcher(adapters.Fetcher):
         self.rp = None
         txt = (manifest.get("robots") or {}).get("text")
         if txt:
-            import urllib.robotparser
             self.rp = urllib.robotparser.RobotFileParser()
             self.rp.parse(txt.splitlines())
 
@@ -99,13 +158,12 @@ class CachedFetcher(adapters.Fetcher):
         h = hashlib.sha1(full.encode()).hexdigest()[:16]
         rec = self.extra.get(full)
         if rec is None:
-            if self.manifest.get("status") != "ok":
+            if self.manifest.get("status") != "ok" or (self.manifest.get("refresh") or {}).get("stopped"):
                 return "error:not_cached", b"", "", full
             if self.rp is not None and not self.rp.can_fetch("*", full):
                 rec = {"class": "robots_disallowed", "status": None}
             else:
-                import time
-                time.sleep(1.0)
+                time.sleep(min(30.0, max(1.0, float((self.rp.crawl_delay("*") if self.rp else 0) or 0))))
                 resp = fs.http_get(full, accept="text/calendar,application/json,*/*", timeout=25, max_bytes=3_000_000)
                 cls = fs.classify(resp)
                 rec = {"class": cls, "status": resp["status"], "ctype": resp.get("ctype", ""), "fetched_at": now_iso()}
@@ -199,15 +257,15 @@ def feed_rows(pages, manifest: dict, site_dir: Path, key: str, shared: adapters.
 
 def parse_ics_tolerant(body: bytes, ws, we, display_tz):
     """eCatholic / CatholicWebsite calendars label their times with a zone called "LocalTZ" (X-WR-TIMEZONE:LocalTZ), which
-    is not an IANA zone and stops the shared reader. Every California diocese is on Pacific time, so an unknown zone name is
-    read as America/Los_Angeles (the feed's own VTIMEZONE block, which the zone name points at, uses the US Pacific rules)."""
+    is not an IANA zone and stops the shared reader. An unknown zone name is read as the site's own zone (adapters.TZ:
+    Pacific for California; ingest/us/sites/run_state.py sets it per diocese)."""
     try:
         return adapters.parse_ics(body, ws, we, display_tz)
     except Exception as e:  # noqa: BLE001
         if "ZoneInfo" not in type(e).__name__ and "No time zone found" not in str(e):
             raise
-        fixed = re.sub(rb"(?im)^(X-WR-TIMEZONE:).*$", rb"\1America/Los_Angeles", body)
-        fixed = re.sub(rb"(?i)TZID=LocalTZ", b"TZID=America/Los_Angeles", fixed)
+        fixed = re.sub(rb"(?im)^(X-WR-TIMEZONE:).*$", rb"\1" + adapters.TZ.key.encode(), body)
+        fixed = re.sub(rb"(?i)TZID=LocalTZ", b"TZID=" + adapters.TZ.key.encode(), fixed)
         return adapters.parse_ics(fixed, ws, we, display_tz)
 
 

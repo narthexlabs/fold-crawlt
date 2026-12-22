@@ -746,6 +746,83 @@ class Site:
         self.save()
         return m
 
+    # -- refresh: re-read what goes stale on a site already crawled (run_state.py refresh)
+    def refresh(self) -> dict:
+        """Ask again, on a site whose crawl is complete, only for: robots.txt, the home page, the Mass-times / confession / adoration /
+        liturgy and calendar pages that answered before, at most two new pages the home page now links for Mass times or the
+        calendar, and the site's own calendar feeds with today's window. Everything else stays from the cache. A page that does
+        not answer keeps its earlier copy (and its earlier fetched_at). A challenge / 403 / 429 stops the site at once.
+        Raises Deadline when the time cap cuts it (the caller then discards the working copy)."""
+        m = self.m
+        rf = m["refresh"] = {"at": now_iso(), "pages_read": 0, "failed": {}, "stopped": None}
+        m.pop("robots", None)
+        self._robots()
+        cd = self.rp.crawl_delay("*") if self.rp is not None else None
+        if (m.get("robots") or {}).get("class") in ("challenge", "blocked_403", "blocked_429"):
+            rf["stopped"] = m["robots"]["class"]
+        elif self.rp is not None and not self.rp.can_fetch("*", self.home):
+            rf["stopped"] = "robots_disallowed"
+        elif cd and float(cd) > CRAWL_DELAY_CAP:
+            rf["stopped"] = "crawl_delay_over_cap"
+        if rf["stopped"]:
+            return m
+        had_tribe = any(p.get("kind") == "tribe_events" and p.get("class") == "ok" for p in m["pages"])
+        for p in [p for p in m["pages"] if p.get("kind") in ("tribe_events", "ics")]:
+            m["pages"].remove(p)
+            self.byurl.pop(p["url"], None)
+        todo = [p for p in m["pages"] if p.get("class") == "ok" and p.get("kind") in ("home", "mass_times", "calendar") + NEW_KINDS]
+        todo.sort(key=lambda p: p["kind"] != "home")
+        for old in todo:
+            i = m["pages"].index(old)
+            self.byurl.pop(old["url"], None)
+            m["pages"].pop(i)
+            if old.get("file") and not old["file"].startswith("prev_"):      # the new answer never overwrites the copy we may keep
+                os.replace(os.path.join(self.dir, old["file"]), os.path.join(self.dir, "prev_" + old["file"]))
+                old["file"] = "prev_" + old["file"]
+            r = self.get(old["url"], old["kind"])
+            m["pages"].remove(r)
+            if r["class"] == "ok":
+                m["pages"].insert(i, r)
+                rf["pages_read"] += 1
+                if old.get("file"):
+                    os.remove(os.path.join(self.dir, old["file"]))
+                continue
+            m["pages"].insert(i, old)
+            self.byurl[old["url"]] = old
+            rf["failed"][r["class"]] = rf["failed"].get(r["class"], 0) + 1
+            if r["class"] in ("challenge", "blocked_403", "blocked_429") or old["kind"] == "home":
+                rf["stopped"] = r["class"]
+                return m
+        home = next((p for p in m["pages"] if p.get("kind") == "home" and p.get("class") == "ok"), None)
+        if home is None:
+            rf["stopped"] = "no_home_page"
+            return m
+        m["final_home"] = home.get("final_url") or self.home
+        hbody = self.body(home)
+        scan, extra = scan_html(hbody), 0
+        known = {p["url"].rstrip("/") for p in m["pages"]} | {(p.get("final_url") or "").rstrip("/") for p in m["pages"]}
+        picks = pick_links(scan, m["final_home"])
+        for cat in ("mass_times", "calendar"):
+            for u in picks[cat][:CATS[cat][1]]:
+                if extra < 2 and u.rstrip("/") not in known:
+                    known.add(u.rstrip("/"))
+                    r = self.get(u, cat)
+                    extra += 1
+                    rf["pages_read"] += r["class"] == "ok"
+                    if r["class"] in ("challenge", "blocked_403", "blocked_429"):
+                        rf["stopped"] = r["class"]
+                        return m
+        self.window_start = m["window_start"] = date.today().isoformat()
+        hint = cms_hint(hbody.decode("utf-8", "replace"))
+        marks = had_tribe or b"tribe-events" in hbody or b"/wp-json/tribe/events" in hbody
+        self._feeds(hint, scan, ics_only=not marks)
+        bad = next((p["class"] for p in m["pages"] if p.get("kind") == "tribe_events" and p.get("class") != "ok"), None)
+        if had_tribe and bad and not any(p.get("kind") == "tribe_events" and p.get("class") == "ok" for p in m["pages"]):
+            rf["tribe_failed"] = bad
+        m["complete"], m["finished_at"] = True, now_iso()
+        self.save()
+        return m
+
     def _feeds(self, hint: set[str], home_scan: Scan, ics_only: bool = False) -> None:
         m = self.m
         base = m["final_home"]

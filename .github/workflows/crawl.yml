@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
     inputs:
       job:
-        description: 'which job (sites | reparse | render | discovermass | gcatholic | commoncrawl | osm | wayback | bulletins | movements | media | all)'
+        description: 'which job (sites | reparse | refresh | render | discovermass | gcatholic | commoncrawl | osm | wayback | bulletins | movements | media | all)'
         default: 'all'
       minutes:
         description: 'minutes per chunk'
@@ -24,7 +24,7 @@ on:
         description: 'reparse: 1 = delete data/raw/us/sites/_reparsed.json first (re-parse every cached site again)'
         default: '0'
       only_states:
-        description: 'sites/reparse: run only the matrix group whose states equal this (e.g. NY or IL,GA,UT); empty = all 14'
+        description: 'sites/reparse/refresh: run only the matrix group whose states equal this (e.g. NY or IL,GA,UT); empty = all 14'
         default: ''
       media_mode:
         description: 'media: refresh = only re-read the newest videos of the channels already catalogued; full = find links and check ownership again first'
@@ -45,7 +45,9 @@ jobs:
   sites:
     # job=reparse runs this same matrix without crawling: each runner restores ITS OWN state group's raw cache (the cache keys
     # are per matrix index, so a separate job would see none) and re-parses it with the current parser.
-    if: ${{ github.event_name == 'schedule' || github.event.inputs.job == 'all' || github.event.inputs.job == 'sites' || github.event.inputs.job == 'reparse' }}
+    # job=refresh (dispatch only, not on the schedule) runs it to re-read what goes stale on sites already read: calendars and
+    # Mass-times pages, longest ago first (scripts/us/refresh_chunk.sh). Same concurrency group: never beside the crawl.
+    if: ${{ github.event_name == 'schedule' || github.event.inputs.job == 'all' || github.event.inputs.job == 'sites' || github.event.inputs.job == 'reparse' || github.event.inputs.job == 'refresh' }}
     runs-on: ubuntu-latest
     timeout-minutes: 170
     strategy:
@@ -91,9 +93,9 @@ jobs:
           key: raw-sites-${{ strategy.job-index }}-${{ github.run_id }}
           restore-keys: raw-sites-${{ strategy.job-index }}-
       - if: ${{ env.RUN_GROUP == '1' }}
-        run: sudo pip3 install -q --break-system-packages requests beautifulsoup4 lxml   # system site: visible to python3 -I
+        run: sudo pip3 install -q --break-system-packages requests beautifulsoup4 lxml icalendar==7.3.0 recurring-ical-events==3.8.2   # system site: visible to python3 -I; the last two read .ics calendars
       - name: Parish-website crawl chunk, then the confession / adoration / liturgy page top-up (128 hosts in parallel, one request at a time per host)
-        if: ${{ env.RUN_GROUP == '1' && github.event.inputs.job != 'reparse' }}
+        if: ${{ env.RUN_GROUP == '1' && github.event.inputs.job != 'reparse' && github.event.inputs.job != 'refresh' }}
         env:
           WORKERS: '128'
           STATES: ${{ matrix.states }}
@@ -104,12 +106,19 @@ jobs:
       - name: Re-parse this group's cached sites with the current parser (same runner, same cache; once per parser version, resumable)
         # scripts/us/reparse_chunk.sh: one commit per diocese, push with 15 tries, and a diocese is stamped in
         # data/raw/us/sites/_reparsed.json only once its commit is confirmed on origin/main. reset=1 deletes the stamp first.
-        if: ${{ always() && env.RUN_GROUP == '1' }}
+        if: ${{ always() && env.RUN_GROUP == '1' && github.event.inputs.job != 'refresh' }}
         env:
           STATES: ${{ matrix.states }}
           RESET: ${{ github.event.inputs.reset || '0' }}
           RMIN: ${{ github.event.inputs.job == 'reparse' && (github.event.inputs.minutes || '60') || '20' }}
         run: bash scripts/us/reparse_chunk.sh "$RMIN"
+      - name: Refresh calendars and Mass-times pages of sites already read, longest ago first (dispatch job=refresh only)
+        if: ${{ env.RUN_GROUP == '1' && github.event.inputs.job == 'refresh' }}
+        env:
+          WORKERS: '128'
+          STATES: ${{ matrix.states }}
+          CALENDAR_HOST_DELAY: '14'     # 14 runners share outlook.office365.com and the like: 14 s each = 1 request/s in all
+        run: bash scripts/us/refresh_chunk.sh "$MINUTES"
 
   render:
     # Dispatch only (job=render). Re-reads, ONCE, sites that answered the plain crawl (crawl_status ok: never a challenge/403

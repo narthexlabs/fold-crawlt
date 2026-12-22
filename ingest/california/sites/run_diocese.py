@@ -186,7 +186,6 @@ def cmd_parse(slug: str, only: set[str] | None = None, offline: bool = False) ->
     import requests
     import parse_site as P
     import events as E
-    import adapters
     inp = load_input(slug)
     if offline:  # nothing may reach the network: any request raises
         def _no_network(*a, **k):
@@ -194,7 +193,7 @@ def cmd_parse(slug: str, only: set[str] | None = None, offline: bool = False) ->
         requests.sessions.Session.request = _no_network
         import urllib.request
         urllib.request.urlopen = _no_network
-    shared = adapters.Fetcher(delay=1.0)
+    shared = E.PoliteFetcher(delay=1.0)     # robots.txt of the calendar host honoured, no retries
     shared.s.headers["User-Agent"] = requests.utils.default_user_agent()     # plain default, as for the crawl
     laptop = {}
     lp = RAW / "_laptop" / f"{slug}.json"

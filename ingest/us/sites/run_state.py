@@ -8,6 +8,9 @@
     python3 -I ingest/us/sites/run_state.py stamp --diocese a,b             # mark re-parsed dioceses once confirmed on origin
     python3 -I ingest/us/sites/run_state.py topup --kinds confession,adoration,liturgy --state TX --minutes 25 [--workers 128]
                                                                            # only the new page kinds, for sites already crawled ok
+    python3 -I ingest/us/sites/run_state.py refresh --state TX --minutes 60 [--workers 128] [--limit N]
+                                                                           # sites read ok, oldest read first: calendars,
+                                                                           # Mass-times pages and home page again
     python3 -I ingest/us/sites/run_state.py readme                         # data/real/us/sites/README.md tables
     python3 -I ingest/us/sites/run_state.py status
 
@@ -313,6 +316,17 @@ def run_diocese():
     return _RD
 
 
+def set_zone(dio: str) -> None:
+    """Calendar times are stored in the parish's local time, not Pacific (adapters.TZ is California's by default)."""
+    from zoneinfo import ZoneInfo
+    import timezones
+    run_diocese()
+    import events  # noqa: F401  (puts ingest/connectors/calendars on the path)
+    import adapters
+    st = {s["slug"]: s["see_state"] for s in load_sees()}.get(dio) or (dio[-2:].upper() if dio.startswith("unassigned-") else None)
+    adapters.TZ = ZoneInfo(timezones.zone(dio, st))
+
+
 def parse(dio: str, only_all: bool = False, log=print) -> int:
     rd = run_diocese()
     inp = json.loads((INPUTS / f"{dio}.json").read_text())
@@ -338,6 +352,7 @@ def parse(dio: str, only_all: bool = False, log=print) -> int:
             rd.finalize(dio)
         return 0
     log(f"  parse {dio}: {len(keys)} sites")
+    set_zone(dio)
     rd.cmd_parse(dio, keys, False)        # parses `keys`, writes records, then finalize(dio) -> summary.json
     return len(keys)
 
@@ -738,6 +753,7 @@ def cmd_topup(a) -> int:
     touched = set()
     for dio, keys in full.items():
         try:
+            set_zone(dio)
             rd.cmd_parse(dio, keys, False)
             touched.add(dio)
         except Exception as e:  # noqa: BLE001
@@ -760,9 +776,260 @@ def cmd_topup(a) -> int:
     return 0
 
 
+# ------------------------------------------------------------------------------------------------ refresh (2026-12-22)
+REFRESH = RAW / "_refresh"
+REFRESH_REPORT = US / "refresh"
+REFUSALS = {"challenge", "blocked_403", "blocked_429", "robots_disallowed", "crawl_delay_over_cap"}
+
+
+def special_season(d) -> str | None:
+    """Weeks when Mass-times pages carry one-off holiday schedules: a time seen then is not taken as a weekly time."""
+    y = d.year
+    if (d.month, d.day) >= (12, 8) or (d.month, d.day) <= (1, 10):
+        return "christmas"
+    a, b, c = y % 19, y // 100, y % 100                              # Easter (anonymous Gregorian algorithm)
+    h = (19 * a + b - b // 4 - (b - (b + 8) // 25 + 1) // 3 + 15) % 30
+    l = (32 + 2 * (b % 4) + 2 * (c // 4) - h - c % 4) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    easter = type(d)(y, (h + l - 7 * m + 114) // 31, (h + l - 7 * m + 114) % 31 + 1)
+    return "holy_week" if -14 <= (d - easter).days <= 3 else None
+
+
+def last_read(rec: dict) -> str:
+    return max((rec.get("refresh") or {}).get("at") or "", rec.get("fetched_at") or "")
+
+
+def upcoming(rec: dict, days: int = 30) -> int:
+    from datetime import timedelta
+    a = datetime.now(timezone.utc).date()
+    lo, hi = a.isoformat(), (a + timedelta(days=days)).isoformat()
+    return sum(1 for e in rec.get("events") or [] if lo <= (e.get("start") or "")[:10] <= hi)
+
+
+def _row_key(r: dict) -> tuple:
+    return r.get("kind"), r.get("day"), (r.get("time") or "")[:5]
+
+
+def refresh_merge(old: dict, new: dict, rf: dict, season: str | None) -> dict:
+    """The refreshed record: calendars and events from today's read; schedule rows found again get today's read date.
+    Outside the holiday seasons a changed schedule replaces the old one, unless today's read found no Mass at all.
+    Groups, social links and the office contact stay as they were (their pages were not asked for again)."""
+    out = dict(old)
+    for k in ("pages", "calendar_feeds", "events", "event_counts", "robots_note", "final_url", "fetched_at"):
+        if k in new:
+            out[k] = new[k]
+    if new.get("topup") and not out.get("topup"):
+        out["topup"] = new["topup"]        # a full read asked for those page kinds: the sites job must not ask again
+    if new.get("bulletin"):
+        out["bulletin"] = new["bulletin"]
+    # a calendar that answered before and could not be asked today keeps its earlier events (and their earlier read date)
+    now_ok = {f.get("feed_id") for f in out.get("calendar_feeds") or [] if (f.get("last_fetch") or {}).get("status") == 200}
+    hop_failed = any(f.get("status") == "blocked" for f in out.get("calendar_feeds") or [])
+    for f in old.get("calendar_feeds") or []:
+        if (f.get("last_fetch") or {}).get("status") != 200 or f.get("feed_id") in now_ok:
+            continue
+        failed = rf.get("tribe_failed") not in (None, "not_found") if f.get("type") == "tribe_rest" else hop_failed
+        if failed:
+            out["calendar_feeds"] = [x for x in out["calendar_feeds"] if x.get("feed_id") != f["feed_id"]] + [f]
+            have = {e.get("id") for e in out["events"]}
+            out["events"] = out["events"] + [e for e in old.get("events") or [] if e.get("feed_id") == f["feed_id"] and e.get("id") not in have]
+    import parse_site as P
+    cal = P.calendar_rows(out.get("events") or [])
+    out.pop("calendar_schedule_rows", None)
+    if cal:
+        out["calendar_schedule_rows"] = cal
+    was, now = old.get("schedule_rows") or [], new.get("schedule_rows") or []
+    found = {}
+    for r in now:
+        found.setdefault(_row_key(r), r)
+    lost_mass = any(r.get("kind") == "mass" for r in was) and not any(r.get("kind") == "mass" for r in now)
+    confirmed = sum(1 for r in was if _row_key(r) in found)
+    if season or lost_mass:
+        out["schedule_rows"] = [dict(r, fetched_at=max(found[_row_key(r)].get("fetched_at") or "", r.get("fetched_at") or ""),
+                                     source_url=found[_row_key(r)].get("source_url") or r.get("source_url"))
+                                if _row_key(r) in found else r for r in was]
+        old_keys = {_row_key(r) for r in was}
+        held = sum(1 for k in found if k not in old_keys)
+    else:
+        for k in ("schedule_rows", "schedule_template", "has_sunday", "schedule_partial", "schedule_none", "schedule_notes", "schedule_dropped",
+                  "schedule_images", "schedule_note"):
+            out.pop(k, None)
+            if k in new:
+                out[k] = new[k]
+        held = 0
+    out["refresh"] = {"at": rf["at"], "status": "ok", "pages_read": rf["pages_read"], "rows_before": len(was), "rows_confirmed": confirmed,
+                      **({"rows_new_held": held, "held_because": season or "no Mass time found today"} if held else {}),
+                      **({"rows_kept_unconfirmed": len(was) - confirmed} if (season or lost_mass) and len(was) > confirmed else {}),
+                      **({"pages_failed": rf["failed"]} if rf.get("failed") else {})}
+    P.screen_record(out)
+    return out
+
+
+def cmd_refresh(a) -> int:
+    """Re-read what goes stale on sites already read ok, longest-ago first: the site's calendar feeds, its calendar and Mass-times /
+    confession / adoration / liturgy pages and its home page. Same pacer, robots.txt, Crawl-delay, honest user agent and refusal
+    rules as the crawl. A site whose raw pages are not on this machine is read once in full (at most fetch_site.MAX_PAGES), so
+    the next refresh is light. Not refreshed: sites that refused or failed, Wayback copies, JavaScript sites (job render), California."""
+    from datetime import timedelta
+    t0 = time.time()
+    log = lambda s: print(f"{now_iso()} {s}", flush=True)  # noqa: E731
+    if not a.skip_egress_check:
+        ok, _ = CF.egress_open()
+        if not ok:
+            log("EGRESS CLOSED: nothing refreshed.")
+            return 3
+    rd = run_diocese()
+    import parse_site as P  # noqa: F401
+    inputs = build_inputs()
+    sees = {s["slug"]: s["see_state"] for s in load_sees()}
+    order = [d for d in diocese_order(inputs) if sees.get(d) != "CA" and d != "unassigned-ca"]
+    if a.state:
+        sts = {x.upper() for x in a.state.split(",")}
+        order = [d for d in order if sees.get(d) in sts or (d.startswith("unassigned-") and d[-2:].upper() in sts)]
+    if a.diocese:
+        order = [d for d in a.diocese.split(",") if d in inputs]
+    cut = (datetime.now(timezone.utc) - timedelta(days=a.min_age_days)).isoformat()
+    season = special_season(datetime.now(timezone.utc).date())
+    queue, tally = [], Counter()
+    for i, d in enumerate(order):
+        for s in inputs[d]["sites"]:
+            rec = None if s["social_only"] else _record(d, s["key"])
+            if not rec or rec.get("crawl_status") != "ok":
+                continue
+            if rec.get("fetch_mode") == "rendered":
+                tally["javascript_sites_not_refreshed"] += 1
+                continue
+            tally["sites_in_scope"] += 1
+            if last_read(rec) < cut:
+                queue.append((last_read(rec)[:10], i, d, s))
+    queue.sort(key=lambda q: (q[0], q[1]))
+    due = len(queue)
+    if a.limit:
+        queue = queue[:a.limit]
+    log(f"refresh: {tally['sites_in_scope']} sites in scope, {due} not read since {cut[:10]}, season={season}")
+    shutil.rmtree(REFRESH, ignore_errors=True)
+    REFRESH.mkdir(parents=True)
+    (REFRESH / "_inputs").symlink_to(INPUTS)
+    pacer, lock = fs.Pacer(1.0), threading.Lock()
+    stop_at = t0 + a.minutes * 60
+    touched, fetch_s, parse_s, seconds_per_batch = set(), 0.0, 0.0, 0.0
+    real_finalize = rd.finalize
+    results: list[tuple[str, dict, dict]] = []
+
+    def work(item):
+        _, _, dio, s = item
+        nm = s["key"].replace("/", "__")
+        m0, home = manifest(s["key"]), CF.https_only(s["home"])
+        light = bool(m0 and m0.get("complete") and m0.get("status") == "ok" and not m0.get("rendered"))
+        try:
+            if light:
+                shutil.copytree(RAW / nm, REFRESH / nm)
+                shutil.rmtree(REFRESH / nm / "feeds_extra", ignore_errors=True)
+            site = fs.Site(s["key"], m0["home"] if light else home, str(REFRESH), pacer, False, today(), "sandbox", time.monotonic() + fs.SITE_SECONDS)
+            m = site.refresh() if light else site.run()
+            if not light:
+                m["refresh"] = {"at": now_iso(), "pages_read": sum(1 for p in m["pages"] if p.get("class") == "ok"), "failed": {},
+                                "stopped": None if m.get("status") == "ok" else m.get("status")}
+                m["topup"] = {"kinds": sorted(fs.NEW_KINDS), "at": now_iso(), "requests": 0, "found": []}    # asked for in this full read
+                tribe = [p.get("class") for p in m["pages"] if p.get("kind") == "tribe_events"]
+                if tribe and "ok" not in tribe:
+                    m["refresh"]["tribe_failed"] = tribe[0]
+                if not m.get("complete"):
+                    raise fs.Deadline()
+                site.save()
+        except fs.Deadline:
+            with lock:
+                tally["cut_by_time"] += 1
+                results.append((dio, s, {"refresh": {"at": now_iso(), "stopped": "time_cap"}}))
+            return
+        except Exception as e:  # noqa: BLE001 - one site must not stop the run
+            log(f"  refresh error {s['key']}: {e!r}")
+            with lock:
+                results.append((dio, s, {"refresh": {"at": now_iso(), "stopped": "error"}}))
+            return
+        with lock:
+            tally["light" if light else "full"] += 1
+            tally["requests_ok"] += m["refresh"]["pages_read"]
+            results.append((dio, s, m))
+
+    BATCH, n_done = 160, 0
+    while queue and time.time() + max(90.0, seconds_per_batch * 1.2) < stop_at:
+        batch, queue = queue[:BATCH], queue[BATCH:]
+        results.clear()
+        t1 = time.time()
+        with cf.ThreadPoolExecutor(max_workers=a.workers) as ex:
+            list(ex.map(work, batch))
+        t2 = time.time()
+        by_dio: dict[str, list] = defaultdict(list)
+        for dio, s, m in results:
+            by_dio[dio].append((s, m))
+        rd.RAW, rd.finalize = REFRESH, lambda slug: None
+        try:
+            for dio, items in by_dio.items():
+                olds = {s["key"]: _record(dio, s["key"]) for s, _ in items}
+                good = {s["key"]: m for s, m in items if not m["refresh"].get("stopped")}
+                if good:
+                    set_zone(dio)
+                    rd.cmd_parse(dio, set(good), False)
+                for s, m in items:
+                    k, old, rf = s["key"], olds[s["key"]], m["refresh"]
+                    fn = OUT / dio / (k.replace("/", "__") + ".json")
+                    new = _record(dio, k) if k in good else None
+                    if new is None or new.get("parse_error") or new.get("crawl_status") != "ok":
+                        why = rf.get("stopped") or "parse_error"
+                        rec = dict(old, refresh={"at": rf["at"], "status": why, "last_ok": (old.get("refresh") or {}).get("last_ok") or old.get("fetched_at")})
+                        tally["refused" if why in REFUSALS else "not_answering"] += 1
+                        tally["why_" + why] += 1
+                    else:
+                        rec = refresh_merge(old, new, rf, season)
+                        tally["re_read"] += 1
+                        for x in rec["calendar_feeds"]:
+                            if x.get("status") == "active":
+                                st = (x.get("last_fetch") or {}).get("status")
+                                tally[f"feed_{st}"] += 1
+                        for kk in ("rows_before", "rows_confirmed", "rows_new_held", "rows_kept_unconfirmed"):
+                            tally[kk] += rec["refresh"].get(kk) or 0
+                        if not season:        # in a holiday season the kept raw pages stay the ordinary-time ones
+                            nm = k.replace("/", "__")
+                            shutil.rmtree(RAW / nm, ignore_errors=True)
+                            shutil.move(str(REFRESH / nm), str(RAW / nm))
+                    tally["events_next_30_days_before"] += upcoming(old)
+                    tally["events_next_30_days_after"] += upcoming(rec)
+                    tally["sites_with_events_before"] += bool(upcoming(old))
+                    tally["sites_with_events_after"] += bool(upcoming(rec))
+                    fn.write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n", "utf-8")
+                touched.add(dio)
+        finally:
+            rd.RAW, rd.finalize = RAW, real_finalize
+        for dio, s, _ in results:
+            shutil.rmtree(REFRESH / s["key"].replace("/", "__"), ignore_errors=True)
+        n_done += len(results)
+        fetch_s, parse_s = fetch_s + t2 - t1, parse_s + time.time() - t2
+        seconds_per_batch = time.time() - t1
+        log(f"  {n_done} of {due}: fetch {t2 - t1:.0f} s, parse {time.time() - t2:.0f} s; {dict(tally)}")
+    for dio in sorted(touched):
+        try:
+            rd.finalize(dio)
+        except Exception as e:  # noqa: BLE001
+            log(f"  summary failed {dio}: {e!r}")
+    shutil.rmtree(REFRESH, ignore_errors=True)
+    left = due - n_done
+    grp = (a.state or a.diocese or "all").replace(",", "-")[:60]
+    REFRESH_REPORT.mkdir(parents=True, exist_ok=True)
+    rp = REFRESH_REPORT / f"sites-{grp}.json"
+    runs = json.loads(rp.read_text())["runs"] if rp.exists() else []
+    line = {"started_at": datetime.fromtimestamp(t0, timezone.utc).replace(microsecond=0).isoformat(), "ended_at": now_iso(), "season": season,
+            "sites_asked": n_done, "sites_left": left, "fetch_seconds": round(fetch_s), "parse_seconds": round(parse_s), **dict(tally)}
+    rp.write_text(json.dumps({"group": a.state or a.diocese or "all", "what": "ingest/us/sites/run_state.py refresh, one entry per run",
+                              "runs": (runs + [line])[-40:]}, indent=1) + "\n")
+    (RAW / "_last_touched.json").write_text(json.dumps(sorted(touched)))
+    print("REFRESH " + json.dumps(line), flush=True)
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["inputs", "chunk", "parse", "reparse", "stamp", "topup", "readme", "status"])
+    ap.add_argument("cmd", choices=["inputs", "chunk", "parse", "reparse", "stamp", "topup", "refresh", "readme", "status"])
     ap.add_argument("--kinds", default="confession,adoration,liturgy", help="topup: page kinds to add (fetch_site.NEW_KINDS)")
     ap.add_argument("slug", nargs="?")
     ap.add_argument("--minutes", type=float, default=100)
@@ -770,6 +1037,8 @@ def main() -> int:
     ap.add_argument("--state", default="")
     ap.add_argument("--diocese", default="")
     ap.add_argument("--all", action="store_true")
+    ap.add_argument("--limit", type=int, default=0, help="refresh: at most this many sites")
+    ap.add_argument("--min-age-days", type=float, default=6, help="refresh: skip sites read or tried within this many days")
     ap.add_argument("--skip", default="", help="reparse: dioceses already processed in this job (comma-separated)")
     ap.add_argument("--skip-egress-check", action="store_true", help="local tests only")
     a = ap.parse_args()
@@ -788,6 +1057,8 @@ def main() -> int:
         return cmd_stamp(a)
     elif a.cmd == "topup":
         return cmd_topup(a)
+    elif a.cmd == "refresh":
+        return cmd_refresh(a)
     elif a.cmd == "readme":
         cmd_readme()
     elif a.cmd == "status":

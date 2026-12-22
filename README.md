@@ -28,6 +28,14 @@ Diocese lists land in `data/real/us/dioceses/<slug>/parishes.json` labelled `way
 their existing file with `crawl_status: wayback-<date>`, and their schedule rows stay `needs_review`. See
 `data/real/us/wayback/README.md`; resume with `python3 -u ingest/us/wayback/run.py --minutes 110 --git`.
 
+**Site refresh** (job `refresh`, dispatch only; same 14-group matrix, cache and concurrency group as `sites`): re-reads what
+goes stale on parish sites already read ok, longest ago first: the site's calendar feeds (90 days from today), its calendar,
+Mass-times, confession, adoration and liturgy pages, and its home page. robots.txt is read again on every site, and also on
+third-party calendar hosts: Google Calendar, CCB, MyChurchEvents and CalendarWiz disallow crawlers, so those feeds are recorded as
+`robots_disallowed` and not read. A refusal is recorded and the site left alone. Event times are the parish's local time. In
+December-January and around Holy Week a time found for the first time is counted, not added (it is usually a holiday time).
+Numbers per run: `data/real/us/refresh/sites-<states>.json`. By hand: `STATES=NY bash scripts/us/refresh_chunk.sh 60`.
+
 **Media refresh** (job `media`, input `media_mode=refresh`, the default; dispatch only): re-reads the public /videos and
 /streams tabs of the YouTube channels already catalogued, longest-ago first, one request every 2 s, one job. No link is
 resolved and no ownership is checked again (`media_mode=full` does that). A channel that cannot be read keeps its earlier
