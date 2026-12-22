@@ -33,26 +33,20 @@
    "class": "ok"
   },
   {
-   "category": "ministries",
-   "url": "https://www.stedwardky.org/organizations",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "ministries",
-   "url": "https://www.stedwardky.org/get-involved",
-   "status": 200,
-   "class": "ok"
-  },
-  {
    "category": "bulletin",
-   "url": "https://www.stedwardky.org/bulletins",
+   "url": "https://www.stedwardky.org/bulletin",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "calendar",
-   "url": "https://www.stedwardky.org/events",
+   "url": "https://www.stedwardky.org/new-page",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://www.stedwardky.org/event-calendar",
    "status": 200,
    "class": "ok"
   },
@@ -69,7 +63,25 @@
  },
  "template": "generic-html:unknown",
  "groups": [],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "stedwardky.org:ics:fe40c677",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/e34df9a77dc7aed7d4cc42966e6399c6dd4f95464c8307c904f4d807663d9c6e%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://www.stedwardky.org/event-calendar",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/New_York",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:10:13+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "facebook": [
@@ -77,11 +89,11 @@
   ]
  },
  "bulletin": {
-  "url": "https://uploads.weconnect.com/mce/f6c851b89dddaf2314c44b0b0fd3f7f70784fcbb/October3and4Bulletin.pdf",
+  "url": "https://irp.cdn-website.com/913254ad/files/uploaded/December19and20Bulletin.pdf",
   "date": null,
   "kind": "pdf",
-  "text": "October 3rd and 4th Bulletin",
-  "source_url": "https://www.stedwardky.org/bulletins"
+  "text": "December 19",
+  "source_url": "https://www.stedwardky.org/bulletin"
  },
  "schedule_rows": [
   {
@@ -90,8 +102,8 @@
    "time": "17:00",
    "language": null,
    "raw": "Mass Times: Tuesdays: 5:00 PM",
-   "source_url": "https://www.stedwardky.org/mass---sacraments",
-   "fetched_at": "2026-11-01T04:00:03+00:00",
+   "source_url": "https://www.stedwardky.org/",
+   "fetched_at": "2026-12-22T10:02:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -103,8 +115,8 @@
    "time": "09:30",
    "language": null,
    "raw": "Mass Times: Wed-Fri: 9:30 AM",
-   "source_url": "https://www.stedwardky.org/mass---sacraments",
-   "fetched_at": "2026-11-01T04:00:03+00:00",
+   "source_url": "https://www.stedwardky.org/",
+   "fetched_at": "2026-12-22T10:02:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -117,8 +129,8 @@
    "time": "09:30",
    "language": null,
    "raw": "Mass Times: Wed-Fri: 9:30 AM",
-   "source_url": "https://www.stedwardky.org/mass---sacraments",
-   "fetched_at": "2026-11-01T04:00:03+00:00",
+   "source_url": "https://www.stedwardky.org/",
+   "fetched_at": "2026-12-22T10:02:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -131,8 +143,8 @@
    "time": "09:30",
    "language": null,
    "raw": "Mass Times: Wed-Fri: 9:30 AM",
-   "source_url": "https://www.stedwardky.org/mass---sacraments",
-   "fetched_at": "2026-11-01T04:00:03+00:00",
+   "source_url": "https://www.stedwardky.org/",
+   "fetched_at": "2026-12-22T10:02:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -145,8 +157,8 @@
    "time": "17:30",
    "language": null,
    "raw": "Saturday Vigil: 5:30 PM",
-   "source_url": "https://www.stedwardky.org/mass---sacraments",
-   "fetched_at": "2026-11-01T04:00:03+00:00",
+   "source_url": "https://www.stedwardky.org/",
+   "fetched_at": "2026-12-22T10:02:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -158,8 +170,8 @@
    "time": "10:00",
    "language": null,
    "raw": "Mass Times: Sunday: 10:00 AM",
-   "source_url": "https://www.stedwardky.org/mass---sacraments",
-   "fetched_at": "2026-11-01T04:00:03+00:00",
+   "source_url": "https://www.stedwardky.org/",
+   "fetched_at": "2026-12-22T10:02:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -171,8 +183,8 @@
    "time": "16:30-17:00",
    "language": null,
    "raw": "Confession Times: Saturdays: 4:30 - 5:00 PM",
-   "source_url": "https://www.stedwardky.org/mass---sacraments",
-   "fetched_at": "2026-11-01T04:00:03+00:00",
+   "source_url": "https://www.stedwardky.org/",
+   "fetched_at": "2026-12-22T10:02:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -184,8 +196,8 @@
    "time": "09:00-09:30",
    "language": null,
    "raw": "Confession Times: Sundays: 9:00 - 9:30 AM",
-   "source_url": "https://www.stedwardky.org/mass---sacraments",
-   "fetched_at": "2026-11-01T04:00:03+00:00",
+   "source_url": "https://www.stedwardky.org/",
+   "fetched_at": "2026-12-22T10:02:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -193,7 +205,7 @@
   }
  ],
  "source_url": "http://www.stedwardky.org/",
- "fetched_at": "2026-11-01T04:00:50+00:00",
+ "fetched_at": "2026-12-22T10:02:13+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -216,8 +228,8 @@
   "unmatched": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -241,6 +253,13 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:02:13+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 8,
+  "rows_confirmed": 8
  },
  "office_contact": {
   "email": "churchoffice@stedwardky.org",
