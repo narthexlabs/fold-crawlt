@@ -32,13 +32,19 @@
   },
   {
    "category": "mass_times",
-   "url": "https://www.ourmotherofmercy.net/etiquette",
+   "url": "https://www.ourmotherofmercy.net/sacraments",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "mass_times",
-   "url": "https://www.ourmotherofmercy.net/sacraments",
+   "url": "https://www.ourmotherofmercy.net/etiquette",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://www.ourmotherofmercy.net/prayer1",
    "status": 200,
    "class": "ok"
   },
@@ -49,20 +55,26 @@
    "class": "ok"
   },
   {
+   "category": "ministries",
+   "url": "https://www.ourmotherofmercy.net/parishadmin",
+   "status": 200,
+   "class": "ok"
+  },
+  {
    "category": "bulletin",
    "url": "https://www.ourmotherofmercy.net/weekly_bulletin",
    "status": 200,
    "class": "ok"
   },
   {
-   "category": "contact",
-   "url": "https://www.ourmotherofmercy.net/contact-us",
+   "category": "calendar",
+   "url": "https://www.ourmotherofmercy.net/events_cal",
    "status": 200,
    "class": "ok"
   },
   {
-   "category": "adoration",
-   "url": "https://www.ourmotherofmercy.net/adoration",
+   "category": "contact",
+   "url": "https://www.ourmotherofmercy.net/contact-us",
    "status": 200,
    "class": "ok"
   }
@@ -112,7 +124,27 @@
    "confidence": "low"
   }
  ],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "ourmotherofmercy.net:ics:e6e85416",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": null,
+   "page_url": "https://www.ourmotherofmercy.net/events_cal",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/Chicago",
+   "url_withheld": "calendar id is an e-mail address; not stored",
+   "feed_key": "e6e85416703a",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:51:55+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "facebook": [
@@ -142,7 +174,7 @@
    "language": null,
    "raw": "Mass Schedule: Sunday: 10:00am",
    "source_url": "https://www.ourmotherofmercy.net/",
-   "fetched_at": "2026-11-01T02:11:29+00:00",
+   "fetched_at": "2026-12-22T09:47:42+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -155,7 +187,7 @@
    "language": null,
    "raw": "Saturday Vigil: 4:00pm",
    "source_url": "https://www.ourmotherofmercy.net/",
-   "fetched_at": "2026-11-01T02:11:29+00:00",
+   "fetched_at": "2026-12-22T09:47:42+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -168,7 +200,7 @@
    "language": null,
    "raw": "Confession Times: Sunday: 9:00am - 9:30am",
    "source_url": "https://www.ourmotherofmercy.net/",
-   "fetched_at": "2026-11-01T02:11:29+00:00",
+   "fetched_at": "2026-12-22T09:47:42+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -181,7 +213,7 @@
    "language": null,
    "raw": "Confession Times: Saturday: 3:00pm - 3:30pm",
    "source_url": "https://www.ourmotherofmercy.net/",
-   "fetched_at": "2026-11-01T02:11:29+00:00",
+   "fetched_at": "2026-12-22T09:47:42+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -189,7 +221,7 @@
   }
  ],
  "source_url": "https://www.ourmotherofmercy.net/",
- "fetched_at": "2026-11-01T02:11:37+00:00",
+ "fetched_at": "2026-12-22T09:47:56+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -216,8 +248,8 @@
   "noise": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -242,5 +274,14 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:47:56+00:00",
+  "status": "ok",
+  "pages_read": 9,
+  "rows_before": 4,
+  "rows_confirmed": 4,
+  "rows_new_held": 1,
+  "held_because": "christmas"
  }
 }
