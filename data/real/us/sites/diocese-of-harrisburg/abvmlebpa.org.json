@@ -24,7 +24,7 @@
  "final_url": "https://abvmlebpa.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "ok",
+ "robots_note": "timeout",
  "pages": [
   {
    "category": "home",
@@ -41,6 +41,12 @@
   {
    "category": "mass_times",
    "url": "https://abvmlebpa.org/mass-intention-policy/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://abvmlebpa.org/sacraments/",
    "status": 200,
    "class": "ok"
   },
@@ -81,10 +87,10 @@
    "class": "ok"
   },
   {
-   "category": "confession",
-   "url": "https://abvmlebpa.org/sacraments/",
-   "status": 200,
-   "class": "ok"
+   "category": "adoration",
+   "url": "https://abvmlebpa.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -333,8 +339,8 @@
    "time": "09:00",
    "language": null,
    "raw": "[Our Lady of Fatima Mission] Mass: Sunday: 9:00 am",
-   "source_url": "https://abvmlebpa.org/mass-times/",
-   "fetched_at": "2026-11-01T03:58:37+00:00",
+   "source_url": "https://abvmlebpa.org/",
+   "fetched_at": "2026-12-22T09:57:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -342,7 +348,7 @@
   }
  ],
  "source_url": "https://abvmlebpa.org/",
- "fetched_at": "2026-11-01T03:58:53+00:00",
+ "fetched_at": "2026-12-22T09:58:10+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -370,8 +376,8 @@
   "sentence": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -395,6 +401,15 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:58:10+00:00",
+  "status": "ok",
+  "pages_read": 10,
+  "rows_before": 1,
+  "rows_confirmed": 1,
+  "rows_new_held": 8,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": null,

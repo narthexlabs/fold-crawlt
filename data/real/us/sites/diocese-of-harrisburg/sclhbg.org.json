@@ -27,6 +27,78 @@
    "url": "https://sclhbg.org/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://sclhbg.org/parish/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://sclhbg.org/parish/mass-times/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://sclhbg.org/parish/confessions/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://sclhbg.org/parish/adoration/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://sclhbg.org/parish/parish-life/parish-organizations/",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "ministries",
+   "url": "https://sclhbg.org/parish/volunteer-2/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://sclhbg.org/parish/adult-faith-formation/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "bulletin",
+   "url": "https://sclhbg.org/parish/bulletins/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://sclhbg.org/parish/calendar/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "live",
+   "url": "https://sclhbg.org/parish/together-we-pray/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "contact",
+   "url": "https://sclhbg.org/parish/contact-us/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://sclhbg.org/reconciliation/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -37,13 +109,39 @@
  },
  "template": "wordpress-html",
  "groups": [],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "sclhbg.org:ics:3a850b25",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": null,
+   "page_url": "https://sclhbg.org/parish/calendar/",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/New_York",
+   "url_withheld": "calendar id is an e-mail address; not stored",
+   "feed_key": "3a850b2594a5",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:00:30+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {},
- "bulletin": null,
+ "bulletin": {
+  "url": "https://sclhbg.org/parish/wp-content/uploads/sites/2/2025/09/Financial-Report-Bulletin-Insert.Sept-2025-FINAL.pdf",
+  "date": null,
+  "kind": "pdf",
+  "text": "Annual Financial Report – FY 2024-2025",
+  "source_url": "https://sclhbg.org/parish/bulletins/"
+ },
  "schedule_rows": [],
  "source_url": "https://sclhbg.org/",
- "fetched_at": "2026-11-01T03:58:42+00:00",
+ "fetched_at": "2026-12-22T09:58:40+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -64,8 +162,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -87,6 +185,15 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:58:40+00:00",
+  "status": "ok",
+  "pages_read": 11,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 24,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": null,
