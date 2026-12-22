@@ -268,8 +268,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "85a2a69a46b6",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:31:55+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:54:45+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -282,9 +282,9 @@
   ]
  },
  "bulletin": {
-  "url": "https://irp.cdn-website.com/dc156827/files/uploaded/20261101B.pdf",
-  "date": "2026-11-01",
-  "kind": "pdf",
+  "url": "https://www.stjohngb.org/",
+  "date": null,
+  "kind": "page",
   "text": "View Latest Bulletin",
   "source_url": "https://www.stjohngb.org/"
  },
@@ -296,7 +296,7 @@
    "language": "American Sign Language",
    "raw": "Sunday Mass 10:30 a.m. ASL Interpreted for the Deaf",
    "source_url": "https://www.stjohngb.org/",
-   "fetched_at": "2026-11-01T22:15:30+00:00",
+   "fetched_at": "2026-12-22T09:49:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -309,7 +309,7 @@
    "language": null,
    "raw": "Tuesday & Thursday Weekday Mass 8:30 a.m.",
    "source_url": "https://www.stjohngb.org/",
-   "fetched_at": "2026-11-01T22:15:30+00:00",
+   "fetched_at": "2026-12-22T09:49:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -325,7 +325,7 @@
    "language": null,
    "raw": "Tuesday & Thursday Weekday Mass 8:30 a.m.",
    "source_url": "https://www.stjohngb.org/",
-   "fetched_at": "2026-11-01T22:15:30+00:00",
+   "fetched_at": "2026-12-22T09:49:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -341,7 +341,7 @@
    "language": null,
    "raw": "Confession: Wednesday 6:00-7:30 PM at Cathedral",
    "source_url": "https://www.stjohngb.org/",
-   "fetched_at": "2026-11-01T22:15:30+00:00",
+   "fetched_at": "2026-12-22T09:49:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -354,7 +354,7 @@
    "language": null,
    "raw": "Confession: Saturday 8:00-9:00 AM at Cathedral",
    "source_url": "https://www.stjohngb.org/",
-   "fetched_at": "2026-11-01T22:15:30+00:00",
+   "fetched_at": "2026-12-22T09:49:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -367,7 +367,7 @@
    "language": null,
    "raw": "Sunday Mass televised from St. Francis Xavier: Cathedral at 7:30 AM on Channel 5 WFRV TV",
    "source_url": "https://www.stjohngb.org/",
-   "fetched_at": "2026-11-01T22:15:30+00:00",
+   "fetched_at": "2026-12-22T09:49:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -380,7 +380,7 @@
    "language": null,
    "raw": "Weekend Mass Schedule at St. Francis Xavier Cathedral: Saturday 4:00 PM",
    "source_url": "https://www.stjohngb.org/",
-   "fetched_at": "2026-11-01T22:15:30+00:00",
+   "fetched_at": "2026-12-22T09:49:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -393,7 +393,7 @@
    "language": null,
    "raw": "Weekend Mass Schedule at St. Francis Xavier Cathedral: Sunday 9:00 AM",
    "source_url": "https://www.stjohngb.org/",
-   "fetched_at": "2026-11-01T22:15:30+00:00",
+   "fetched_at": "2026-12-22T09:49:07+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -406,7 +406,7 @@
    "language": null,
    "raw": "Confessions take place at St. Francis Xavier Cathedral.: Celebrated Wednesdays 5:30pm - 7:30pm and Saturdays 8am - 9:00am.",
    "source_url": "https://www.stjohngb.org/confession",
-   "fetched_at": "2026-11-01T22:15:32+00:00",
+   "fetched_at": "2026-12-22T09:49:08+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -414,7 +414,7 @@
   }
  ],
  "source_url": "https://www.stjohngb.org/",
- "fetched_at": "2026-11-01T22:15:36+00:00",
+ "fetched_at": "2026-12-22T09:49:09+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -452,14 +452,24 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:49:06+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 9,
+  "rows_confirmed": 9
  },
  "office_contact": {
   "email": null,
@@ -472,8 +482,5 @@
   },
   "fetched_at": "2026-11-01T22:15:35+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

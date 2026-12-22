@@ -233,8 +233,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/Chicago",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:32:02+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:01:02+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -267,7 +267,7 @@
    "language": null,
    "raw": "Weekend Masses with Fr. Bill Stout, OFM: Saturday: 4:00 PM",
    "source_url": "https://stmaryoftheangelsgb.org/mass-times/",
-   "fetched_at": "2026-11-01T22:15:38+00:00",
+   "fetched_at": "2026-12-22T09:54:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -280,7 +280,7 @@
    "language": null,
    "raw": "Weekend Masses with Fr. Bill Stout, OFM: Sunday: 9:00 AM",
    "source_url": "https://stmaryoftheangelsgb.org/mass-times/",
-   "fetched_at": "2026-11-01T22:15:38+00:00",
+   "fetched_at": "2026-12-22T09:54:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -293,7 +293,7 @@
    "language": null,
    "raw": "Confessions: Saturday at 11:00 AM",
    "source_url": "https://stmaryoftheangelsgb.org/mass-times/",
-   "fetched_at": "2026-11-01T22:15:38+00:00",
+   "fetched_at": "2026-12-22T09:54:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -319,7 +319,7 @@
    "language": null,
    "raw": "Weekday Mass will be on Monday, Tuesday & Friday. Mass on Fr: Tuesday: 5:30 PM",
    "source_url": "https://stmaryoftheangelsgb.org/mass-times/",
-   "fetched_at": "2026-11-01T22:15:38+00:00",
+   "fetched_at": "2026-12-22T09:54:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -332,7 +332,7 @@
    "language": null,
    "raw": "Weekday Mass will be on Monday, Tuesday & Friday. Mass on Fr: Friday: 8:00 AM",
    "source_url": "https://stmaryoftheangelsgb.org/mass-times/",
-   "fetched_at": "2026-11-01T22:15:38+00:00",
+   "fetched_at": "2026-12-22T09:54:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -345,7 +345,7 @@
    "language": null,
    "raw": "Prior to 5:30pm Tuesday evening mass, there will be Eucharistic Adoration beginning at 4:30pm. Confessions at 4:35pm throughout Adoration and Benediction just prior to mass.",
    "source_url": "https://stmaryoftheangelsgb.org/mass-times/",
-   "fetched_at": "2026-11-01T22:15:38+00:00",
+   "fetched_at": "2026-12-22T09:54:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -358,7 +358,7 @@
    "language": null,
    "raw": "Prior to 5:30pm Tuesday evening mass, there will be Eucharistic Adoration beginning at 4:30pm. Confessions at 4:35pm throughout Adoration and Benediction just prior to mass.",
    "source_url": "https://stmaryoftheangelsgb.org/mass-times/",
-   "fetched_at": "2026-11-01T22:15:38+00:00",
+   "fetched_at": "2026-12-22T09:54:52+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -366,7 +366,7 @@
   }
  ],
  "source_url": "https://stmaryoftheangelsgb.org/",
- "fetched_at": "2026-11-01T22:15:52+00:00",
+ "fetched_at": "2026-12-22T09:54:59+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -407,14 +407,30 @@
   "label_not_group": 2
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "social_shared_links_removed": [
+  "https://www.facebook.com/2008"
+ ],
+ "refresh": {
+  "at": "2026-12-22T09:54:45+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 8,
+  "rows_confirmed": 7,
+  "rows_new_held": 10,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 1
  },
  "office_contact": {
   "email": null,
@@ -427,11 +443,5 @@
   },
   "fetched_at": "2026-11-01T22:15:51+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
- },
- "social_shared_links_removed": [
-  "https://www.facebook.com/2008"
- ]
+ }
 }
