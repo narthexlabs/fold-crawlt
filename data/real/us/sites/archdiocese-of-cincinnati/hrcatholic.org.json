@@ -152,8 +152,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "3b7ebff2adfd",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T06:33:36+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:56:24+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -169,8 +169,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T06:33:38+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:56:24+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -186,8 +186,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T06:33:39+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:56:24+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -203,8 +203,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T06:33:40+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:56:24+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -220,8 +220,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T06:33:42+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:56:24+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -237,8 +237,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/Detroit",
    "last_fetch": {
-    "status": 404,
-    "fetched_at": "2026-11-03T06:33:43+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:56:24+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -254,8 +254,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/Detroit",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T06:33:44+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:56:24+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -301,7 +301,7 @@
    "language": null,
    "raw": "WEEKEND MASS: Sat. 4:30 p.m. | Sun. 8:00 & 10:00 a.m.",
    "source_url": "https://hrcatholic.org/",
-   "fetched_at": "2026-11-01T20:25:03+00:00",
+   "fetched_at": "2026-12-22T09:52:44+00:00",
    "needs_review": true,
    "review_reason": "weekend_rescue"
   },
@@ -312,13 +312,13 @@
    "language": null,
    "raw": "WEEKEND MASS: Sat. 4:30 p.m. | Sun. 8:00 & 10:00 a.m.",
    "source_url": "https://hrcatholic.org/",
-   "fetched_at": "2026-11-01T20:25:03+00:00",
+   "fetched_at": "2026-12-22T09:52:44+00:00",
    "needs_review": true,
    "review_reason": "weekend_rescue"
   }
  ],
  "source_url": "https://hrcatholic.org/",
- "fetched_at": "2026-11-01T20:25:13+00:00",
+ "fetched_at": "2026-12-22T09:52:49+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -358,14 +358,24 @@
   "fragment": 1
  },
  "event_counts": {
-  "window_start": "2026-11-03",
-  "window_end_exclusive": "2027-02-01",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:52:43+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 2,
+  "rows_confirmed": 2
  },
  "office_contact": {
   "email": null,
@@ -378,8 +388,5 @@
   },
   "fetched_at": "2026-11-01T20:25:12+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

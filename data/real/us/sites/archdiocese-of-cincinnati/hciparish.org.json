@@ -27,6 +27,78 @@
    "url": "https://riverviewcatholics.org/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://riverviewcatholics.org/homepage/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://riverviewcatholics.org/about-us/mass-times-2/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://riverviewcatholics.org/faith-formation/ccd-sacramental-preparation/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://riverviewcatholics.org/sacraments/reconciliation/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://riverviewcatholics.org/parish-news/taking-a-next-step-in-faith-parish-life/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://riverviewcatholics.org/womens-groups/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://riverviewcatholics.org/ministry/mens-group/",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "bulletin",
+   "url": "https://riverviewcatholics.org/about-us/bulletins/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://riverviewcatholics.org/parish-news-and-events/upcoming-events/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://riverviewcatholics.org/calendar/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "contact",
+   "url": "https://riverviewcatholics.org/contact-us/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://riverviewcatholics.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -37,13 +109,49 @@
  },
  "template": "wordpress-html",
  "groups": [],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "hciparish.org:ics:bbd4f201",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": null,
+   "page_url": "https://riverviewcatholics.org/parish-news-and-events/upcoming-events/",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/New_York",
+   "url_withheld": "calendar id is an e-mail address; not stored",
+   "feed_key": "bbd4f201ec13",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:56:14+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  },
+  {
+   "feed_id": "hciparish.org:calendarwiz_page:0b0accb1",
+   "type": "calendarwiz_page",
+   "platform": "CalendarWiz",
+   "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=riverviewcatholics&jsenabled=0",
+   "page_url": "https://riverviewcatholics.org/calendar/",
+   "label": null,
+   "status": "blocked",
+   "note": "CalendarWiz calendar: HTTP robots_disallowed"
+  }
+ ],
  "events": [],
  "social": {},
- "bulletin": null,
+ "bulletin": {
+  "url": "https://www.diocesan.com",
+  "date": null,
+  "kind": "discovermass",
+  "text": "Diocesan",
+  "source_url": "https://riverviewcatholics.org/homepage/"
+ },
  "schedule_rows": [],
  "source_url": "http://hciparish.org/",
- "fetched_at": "2026-11-01T03:05:45+00:00",
+ "fetched_at": "2026-12-22T09:53:03+00:00",
  "redirected_off_host": "riverviewcatholics.org",
  "schedule_template": {
   "template": "wordpress",
@@ -65,8 +173,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -88,5 +196,14 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:53:03+00:00",
+  "status": "ok",
+  "pages_read": 11,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 31,
+  "held_because": "christmas"
  }
 }

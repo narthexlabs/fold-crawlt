@@ -33,13 +33,13 @@
   },
   {
    "category": "mass_times",
-   "url": "https://stleonardfaithcommunity.org/worship/",
+   "url": "https://stleonardfaithcommunity.org/ministries/#liturgy",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "mass_times",
-   "url": "https://stleonardfaithcommunity.org/sacrament/",
+   "url": "https://stleonardfaithcommunity.org/sacraments/",
    "status": 200,
    "class": "ok"
   },
@@ -78,6 +78,12 @@
    "url": "https://stleonardfaithcommunity.org/adoration/",
    "status": 404,
    "class": "not_found"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://stleonardfaithcommunity.org/sacraments/",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -168,8 +174,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T16:08:47+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:57:32+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -191,10 +197,10 @@
   ]
  },
  "bulletin": {
-  "url": "https://stleonardfaithcommunity.org/bulletin-archive/",
+  "url": "https://stleonardfaithcommunity.org/?page_id=31",
   "date": null,
   "kind": "page",
-  "text": "Bulletin Archive",
+  "text": "Bulletins",
   "source_url": "https://stleonardfaithcommunity.org/"
  },
  "schedule_rows": [
@@ -205,13 +211,13 @@
    "language": null,
    "raw": "Join Us for Mass at 10:30 AM Sunday",
    "source_url": "https://stleonardfaithcommunity.org/",
-   "fetched_at": "2026-11-01T20:25:03+00:00",
+   "fetched_at": "2026-12-22T09:52:45+00:00",
    "needs_review": true,
    "review_reason": "weekend_rescue"
   }
  ],
  "source_url": "https://stleonardfaithcommunity.org/",
- "fetched_at": "2026-11-01T20:25:12+00:00",
+ "fetched_at": "2026-12-22T09:52:49+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -262,14 +268,24 @@
   "unmatched": 1
  },
  "event_counts": {
-  "window_start": "2026-11-03",
-  "window_end_exclusive": "2027-02-01",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:52:44+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 1,
+  "rows_confirmed": 1
  },
  "office_contact": {
   "email": null,
@@ -282,8 +298,5 @@
   },
   "fetched_at": "2026-11-01T20:25:10+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

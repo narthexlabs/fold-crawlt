@@ -78,6 +78,12 @@
    "url": "https://www.sthelenparish.org/calendar.html",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.sthelenparish.org/family-of-parishes.html",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -253,8 +259,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T06:35:39+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:57:25+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -289,7 +295,7 @@
    "language": null,
    "raw": "SUNDAY MASS: 9:00 A.M. [Live Streamed]",
    "source_url": "https://www.sthelenparish.org/",
-   "fetched_at": "2026-11-01T20:25:02+00:00",
+   "fetched_at": "2026-12-22T09:52:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -301,8 +307,8 @@
    "time": "09:00",
    "language": null,
    "raw": "Monday Friday Weekday 9:00am [Mass intention withheld]",
-   "source_url": "https://www.sthelenparish.org/",
-   "fetched_at": "2026-11-01T20:25:02+00:00",
+   "source_url": "https://www.sthelenparish.org/family-of-parishes.html",
+   "fetched_at": "2026-12-22T09:52:48+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -316,7 +322,7 @@
    "language": null,
    "raw": "Join us for Mass.: Saturday at IC, 4:30 pm",
    "source_url": "https://www.sthelenparish.org/",
-   "fetched_at": "2026-11-01T20:25:02+00:00",
+   "fetched_at": "2026-12-22T09:52:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -329,7 +335,7 @@
    "language": null,
    "raw": "Confession is available every Wednesday from 6:00-7:00 p.m. Mass times are available on our homepage.",
    "source_url": "https://www.sthelenparish.org/reconciliation-and-eucharist.html",
-   "fetched_at": "2026-11-01T20:25:04+00:00",
+   "fetched_at": "2026-12-22T09:52:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -337,7 +343,7 @@
   }
  ],
  "source_url": "https://www.sthelenparish.org/",
- "fetched_at": "2026-11-01T20:25:08+00:00",
+ "fetched_at": "2026-12-22T09:52:48+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -379,14 +385,26 @@
   "private_name_risk": 2
  },
  "event_counts": {
-  "window_start": "2026-11-03",
-  "window_end_exclusive": "2027-02-01",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:52:43+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 4,
+  "rows_confirmed": 4,
+  "rows_new_held": 1,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": "office@sthelenparish.org",
@@ -400,9 +418,5 @@
   },
   "fetched_at": "2026-11-01T20:25:02+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()",
-  "intentions_withheld": 1
  }
 }
