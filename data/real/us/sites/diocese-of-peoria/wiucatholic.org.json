@@ -196,8 +196,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/Chicago",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:33:55+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:01:01+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -221,7 +221,7 @@
    "language": null,
    "raw": "Sundays: Mass starts at 12:00pm. Confession available 30 minutes prior to Mass.",
    "source_url": "https://wiucatholic.org/",
-   "fetched_at": "2026-11-01T20:25:10+00:00",
+   "fetched_at": "2026-12-22T09:56:11+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -234,7 +234,7 @@
    "language": null,
    "raw": "Tuesdays and Thursdays: Mass is at 5:00pm. Adoration at 4:00pm.",
    "source_url": "https://wiucatholic.org/",
-   "fetched_at": "2026-11-01T20:25:10+00:00",
+   "fetched_at": "2026-12-22T09:56:11+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -248,7 +248,7 @@
    "language": null,
    "raw": "Tuesdays and Thursdays: Mass is at 5:00pm. Adoration at 4:00pm.",
    "source_url": "https://wiucatholic.org/",
-   "fetched_at": "2026-11-01T20:25:10+00:00",
+   "fetched_at": "2026-12-22T09:56:11+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -264,7 +264,7 @@
    "language": null,
    "raw": "Tuesdays and Thursdays: Mass is at 5:00pm. Adoration at 4:00pm.",
    "source_url": "https://wiucatholic.org/",
-   "fetched_at": "2026-11-01T20:25:10+00:00",
+   "fetched_at": "2026-12-22T09:56:11+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -278,7 +278,7 @@
    "language": null,
    "raw": "Tuesdays and Thursdays: Mass is at 5:00pm. Adoration at 4:00pm.",
    "source_url": "https://wiucatholic.org/",
-   "fetched_at": "2026-11-01T20:25:10+00:00",
+   "fetched_at": "2026-12-22T09:56:11+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -294,7 +294,7 @@
    "language": null,
    "raw": "Mass Times: 12:00pm",
    "source_url": "https://wiucatholic.org/mass-times/",
-   "fetched_at": "2026-11-01T20:25:21+00:00",
+   "fetched_at": "2026-12-22T09:56:15+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -307,7 +307,7 @@
    "language": null,
    "raw": "Following Sunday Mass, a light brunch will be served.: 5:00PM",
    "source_url": "https://wiucatholic.org/mass-times/",
-   "fetched_at": "2026-11-01T20:25:21+00:00",
+   "fetched_at": "2026-12-22T09:56:15+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -320,7 +320,7 @@
    "language": null,
    "raw": "Confessions are available 30 minutes before Mass.: 5:00PM",
    "source_url": "https://wiucatholic.org/mass-times/",
-   "fetched_at": "2026-11-01T20:25:21+00:00",
+   "fetched_at": "2026-12-22T09:56:15+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -328,7 +328,7 @@
   }
  ],
  "source_url": "http://wiucatholic.org/",
- "fetched_at": "2026-11-01T20:25:31+00:00",
+ "fetched_at": "2026-12-22T09:56:22+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -383,14 +383,24 @@
   "noise": 1
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:56:04+00:00",
+  "status": "ok",
+  "pages_read": 5,
+  "rows_before": 8,
+  "rows_confirmed": 8
  },
  "office_contact": {
   "email": null,
@@ -403,8 +413,5 @@
   },
   "fetched_at": "2026-11-01T20:25:10+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
