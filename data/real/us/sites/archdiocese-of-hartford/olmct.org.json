@@ -20,7 +20,7 @@
  "final_url": "https://olmct.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "timeout",
+ "robots_note": "ok",
  "pages": [
   {
    "category": "home",
@@ -37,6 +37,12 @@
   {
    "category": "mass_times",
    "url": "https://olmct.org/emhc-schedule/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://olmct.org/reconciliation/",
    "status": 200,
    "class": "ok"
   },
@@ -77,10 +83,10 @@
    "class": "ok"
   },
   {
-   "category": "confession",
-   "url": "https://olmct.org/reconciliation/",
-   "status": 200,
-   "class": "ok"
+   "category": "adoration",
+   "url": "https://olmct.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -203,8 +209,8 @@
    "time": "08:30",
    "language": null,
    "raw": "Weekend Mass Times: Sunday: 8:30 a.m. & 10:30 a.m.",
-   "source_url": "https://olmct.org/mass-times/",
-   "fetched_at": "2026-11-01T02:26:20+00:00",
+   "source_url": "https://olmct.org/",
+   "fetched_at": "2026-12-22T09:56:18+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -216,8 +222,8 @@
    "time": "10:30",
    "language": null,
    "raw": "Weekend Mass Times: Sunday: 8:30 a.m. & 10:30 a.m.",
-   "source_url": "https://olmct.org/mass-times/",
-   "fetched_at": "2026-11-01T02:26:20+00:00",
+   "source_url": "https://olmct.org/",
+   "fetched_at": "2026-12-22T09:56:18+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -229,8 +235,8 @@
    "time": "16:00",
    "language": null,
    "raw": "Weekend Mass Times: Saturday: 4:00 p.m.",
-   "source_url": "https://olmct.org/mass-times/",
-   "fetched_at": "2026-11-01T02:26:20+00:00",
+   "source_url": "https://olmct.org/",
+   "fetched_at": "2026-12-22T09:56:18+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -242,8 +248,8 @@
    "time": "18:00",
    "language": null,
    "raw": "Monday: 6:00 p.m. Mass",
-   "source_url": "https://olmct.org/mass-times/",
-   "fetched_at": "2026-11-01T02:26:20+00:00",
+   "source_url": "https://olmct.org/",
+   "fetched_at": "2026-12-22T09:56:18+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -255,8 +261,8 @@
    "time": "08:00",
    "language": null,
    "raw": "Tuesday 8:00 a.m. Mass, Wednesday No Mass, Thursday 8:00 a.m. Mass",
-   "source_url": "https://olmct.org/mass-times/",
-   "fetched_at": "2026-11-01T02:26:20+00:00",
+   "source_url": "https://olmct.org/",
+   "fetched_at": "2026-12-22T09:56:18+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -268,8 +274,8 @@
    "time": "08:00",
    "language": null,
    "raw": "Friday 8:00 a.m. Mass followed by Adoration of the Blessed Sacrament,",
-   "source_url": "https://olmct.org/mass-times/",
-   "fetched_at": "2026-11-01T02:26:20+00:00",
+   "source_url": "https://olmct.org/",
+   "fetched_at": "2026-12-22T09:56:18+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -282,7 +288,7 @@
    "language": null,
    "raw": "Saturday 8:00 a.m. Mass",
    "source_url": "https://olmct.org/mass-times/",
-   "fetched_at": "2026-11-01T02:26:20+00:00",
+   "fetched_at": "2026-12-22T09:56:19+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -294,8 +300,8 @@
    "time": "12:00",
    "language": null,
    "raw": "Confessions: Saturdays: 12:00 p.m.",
-   "source_url": "https://olmct.org/mass-times/",
-   "fetched_at": "2026-11-01T02:26:20+00:00",
+   "source_url": "https://olmct.org/",
+   "fetched_at": "2026-12-22T09:56:18+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -303,7 +309,7 @@
   }
  ],
  "source_url": "http://olmct.org/",
- "fetched_at": "2026-11-01T02:26:38+00:00",
+ "fetched_at": "2026-12-22T09:56:30+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -332,8 +338,8 @@
   "fragment": 2
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -358,5 +364,14 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:56:30+00:00",
+  "status": "ok",
+  "pages_read": 10,
+  "rows_before": 8,
+  "rows_confirmed": 8,
+  "rows_new_held": 2,
+  "held_because": "christmas"
  }
 }
