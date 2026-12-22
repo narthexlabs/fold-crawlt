@@ -23,7 +23,7 @@
  "final_url": "https://www.stmm.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "timeout",
+ "robots_note": "ok",
  "pages": [
   {
    "category": "home",
@@ -40,6 +40,18 @@
   {
    "category": "mass_times",
    "url": "https://www.stmm.org/worship/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://www.stmm.org/reconciliation/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "liturgy",
+   "url": "https://www.stmm.org/online-masses/",
    "status": 200,
    "class": "ok"
   },
@@ -70,12 +82,6 @@
   {
    "category": "calendar",
    "url": "https://www.stmm.org/full-calendar/",
-   "status": null,
-   "class": "timeout"
-  },
-  {
-   "category": "live",
-   "url": "https://www.stmm.org/online-masses/",
    "status": 200,
    "class": "ok"
   },
@@ -86,10 +92,10 @@
    "class": "ok"
   },
   {
-   "category": "confession",
-   "url": "https://www.stmm.org/reconciliation/",
-   "status": 200,
-   "class": "ok"
+   "category": "adoration",
+   "url": "https://www.stmm.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -191,7 +197,40 @@
    "confidence": "medium"
   }
  ],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "stmm.org:ics:00b92f1f",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/stmm.org_7b1u4up2bekh5b48svqjs79ejo%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://www.stmm.org/full-calendar/",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:57:30+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  },
+  {
+   "feed_id": "stmm.org:ics:c3dca0ca",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/stmm.org_vp0vv18ksie4kbsls23m9bait0%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://www.stmm.org/full-calendar/",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:57:30+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "facebook": [
@@ -207,7 +246,7 @@
   ]
  },
  "bulletin": {
-  "url": "https://bulletins.discovermass.com/download.php?bulletin=aA52IXk1JEC%2Fw%2FvQKEIfWLoSUpwa2l5DnaY4Gw%2FsAWGxim3%2BtTJikaozTT31k48gtqSoO%2BUwRk3zOvrj4RSxCr0kLLGgD1Hy28jf%2FhkUipM%3D",
+  "url": "https://bulletins.discovermass.com/download.php?bulletin=JqDAGi2TfFZ%2BYrXfC6AWkTMUrvIhpCTxWFIaqe3wjjKoCNp7zP2ikEIfLVGh02Jcu0qxs1wt2KZz25GS%2BcBigr%2FzsjA5wqYQjSa98LYJp%2F0%3D",
   "date": null,
   "kind": "discovermass",
   "text": "This Week's Bulletin",
@@ -221,7 +260,7 @@
    "language": null,
    "raw": "Saturday: 8:15 a.m. & 5:00 p.m. (Sunday Vigil)",
    "source_url": "https://www.stmm.org/",
-   "fetched_at": "2026-11-01T08:35:10+00:00",
+   "fetched_at": "2026-12-22T09:53:11+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   },
@@ -232,7 +271,7 @@
    "language": null,
    "raw": "Saturday: 8:15 a.m. & 5:00 p.m. (Sunday Vigil)",
    "source_url": "https://www.stmm.org/",
-   "fetched_at": "2026-11-01T08:35:10+00:00",
+   "fetched_at": "2026-12-22T09:53:11+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   },
@@ -243,7 +282,7 @@
    "language": null,
    "raw": "8:15 a.m. Mass",
    "source_url": "https://www.stmm.org/",
-   "fetched_at": "2026-11-01T08:35:10+00:00",
+   "fetched_at": "2026-12-22T09:53:11+00:00",
    "needs_review": true,
    "review_reason": "no_day,schedule_box"
   },
@@ -254,7 +293,7 @@
    "language": null,
    "raw": "12:00 p.m. Mass",
    "source_url": "https://www.stmm.org/",
-   "fetched_at": "2026-11-01T08:35:10+00:00",
+   "fetched_at": "2026-12-22T09:53:11+00:00",
    "needs_review": true,
    "review_reason": "no_day,schedule_box"
   },
@@ -265,13 +304,13 @@
    "language": null,
    "raw": "Saturday: 3:30 p.m. – 4:30 p.m. or by appointment",
    "source_url": "https://www.stmm.org/",
-   "fetched_at": "2026-11-01T08:35:10+00:00",
+   "fetched_at": "2026-12-22T09:53:11+00:00",
    "needs_review": false,
    "review_reason": "schedule_box"
   }
  ],
  "source_url": "https://www.stmm.org/",
- "fetched_at": "2026-11-01T08:35:42+00:00",
+ "fetched_at": "2026-12-22T09:53:30+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -301,8 +340,8 @@
   "unmatched": 1
  },
  "event_counts": {
-  "window_start": "2026-11-01",
-  "window_end_exclusive": "2027-01-30",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -336,6 +375,13 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:53:30+00:00",
+  "status": "ok",
+  "pages_read": 11,
+  "rows_before": 5,
+  "rows_confirmed": 5
  },
  "office_contact": {
   "email": "parish@stmm.org",
