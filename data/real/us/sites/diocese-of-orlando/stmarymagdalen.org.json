@@ -17,58 +17,70 @@
   "Altamonte Springs"
  ],
  "home_url": "http://www.stmarymagdalen.org/",
- "final_url": "https://www.stmarymagdalen.org/?AspxAutoDetectCookieSupport=1",
+ "final_url": "https://stmarymagdalen.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
  "robots_note": "ok",
  "pages": [
   {
    "category": "home",
-   "url": "https://www.stmarymagdalen.org/?AspxAutoDetectCookieSupport=1",
+   "url": "https://stmarymagdalen.org/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "mass_times",
-   "url": "https://www.stmarymagdalen.org/SacramentsAndLiturgies/MassIntentions.htm",
+   "url": "https://stmarymagdalen.org/mass-times/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "mass_times",
-   "url": "https://www.stmarymagdalen.org/SacramentsAndLiturgies/Funerals.aspx?AspxAutoDetectCookieSupport=1",
+   "url": "https://stmarymagdalen.org/reconciliation/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://stmarymagdalen.org/prayer-and-adoration/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "ministries",
-   "url": "https://www.stmarymagdalen.org/Ministries/Youth/Index.html",
+   "url": "https://stmarymagdalen.org/faith-formation/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "ministries",
-   "url": "https://www.stmarymagdalen.org/Ministries/ServiceCorner/PastoralCareAndOutreach.htm",
+   "url": "https://stmarymagdalen.org/children-faith-formation/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "ministries",
+   "url": "https://stmarymagdalen.org/ministries/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "bulletin",
-   "url": "https://www.stmarymagdalen.org/ParishInfo/Communications.htm",
+   "url": "https://stmarymagdalen.org/bulletins/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "live",
-   "url": "https://www.stmarymagdalen.org/SacramentsAndLiturgies/LiveStreamSMM.htm",
+   "url": "https://stmarymagdalen.org/media-livestream/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "contact",
-   "url": "https://www.stmarymagdalen.org/cdn-cgi/l/email-protection",
-   "status": 404,
-   "class": "not_found"
+   "url": "https://stmarymagdalen.org/contact-us/",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -77,18 +89,7 @@
  },
  "template": "generic-html:unknown",
  "groups": [],
- "calendar_feeds": [
-  {
-   "feed_id": "stmarymagdalen.org:none:0d7ae701",
-   "type": "none",
-   "platform": "iCal",
-   "url": null,
-   "page_url": "https://www.stmarymagdalen.org/SacramentsAndLiturgies/MassIntentions.htm",
-   "label": null,
-   "status": "not_ingested",
-   "note": "calendar page embeds a third-party Mass-intentions service; intentions name private people"
-  }
- ],
+ "calendar_feeds": [],
  "events": [],
  "social": {
   "facebook": [
@@ -119,15 +120,15 @@
   ]
  },
  "bulletin": {
-  "url": "https://www.stmarymagdalen.org/ParishInfo/bulletin/weeklybulletin.pdf",
+  "url": "https://diocesan.com/",
   "date": null,
-  "kind": "pdf",
-  "text": "This Week",
-  "source_url": "https://www.stmarymagdalen.org/ParishInfo/Communications.htm"
+  "kind": "discovermass",
+  "text": "Diocesan",
+  "source_url": "https://stmarymagdalen.org/"
  },
  "schedule_rows": [],
  "source_url": "http://www.stmarymagdalen.org/",
- "fetched_at": "2026-11-01T02:27:52+00:00",
+ "fetched_at": "2026-12-22T09:58:27+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -156,8 +157,8 @@
  "schedule_note": "schedule appears to be an image; times not read (needs_review)",
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -181,5 +182,14 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:58:27+00:00",
+  "status": "ok",
+  "pages_read": 10,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 21,
+  "held_because": "christmas"
  }
 }

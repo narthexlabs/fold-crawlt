@@ -42,15 +42,15 @@
   },
   {
    "category": "ministries",
-   "url": "https://www.judeparish.org/index.php/parish-services/organizations",
+   "url": "https://www.judeparish.org/index.php/parish-services/get-involved",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "ministries",
-   "url": "https://www.judeparish.org/index.php/parish-services/get-involved",
-   "status": 200,
-   "class": "ok"
+   "url": "https://www.judeparish.org/index.php/parish-services/organizations",
+   "status": 404,
+   "class": "not_found"
   },
   {
    "category": "bulletin",
@@ -75,6 +75,12 @@
    "url": "https://www.judeparish.org/index.php/parish-services/contact-us",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://www.judeparish.org/adoration",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -120,27 +126,7 @@
    "confidence": "medium"
   }
  ],
- "calendar_feeds": [
-  {
-   "feed_id": "judeparish.org:ics:9fb9c4b7",
-   "type": "ics",
-   "platform": "Google Calendar",
-   "url": null,
-   "page_url": "https://www.judeparish.org/index.php?option=com_sppagebuilder&view=page&id=54",
-   "label": null,
-   "status": "active",
-   "note": "Google Calendar public feed (embedded on page)",
-   "display_tz": "America/New_York",
-   "url_withheld": "calendar id is an e-mail address; not stored",
-   "feed_key": "9fb9c4b7d46d",
-   "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T02:55:49+00:00",
-    "events_in_window": 0,
-    "kept": 0
-   }
-  }
- ],
+ "calendar_feeds": [],
  "events": [],
  "social": {
   "youtube": [
@@ -156,10 +142,10 @@
   ]
  },
  "bulletin": {
-  "url": "https://judeparish.org/images/Stjude/Bulletin-FlippingBook/oct-2026/10252026.pdf",
+  "url": "https://judeparish.org/images/Stjude/Bulletin-FlippingBook/dec-2026/12202026.pdf",
   "date": null,
   "kind": "pdf",
-  "text": "Oct 25th",
+  "text": "Dec 20th",
   "source_url": "https://www.judeparish.org/index.php/week-bulletin"
  },
  "schedule_rows": [
@@ -170,7 +156,7 @@
    "language": null,
    "raw": "After the Sunday 7AM, 9AM & 11AM Masses in the parish hall",
    "source_url": "https://www.judeparish.org/",
-   "fetched_at": "2026-11-01T02:27:22+00:00",
+   "fetched_at": "2026-12-22T09:54:55+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -178,7 +164,7 @@
   }
  ],
  "source_url": "http://www.judeparish.org/",
- "fetched_at": "2026-11-01T02:27:30+00:00",
+ "fetched_at": "2026-12-22T09:55:03+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -207,8 +193,8 @@
   "noise": 5
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -232,5 +218,14 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:55:03+00:00",
+  "status": "ok",
+  "pages_read": 8,
+  "rows_before": 1,
+  "rows_confirmed": 1,
+  "rows_new_held": 2,
+  "held_because": "christmas"
  }
 }
