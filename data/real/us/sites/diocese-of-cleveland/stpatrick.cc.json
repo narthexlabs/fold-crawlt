@@ -192,8 +192,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T06:37:22+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:07:44+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -209,8 +209,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T06:37:24+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:07:44+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -228,8 +228,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "8c72ab06b049",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T06:37:25+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:07:44+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -247,8 +247,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "3b69e1b71299",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T06:37:27+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:07:44+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -266,8 +266,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "5020d603c9bc",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-03T06:37:28+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:07:44+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -314,7 +314,7 @@
    "language": null,
    "raw": "♣ Saturday 6:00 PM – Sunday Vigil",
    "source_url": "https://stpatrick.cc/our-parish/liturgy-2/liturgy/weekend-weekday/",
-   "fetched_at": "2026-11-03T06:29:53+00:00",
+   "fetched_at": "2026-12-22T10:02:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -327,7 +327,7 @@
    "language": null,
    "raw": "Mass at St Patrick Parish:: ♣ Sunday – 8:15 AM",
    "source_url": "https://stpatrick.cc/our-parish/liturgy-2/liturgy/weekend-weekday/",
-   "fetched_at": "2026-11-03T06:29:53+00:00",
+   "fetched_at": "2026-12-22T10:02:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -340,7 +340,7 @@
    "language": null,
    "raw": "Mass at St Patrick Parish:: — Monday: 8:45 AM¹",
    "source_url": "https://stpatrick.cc/our-parish/liturgy-2/liturgy/weekend-weekday/",
-   "fetched_at": "2026-11-03T06:29:53+00:00",
+   "fetched_at": "2026-12-22T10:02:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -353,7 +353,7 @@
    "language": null,
    "raw": "Mass at St Patrick Parish:: — Wednesday: 6:30 PM¹",
    "source_url": "https://stpatrick.cc/our-parish/liturgy-2/liturgy/weekend-weekday/",
-   "fetched_at": "2026-11-03T06:29:53+00:00",
+   "fetched_at": "2026-12-22T10:02:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -361,7 +361,7 @@
   }
  ],
  "source_url": "https://stpatrick.cc/",
- "fetched_at": "2026-11-03T06:30:11+00:00",
+ "fetched_at": "2026-12-22T10:02:06+00:00",
  "topup": {
   "kinds": [
    "liturgy"
@@ -399,14 +399,24 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-03",
-  "window_end_exclusive": "2027-02-01",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:01:57+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 4,
+  "rows_confirmed": 4
  },
  "office_contact": {
   "email": null,
@@ -419,8 +429,5 @@
   },
   "fetched_at": "2026-11-03T06:30:09+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
