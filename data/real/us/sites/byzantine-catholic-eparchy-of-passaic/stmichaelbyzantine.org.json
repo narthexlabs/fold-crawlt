@@ -168,8 +168,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:34:48+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:09:44+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -185,8 +185,8 @@
    "note": "Google Calendar public feed (embedded on page)",
    "display_tz": "America/New_York",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:34:49+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T10:09:44+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -216,7 +216,7 @@
    "language": null,
    "raw": "Divine Liturgy (Mass) is celebrated on Saturday at 3:00 pm",
    "source_url": "https://stmichaelbyzantine.org/",
-   "fetched_at": "2026-11-01T17:21:32+00:00",
+   "fetched_at": "2026-12-22T10:02:03+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -229,7 +229,7 @@
    "language": null,
    "raw": "Rosary / Confessions: 8:30am",
    "source_url": "https://stmichaelbyzantine.org/",
-   "fetched_at": "2026-11-01T17:21:32+00:00",
+   "fetched_at": "2026-12-22T10:02:03+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -242,7 +242,7 @@
    "language": null,
    "raw": "Divine Liturgy (Mass): 9:00am",
    "source_url": "https://stmichaelbyzantine.org/",
-   "fetched_at": "2026-11-01T17:21:32+00:00",
+   "fetched_at": "2026-12-22T10:02:03+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -255,7 +255,7 @@
    "language": null,
    "raw": "Divine Liturgy (Mass) Times:: Saturday (Coatesville) – 4:00pm",
    "source_url": "https://stmichaelbyzantine.org/liturgy/",
-   "fetched_at": "2026-11-01T17:21:33+00:00",
+   "fetched_at": "2026-12-22T10:02:04+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -268,7 +268,7 @@
    "language": null,
    "raw": "Liturgies for Solemnities and Holy Days of Obligation are usually held at 6:00pm on the day of the feast, but times do vary. Please sign up for our bulletin for the latest information.",
    "source_url": "https://stmichaelbyzantine.org/liturgy/",
-   "fetched_at": "2026-11-01T17:21:33+00:00",
+   "fetched_at": "2026-12-22T10:02:04+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -277,7 +277,7 @@
   }
  ],
  "source_url": "https://stmichaelbyzantine.org/",
- "fetched_at": "2026-11-01T17:21:40+00:00",
+ "fetched_at": "2026-12-22T10:02:06+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -319,14 +319,24 @@
  "has_sunday": true,
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:02:02+00:00",
+  "status": "ok",
+  "pages_read": 4,
+  "rows_before": 5,
+  "rows_confirmed": 5
  },
  "office_contact": {
   "email": null,
@@ -339,8 +349,5 @@
   },
   "fetched_at": "2026-11-01T17:21:39+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
