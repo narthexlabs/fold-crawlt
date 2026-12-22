@@ -18,7 +18,7 @@
  "final_url": "https://hccclakestevens.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "not_found",
+ "robots_note": "ok",
  "pages": [
   {
    "category": "home",
@@ -52,13 +52,13 @@
   },
   {
    "category": "calendar",
-   "url": "https://hccclakestevens.org/index.php/youth-program-calendar/",
+   "url": "https://hccclakestevens.org/index.php/calendar/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "calendar",
-   "url": "https://hccclakestevens.org/index.php/calendar/",
+   "url": "https://hccclakestevens.org/index.php/youth-program-calendar/",
    "status": 200,
    "class": "ok"
   },
@@ -67,6 +67,12 @@
    "url": "https://hccclakestevens.org/index.php/contact-us/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://hccclakestevens.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -152,22 +158,6 @@
  ],
  "calendar_feeds": [
   {
-   "feed_id": "hccclakestevens.org:ics:64ab6bb0",
-   "type": "ics",
-   "platform": "Google Calendar",
-   "url": "https://calendar.google.com/calendar/ical/c_6c5996206fd4358c205ec56e3ea03a9aa0074e0ae9b4c83b537b1e85ac310eda%40group.calendar.google.com/public/basic.ics",
-   "page_url": "https://hccclakestevens.org/index.php/youth-program-calendar/",
-   "label": null,
-   "status": "active",
-   "note": "Google Calendar public feed (embedded on page)",
-   "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T04:06:52+00:00",
-    "events_in_window": 0,
-    "kept": 0
-   }
-  },
-  {
    "feed_id": "hccclakestevens.org:ics:cfd0079e",
    "type": "ics",
    "platform": "Google Calendar",
@@ -179,8 +169,24 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "cfd0079e8f23",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T04:06:55+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:52:20+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  },
+  {
+   "feed_id": "hccclakestevens.org:ics:64ab6bb0",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": "https://calendar.google.com/calendar/ical/c_6c5996206fd4358c205ec56e3ea03a9aa0074e0ae9b4c83b537b1e85ac310eda%40group.calendar.google.com/public/basic.ics",
+   "page_url": "https://hccclakestevens.org/index.php/youth-program-calendar/",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:52:20+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -207,7 +213,7 @@
    "language": "English",
    "raw": "Mass Times: 5:00 pm (English)",
    "source_url": "https://hccclakestevens.org/",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -220,7 +226,7 @@
    "language": "Spanish",
    "raw": "Mass Times: 8:00 am (Spanish)",
    "source_url": "https://hccclakestevens.org/",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -233,7 +239,7 @@
    "language": "English",
    "raw": "Mass Times: 12:00 pm (English)",
    "source_url": "https://hccclakestevens.org/",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -246,7 +252,7 @@
    "language": null,
    "raw": "9:00 am, Daily Mass",
    "source_url": "https://hccclakestevens.org/",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -260,7 +266,7 @@
    "language": null,
    "raw": "9:00 am, Daily Mass",
    "source_url": "https://hccclakestevens.org/",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -274,7 +280,7 @@
    "language": null,
    "raw": "9:00 am, Daily Mass",
    "source_url": "https://hccclakestevens.org/",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -288,7 +294,7 @@
    "language": null,
    "raw": "9:00 am, Daily Mass",
    "source_url": "https://hccclakestevens.org/",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -302,7 +308,7 @@
    "language": null,
    "raw": "9:00 am, Daily Mass",
    "source_url": "https://hccclakestevens.org/",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -311,7 +317,7 @@
   }
  ],
  "source_url": "http://www.hccclakestevens.org/",
- "fetched_at": "2026-11-01T03:58:39+00:00",
+ "fetched_at": "2026-12-22T09:49:54+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -334,8 +340,8 @@
   "noise": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -359,6 +365,13 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:49:54+00:00",
+  "status": "ok",
+  "pages_read": 9,
+  "rows_before": 8,
+  "rows_confirmed": 8
  },
  "office_contact": {
   "email": "admin@hccclakestevens.org",

@@ -70,6 +70,12 @@
    "url": "https://stjosephferndale.org/bulletins/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://stjosephferndale.org/adoration",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -407,20 +413,14 @@
  ],
  "calendar_feeds": [
   {
-   "feed_id": "stjosephferndale.org:ics:20ef17d4",
-   "type": "ics",
+   "feed_id": "stjosephferndale.org:ccb_page:ed9c3ccb",
+   "type": "ccb_page",
    "platform": "CCB / Pushpay ChMS",
-   "url": "https://archseattle.ccbchurch.com/w_calendar_sub.ics",
+   "url": "https://archseattle.ccbchurch.com/goto/events/public",
    "page_url": "https://stjosephferndale.org/",
    "label": null,
-   "status": "active",
-   "note": "CCB public calendar iCal",
-   "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T04:08:36+00:00",
-    "events_in_window": 0,
-    "kept": 0
-   }
+   "status": "blocked",
+   "note": "CCB public events page: HTTP robots_disallowed"
   }
  ],
  "events": [],
@@ -432,10 +432,10 @@
   ]
  },
  "bulletin": {
-  "url": "https://stjosephferndale.org/wp-content/uploads/2026/10/bulletin-2026-10-25.pdf",
-  "date": "2026-10-25",
-  "kind": "pdf",
-  "text": "Latest Bulletin (October 25)",
+  "url": "https://stjosephferndale.org/bulletins/",
+  "date": null,
+  "kind": "page",
+  "text": "Bulletins",
   "source_url": "https://stjosephferndale.org/"
  },
  "schedule_rows": [
@@ -446,7 +446,7 @@
    "language": null,
    "raw": "Thursday Mass at 8:15 am will take place in the Stafford Room.",
    "source_url": "https://www.whatcomcatholic.org/mass",
-   "fetched_at": "2026-11-01T03:58:28+00:00",
+   "fetched_at": "2026-12-22T09:56:44+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -454,7 +454,7 @@
   }
  ],
  "source_url": "https://stjosephferndale.org/",
- "fetched_at": "2026-11-01T03:58:46+00:00",
+ "fetched_at": "2026-12-22T09:57:06+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -484,8 +484,8 @@
   "fragment": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -509,6 +509,13 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:57:06+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 1,
+  "rows_confirmed": 1
  },
  "office_contact": {
   "email": null,

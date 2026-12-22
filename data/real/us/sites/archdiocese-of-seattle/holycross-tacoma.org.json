@@ -41,6 +41,12 @@
    "class": "ok"
   },
   {
+   "category": "confession",
+   "url": "https://www.holycross-tacoma.org/penance",
+   "status": 200,
+   "class": "ok"
+  },
+  {
    "category": "ministries",
    "url": "https://www.holycross-tacoma.org/ministries",
    "status": 200,
@@ -67,12 +73,6 @@
   {
    "category": "contact",
    "url": "https://www.holycross-tacoma.org/contact",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "confession",
-   "url": "https://www.holycross-tacoma.org/penance",
    "status": 200,
    "class": "ok"
   }
@@ -322,20 +322,14 @@
  ],
  "calendar_feeds": [
   {
-   "feed_id": "holycross-tacoma.org:ics:20ef17d4",
-   "type": "ics",
+   "feed_id": "holycross-tacoma.org:ccb_page:ed9c3ccb",
+   "type": "ccb_page",
    "platform": "CCB / Pushpay ChMS",
-   "url": "https://archseattle.ccbchurch.com/w_calendar_sub.ics",
+   "url": "https://archseattle.ccbchurch.com/goto/events/public",
    "page_url": "https://www.holycross-tacoma.org/calendare9dcbfe4",
    "label": null,
-   "status": "active",
-   "note": "CCB public calendar iCal",
-   "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T04:07:01+00:00",
-    "events_in_window": 0,
-    "kept": 0
-   }
+   "status": "blocked",
+   "note": "CCB public events page: HTTP robots_disallowed"
   }
  ],
  "events": [],
@@ -359,7 +353,7 @@
    "language": null,
    "raw": "Saturday Vigil |: 5:00 pm",
    "source_url": "https://www.holycross-tacoma.org/mass-times",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:45+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -372,7 +366,7 @@
    "language": null,
    "raw": "Saturday Vigil |: 11:15 am",
    "source_url": "https://www.holycross-tacoma.org/mass-times",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:45+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -385,7 +379,7 @@
    "language": null,
    "raw": "Saturday Vigil |: 9:00 am",
    "source_url": "https://www.holycross-tacoma.org/mass-times",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:45+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -398,7 +392,7 @@
    "language": null,
    "raw": "Saturday Vigil |: 5:00 pm",
    "source_url": "https://www.holycross-tacoma.org/mass-times",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:45+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -411,7 +405,7 @@
    "language": null,
    "raw": "before daily Mass: 3:30 pm",
    "source_url": "https://www.holycross-tacoma.org/mass-times",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:45+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -424,7 +418,7 @@
    "language": null,
    "raw": "before daily Mass: 3:00 pm during Lent & Advent",
    "source_url": "https://www.holycross-tacoma.org/mass-times",
-   "fetched_at": "2026-11-01T03:58:16+00:00",
+   "fetched_at": "2026-12-22T09:49:45+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -437,7 +431,7 @@
    "language": null,
    "raw": "Reconciliation & Penance: 3:30 pm - 4:30 pm",
    "source_url": "https://www.holycross-tacoma.org/penance",
-   "fetched_at": "2026-11-02T04:41:42+00:00",
+   "fetched_at": "2026-12-22T09:49:46+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -446,7 +440,7 @@
   }
  ],
  "source_url": "http://www.holycross-tacoma.org/",
- "fetched_at": "2026-11-01T03:58:26+00:00",
+ "fetched_at": "2026-12-22T09:49:51+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -474,8 +468,8 @@
   "sentence": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -499,6 +493,13 @@
   ],
   "rows_added": 1,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:49:51+00:00",
+  "status": "ok",
+  "pages_read": 9,
+  "rows_before": 7,
+  "rows_confirmed": 7
  },
  "office_contact": {
   "email": null,
