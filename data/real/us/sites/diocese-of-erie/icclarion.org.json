@@ -95,6 +95,18 @@
    "url": "https://www.icclarion.org/Sacraments",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.icclarion.org/ministry-schedule",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://www.icclarion.org/mass-request",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -340,8 +352,8 @@
    "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=immaculateconceptionchurch&jsenabled=0",
    "page_url": "https://www.icclarion.org/",
    "label": null,
-   "status": "no_public_feed",
-   "note": "CalendarWiz calendar: no feed link found"
+   "status": "blocked",
+   "note": "CalendarWiz calendar: HTTP robots_disallowed"
   }
  ],
  "events": [],
@@ -380,11 +392,11 @@
   ]
  },
  "bulletin": {
-  "url": "https://uploads.weconnect.com/mce/e194ee413805ba5a6aabf4d34db2066149dc0369/2026Bulletins/2026-1101 for Website.pdf",
-  "date": "2026-11-01",
+  "url": "https://uploads.weconnect.com/mce/e194ee413805ba5a6aabf4d34db2066149dc0369/2026BulletinInserts/2026-0913%20Bulletin%20Inserts.pdf",
+  "date": "2026-09-13",
   "kind": "pdf",
-  "text": "Bulletin",
-  "source_url": "https://www.icclarion.org/"
+  "text": "September 13, 2026",
+  "source_url": "https://www.icclarion.org/view-bulletin-inserts"
  },
  "schedule_rows": [
   {
@@ -393,8 +405,8 @@
    "time": "08:30",
    "language": null,
    "raw": "Time Commitment: Once a month at 8:30am mass (1hour)",
-   "source_url": "https://www.icclarion.org/children-s-liturgy-of-the-word",
-   "fetched_at": "2026-11-01T20:25:21+00:00",
+   "source_url": "https://www.icclarion.org/",
+   "fetched_at": "2026-12-22T09:57:32+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -402,7 +414,7 @@
   }
  ],
  "source_url": "https://www.icclarion.org/",
- "fetched_at": "2026-11-01T20:26:41+00:00",
+ "fetched_at": "2026-12-22T09:57:39+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -443,14 +455,26 @@
   "unmatched": 3
  },
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:57:31+00:00",
+  "status": "ok",
+  "pages_read": 8,
+  "rows_before": 1,
+  "rows_confirmed": 1,
+  "rows_new_held": 2,
+  "held_because": "christmas"
  },
  "office_contact": {
   "email": null,
@@ -463,8 +487,5 @@
   },
   "fetched_at": "2026-11-01T20:26:41+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
