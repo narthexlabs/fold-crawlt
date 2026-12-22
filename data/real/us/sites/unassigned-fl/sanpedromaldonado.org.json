@@ -20,7 +20,7 @@
  "final_url": "https://sanpedromaldonado.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "ok",
+ "robots_note": "not_found",
  "pages": [
   {
    "category": "home",
@@ -39,6 +39,18 @@
    "url": "https://sanpedromaldonado.org/adoration/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://sanpedromaldonado.org/horarios",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://sanpedromaldonado.org/sacramentos",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -55,7 +67,7 @@
  "bulletin": null,
  "schedule_rows": [],
  "source_url": "https://sanpedromaldonado.org/",
- "fetched_at": "2026-11-01T22:15:28+00:00",
+ "fetched_at": "2026-12-22T10:05:01+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -91,8 +103,8 @@
  "has_sunday": false,
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -102,5 +114,17 @@
  },
  "privacy": {
   "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T10:04:56+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 4,
+  "held_because": "christmas",
+  "pages_failed": {
+   "not_found": 2
+  }
  }
 }
