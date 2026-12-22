@@ -41,6 +41,12 @@
    "class": "ok"
   },
   {
+   "category": "adoration",
+   "url": "https://www.ourladyoftheseas.org/new-page-1",
+   "status": 200,
+   "class": "ok"
+  },
+  {
    "category": "bulletin",
    "url": "https://www.ourladyoftheseas.org/bulletins",
    "status": 200,
@@ -55,12 +61,6 @@
   {
    "category": "contact",
    "url": "https://www.ourladyoftheseas.org/contact",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "adoration",
-   "url": "https://www.ourladyoftheseas.org/new-page-1",
    "status": 200,
    "class": "ok"
   }
@@ -81,8 +81,8 @@
    "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=ourladyoftheseas&jsenabled=0",
    "page_url": "https://www.ourladyoftheseas.org/calendar",
    "label": null,
-   "status": "no_public_feed",
-   "note": "CalendarWiz calendar: no feed link found"
+   "status": "blocked",
+   "note": "CalendarWiz calendar: HTTP robots_disallowed"
   }
  ],
  "events": [],
@@ -125,11 +125,11 @@
   ]
  },
  "bulletin": {
-  "url": "https://www.ourladyoftheseas.org/bulletins",
-  "date": null,
-  "kind": "page",
-  "text": "Bulletins",
-  "source_url": "https://www.ourladyoftheseas.org/"
+  "url": "https://www.ourladyoftheseas.org/s/Parish-Bulletin-December-20-_2026.pdf",
+  "date": "2026-12-20",
+  "kind": "pdf",
+  "text": "December 20, 2026",
+  "source_url": "https://www.ourladyoftheseas.org/bulletins"
  },
  "schedule_rows": [
   {
@@ -138,8 +138,8 @@
    "time": "17:30",
    "language": null,
    "raw": "Sat. 5:30 pm - Vigil Mass, Buxton;",
-   "source_url": "https://www.ourladyoftheseas.org/mass-times",
-   "fetched_at": "2026-11-01T01:39:54+00:00",
+   "source_url": "https://www.ourladyoftheseas.org/",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -151,8 +151,8 @@
    "time": "09:00",
    "language": null,
    "raw": "Sun., 9am (also live-streamed), 5:30pm Buxton - 2nd & 4th Sundays - Misa Espanol",
-   "source_url": "https://www.ourladyoftheseas.org/mass-times",
-   "fetched_at": "2026-11-01T01:39:54+00:00",
+   "source_url": "https://www.ourladyoftheseas.org/",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -164,8 +164,8 @@
    "time": "17:30",
    "language": "Spanish",
    "raw": "Sun., 9am (also live-streamed), 5:30pm Buxton - 2nd & 4th Sundays - Misa Espanol",
-   "source_url": "https://www.ourladyoftheseas.org/mass-times",
-   "fetched_at": "2026-11-01T01:39:54+00:00",
+   "source_url": "https://www.ourladyoftheseas.org/",
+   "fetched_at": "2026-12-22T09:55:28+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -178,7 +178,7 @@
    "language": null,
    "raw": "The Sacrament of Reconciliation is available before or after any Mass, Saturdays 5pm to 5:20pm",
    "source_url": "https://www.ourladyoftheseas.org/mass-times",
-   "fetched_at": "2026-11-01T01:39:54+00:00",
+   "fetched_at": "2026-12-22T09:55:29+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -226,7 +226,7 @@
   }
  ],
  "source_url": "https://www.ourladyoftheseas.org/",
- "fetched_at": "2026-11-01T01:39:58+00:00",
+ "fetched_at": "2026-12-22T09:55:34+00:00",
  "schedule_template": {
   "template": "squarespace",
   "version": "ca-sites/2",
@@ -251,8 +251,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -284,5 +284,15 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:55:34+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 7,
+  "rows_confirmed": 4,
+  "rows_new_held": 7,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 3
  }
 }

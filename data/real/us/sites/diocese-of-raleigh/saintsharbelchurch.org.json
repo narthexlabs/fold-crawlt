@@ -55,8 +55,8 @@
   {
    "category": "calendar",
    "url": "https://saintsharbelchurch.org/mec-calendar/",
-   "status": 200,
-   "class": "ok"
+   "status": 502,
+   "class": "http_5xx"
   },
   {
    "category": "calendar",
@@ -69,6 +69,12 @@
    "url": "https://saintsharbelchurch.org/contact/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://saintsharbelchurch.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -152,7 +158,24 @@
    "confidence": "medium"
   }
  ],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "saintsharbelchurch.org:tribe_rest:1dea7842",
+   "type": "tribe_rest",
+   "platform": "The Events Calendar (WordPress)",
+   "url": "https://saintsharbelchurch.org/wp-json/tribe/events/v1/events",
+   "page_url": "https://saintsharbelchurch.org/",
+   "label": null,
+   "status": "active",
+   "note": "The Events Calendar (WordPress) REST API",
+   "last_fetch": {
+    "status": 200,
+    "fetched_at": "2026-12-22T09:58:05+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "facebook": [
@@ -177,7 +200,7 @@
    "language": null,
    "raw": "Weekday Liturgy: 6:30pm Wednesday, Thursday and Friday",
    "source_url": "https://saintsharbelchurch.org/liturgies/",
-   "fetched_at": "2026-11-01T03:58:42+00:00",
+   "fetched_at": "2026-12-22T09:55:32+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -191,7 +214,7 @@
    "language": null,
    "raw": "Weekday Liturgy: 6:30pm Wednesday, Thursday and Friday",
    "source_url": "https://saintsharbelchurch.org/liturgies/",
-   "fetched_at": "2026-11-01T03:58:42+00:00",
+   "fetched_at": "2026-12-22T09:55:32+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -205,7 +228,7 @@
    "language": null,
    "raw": "Weekday Liturgy: 6:30pm Wednesday, Thursday and Friday",
    "source_url": "https://saintsharbelchurch.org/liturgies/",
-   "fetched_at": "2026-11-01T03:58:42+00:00",
+   "fetched_at": "2026-12-22T09:55:32+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -219,7 +242,7 @@
    "language": "English/Chaldean",
    "raw": "Saturday Liturgy: 5pm – Celebrated entirely in English and Aramaic",
    "source_url": "https://saintsharbelchurch.org/liturgies/",
-   "fetched_at": "2026-11-01T03:58:42+00:00",
+   "fetched_at": "2026-12-22T09:55:32+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -232,7 +255,7 @@
    "language": "English",
    "raw": "Sunday Liturgy: 11am – Celebrated in English, Arabic and Aramaic",
    "source_url": "https://saintsharbelchurch.org/liturgies/",
-   "fetched_at": "2026-11-01T03:58:42+00:00",
+   "fetched_at": "2026-12-22T09:55:32+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -240,7 +263,7 @@
   }
  ],
  "source_url": "https://saintsharbelchurch.org/",
- "fetched_at": "2026-11-01T03:59:04+00:00",
+ "fetched_at": "2026-12-22T09:56:32+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -268,8 +291,8 @@
   "fragment": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -303,6 +326,13 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:56:32+00:00",
+  "status": "ok",
+  "pages_read": 8,
+  "rows_before": 5,
+  "rows_confirmed": 5
  },
  "office_contact": {
   "email": null,
