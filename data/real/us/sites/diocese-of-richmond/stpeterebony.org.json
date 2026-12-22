@@ -30,12 +30,18 @@
   },
   {
    "category": "mass_times",
-   "url": "https://stpeterebony.org/sacraments/",
+   "url": "https://stpeterebony.org/announcements/schedule-of-masses-services-advent-and-christmas/",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "mass_times",
+   "url": "https://stpeterebony.org/sacraments/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
    "url": "https://stpeterebony.org/sacraments/reconciliation/",
    "status": 200,
    "class": "ok"
@@ -75,6 +81,12 @@
    "url": "https://stpeterebony.org/contact-us-directions/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://stpeterebony.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -99,8 +111,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "241f02ed1097",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T02:44:41+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:57:51+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -113,8 +125,8 @@
   ]
  },
  "bulletin": {
-  "url": "https://stpeterebony.org/wp-content/uploads/2026/10/SP_Bulletin_20261101.pdf",
-  "date": "2026-11-01",
+  "url": "https://stpeterebony.org/wp-content/uploads/2026/12/SP_Bulletin_20261213.pdf",
+  "date": "2026-12-13",
   "kind": "pdf",
   "text": "Open in new tab",
   "source_url": "https://stpeterebony.org/bulletins/"
@@ -127,7 +139,7 @@
    "language": null,
    "raw": "Confession is offered on first Saturday of the month at 4:30 pm or by appointment.",
    "source_url": "https://stpeterebony.org/sacraments/reconciliation/",
-   "fetched_at": "2026-11-01T02:02:33+00:00",
+   "fetched_at": "2026-12-22T09:54:53+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -135,7 +147,7 @@
   }
  ],
  "source_url": "http://www.stpeterebony.org/",
- "fetched_at": "2026-11-01T02:02:41+00:00",
+ "fetched_at": "2026-12-22T09:55:01+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -158,8 +170,8 @@
   "noise": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -192,5 +204,14 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:55:01+00:00",
+  "status": "ok",
+  "pages_read": 10,
+  "rows_before": 1,
+  "rows_confirmed": 1,
+  "rows_new_held": 1,
+  "held_because": "christmas"
  }
 }

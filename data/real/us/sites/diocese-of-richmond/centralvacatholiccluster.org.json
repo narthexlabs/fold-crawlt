@@ -28,7 +28,7 @@
  "final_url": "https://centralvacatholiccluster.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "timeout",
+ "robots_note": "ok",
  "pages": [
   {
    "category": "home",
@@ -39,38 +39,44 @@
   {
    "category": "mass_times",
    "url": "https://centralvacatholiccluster.org/mass-1",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "mass_times",
+   "url": "https://centralvacatholiccluster.org/christmas-office-schedule",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
    "url": "https://centralvacatholiccluster.org/sacraments-plus-1",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "ministries",
    "url": "https://centralvacatholiccluster.org/catholic-campus-ministry",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "bulletin",
    "url": "https://centralvacatholiccluster.org/bulletins",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "calendar",
    "url": "https://centralvacatholiccluster.org/calendar",
-   "status": null,
-   "class": "timeout"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "contact",
    "url": "https://centralvacatholiccluster.org/contact",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -81,15 +87,35 @@
  },
  "template": "generic-html:godaddy",
  "groups": [],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "centralvacatholiccluster.org:ics:0768116b",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": null,
+   "page_url": "https://centralvacatholiccluster.org/calendar",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/New_York",
+   "url_withheld": "calendar id is an e-mail address; not stored",
+   "feed_key": "0768116b2e1b",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:54:03+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {},
  "bulletin": {
-  "url": "https://centralvacatholiccluster.org/bulletins",
-  "date": null,
-  "kind": "page",
-  "text": "Bulletins",
-  "source_url": "https://centralvacatholiccluster.org/"
+  "url": "https://container.parishesonline.com/bulletins/14/0125/20261220B.pdf",
+  "date": "2026-12-20",
+  "kind": "lpi_pdf",
+  "text": "",
+  "source_url": "https://centralvacatholiccluster.org/bulletins"
  },
  "schedule_rows": [
   {
@@ -99,7 +125,7 @@
    "language": null,
    "raw": "Weekend Mass:: Sunday @ 11:00 am",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -112,7 +138,7 @@
    "language": "Spanish",
    "raw": "Weekly Mass Times: 5:00 pm Immaculate Heart of Mary ........ Readings in Spanish",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -125,7 +151,7 @@
    "language": null,
    "raw": "5:00 pm St. Theresa ......... Reconciliation 4:00 pm",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -138,7 +164,7 @@
    "language": null,
    "raw": "[Saint Theresa - (550)] Weekly Mass Times: 8:00 am St. Theresa ......... Reconciliation on Saturday",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -151,7 +177,7 @@
    "language": null,
    "raw": "Weekly Mass Times: 9:00 am Immaculate Heart of Mary ......... Reconciliation 8:30 am",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -164,7 +190,7 @@
    "language": null,
    "raw": "9:00 am Immaculate Heart of Mary ......... Reconciliation 8:30 am",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -177,7 +203,7 @@
    "language": null,
    "raw": "[Saint Theresa - (550)] Weekly Mass Times: 10:30 am St. Theresa .... Reconciliation on Saturday",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -190,7 +216,7 @@
    "language": null,
    "raw": "11:00 am Sacred Heart ......... Reconciliation 12:00 pm",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -203,7 +229,7 @@
    "language": null,
    "raw": "[Saint Theresa - (550)] 5:30 pm Mass & Adoration Tuesday St. Theresa, Farmville",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -216,7 +242,7 @@
    "language": null,
    "raw": "[Saint Theresa - (550)] 5:30 pm Mass Wednesday St. Theresa, Farmville (NEW)",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -229,7 +255,7 @@
    "language": null,
    "raw": "[Saint Theresa - (550)] 9:00 am Mass Thursday St. Theresa, Farmville",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -242,7 +268,7 @@
    "language": null,
    "raw": "[Saint Theresa - (550)] 9:00 am Mass Friday St. Theresa, Farmville (Adoration following)",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -255,7 +281,7 @@
    "language": null,
    "raw": "6:00 pm Mass on First Fridays, Immaculate Heart of Mary, Blackstone",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -268,7 +294,7 @@
    "language": null,
    "raw": "[Saint Theresa - (550)] 9:00 am Mass on First Saturdays, St. Theresa, Farmville",
    "source_url": "https://centralvacatholiccluster.org/",
-   "fetched_at": "2026-11-01T02:02:06+00:00",
+   "fetched_at": "2026-12-22T09:50:22+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -276,7 +302,7 @@
   }
  ],
  "source_url": "http://www.centralvacatholiccluster.org/",
- "fetched_at": "2026-11-01T02:03:38+00:00",
+ "fetched_at": "2026-12-22T09:50:29+00:00",
  "schedule_template": {
   "template": "godaddy",
   "version": "ca-sites/2",
@@ -297,8 +323,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -331,5 +357,14 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:50:29+00:00",
+  "status": "ok",
+  "pages_read": 8,
+  "rows_before": 14,
+  "rows_confirmed": 14,
+  "rows_new_held": 2,
+  "held_because": "christmas"
  }
 }

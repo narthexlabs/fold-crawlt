@@ -17,14 +17,14 @@
   "Richmond"
  ],
  "home_url": "https://staugustinerva.org/giving/",
- "final_url": "https://staugustinerva.org/giving/",
+ "final_url": "https://staugustinerva.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
  "robots_note": "ok",
  "pages": [
   {
    "category": "home",
-   "url": "https://staugustinerva.org/giving/",
+   "url": "https://staugustinerva.org/",
    "status": 200,
    "class": "ok"
   },
@@ -60,7 +60,7 @@
   },
   {
    "category": "bulletin",
-   "url": "https://staugustinerva.org/parish-information/bulletins/",
+   "url": "https://staugustinerva.org/bulletins/12-5-6-2026-bulletin/",
    "status": 200,
    "class": "ok"
   },
@@ -75,6 +75,12 @@
    "url": "https://staugustinerva.org/parish-information/contact-us-directions/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "adoration",
+   "url": "https://staugustinerva.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -200,7 +206,7 @@
    "type": "ics",
    "platform": "Google Calendar",
    "url": null,
-   "page_url": "https://staugustinerva.org/calendar/",
+   "page_url": "https://staugustinerva.org/",
    "label": null,
    "status": "active",
    "note": "Google Calendar public feed (embedded on page)",
@@ -208,8 +214,27 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "e29292a7b550",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T02:43:49+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:56:56+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  },
+  {
+   "feed_id": "staugustinerva.org:ics:5f671977",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": null,
+   "page_url": "https://staugustinerva.org/",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (embedded on page)",
+   "display_tz": "America/New_York",
+   "url_withheld": "calendar id is an e-mail address; not stored",
+   "feed_key": "5f6719774855",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:56:56+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -226,11 +251,11 @@
   ]
  },
  "bulletin": {
-  "url": "https://staugustinerva.org/wp-content/uploads/2026/10/Bulletin-10.25.26.pdf",
-  "date": "2026-10-25",
+  "url": "https://staugustinerva.org/wp-content/uploads/2026/12/Bulletin-12.6.26-4.pdf",
+  "date": "2026-12-06",
   "kind": "pdf",
   "text": "Open in new tab",
-  "source_url": "https://staugustinerva.org/parish-information/bulletins/"
+  "source_url": "https://staugustinerva.org/bulletins/12-5-6-2026-bulletin/"
  },
  "schedule_rows": [
   {
@@ -248,7 +273,7 @@
   }
  ],
  "source_url": "https://staugustinerva.org/giving/",
- "fetched_at": "2026-11-01T02:02:31+00:00",
+ "fetched_at": "2026-12-22T09:55:00+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -271,8 +296,8 @@
   "noise": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -296,5 +321,15 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:55:00+00:00",
+  "status": "ok",
+  "pages_read": 9,
+  "rows_before": 1,
+  "rows_confirmed": 0,
+  "rows_new_held": 11,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 1
  }
 }
