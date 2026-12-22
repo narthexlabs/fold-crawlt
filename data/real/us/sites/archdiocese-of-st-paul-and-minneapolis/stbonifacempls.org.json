@@ -41,12 +41,6 @@
    "class": "ok"
   },
   {
-   "category": "calendar",
-   "url": "https://stbonifacempls.org/special-events/german-dinner/",
-   "status": 200,
-   "class": "ok"
-  },
-  {
    "category": "contact",
    "url": "https://stbonifacempls.org/contact/",
    "status": 200,
@@ -67,6 +61,18 @@
   {
    "category": "bulletin",
    "url": "https://stbonifacempls.org/bulletin",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "confession",
+   "url": "https://stbonifacempls.org/reconciliation",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "adoration",
+   "url": "https://stbonifacempls.org/adoration",
    "status": 404,
    "class": "not_found"
   }
@@ -93,8 +99,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "caa6f92710e3",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T04:04:56+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:55:31+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -107,8 +113,8 @@
   ]
  },
  "bulletin": {
-  "url": "https://container.parishesonline.com/bulletins/02/0492/20260913B.pdf",
-  "date": "2026-09-13",
+  "url": "https://container.parishesonline.com/bulletins/02/0492/20261220B.pdf",
+  "date": "2026-12-20",
   "kind": "lpi_pdf",
   "text": "",
   "source_url": "https://stbonifacempls.org/"
@@ -121,7 +127,7 @@
    "language": null,
    "raw": "Regular Mass Schedule: Thursday 9:30 AM (At St. Maron’s Church 600 University Ave NE)",
    "source_url": "https://stbonifacempls.org/",
-   "fetched_at": "2026-11-01T03:58:01+00:00",
+   "fetched_at": "2026-12-22T09:49:43+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -134,7 +140,7 @@
    "language": null,
    "raw": "Saturday Vigil 4:00 PM",
    "source_url": "https://stbonifacempls.org/",
-   "fetched_at": "2026-11-01T03:58:01+00:00",
+   "fetched_at": "2026-12-22T09:49:43+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -155,7 +161,7 @@
   }
  ],
  "source_url": "https://stbonifacempls.org/",
- "fetched_at": "2026-11-01T03:58:18+00:00",
+ "fetched_at": "2026-12-22T09:49:53+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -176,8 +182,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -201,6 +207,14 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:49:53+00:00",
+  "status": "ok",
+  "pages_read": 4,
+  "rows_before": 3,
+  "rows_confirmed": 2,
+  "rows_kept_unconfirmed": 1
  },
  "office_contact": {
   "email": null,

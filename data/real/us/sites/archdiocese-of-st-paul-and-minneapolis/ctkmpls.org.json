@@ -20,7 +20,7 @@
  "final_url": "https://www.ctkmpls.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "ok",
+ "robots_note": "timeout",
  "pages": [
   {
    "category": "home",
@@ -41,6 +41,18 @@
    "class": "ok"
   },
   {
+   "category": "confession",
+   "url": "https://www.ctkmpls.org/sacraments",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "liturgy",
+   "url": "https://www.ctkmpls.org/christmas",
+   "status": 200,
+   "class": "ok"
+  },
+  {
    "category": "ministries",
    "url": "https://www.ctkmpls.org/adult-faith-formation",
    "status": 200,
@@ -55,12 +67,6 @@
   {
    "category": "contact",
    "url": "https://www.ctkmpls.org/contact",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "confession",
-   "url": "https://www.ctkmpls.org/sacraments",
    "status": 200,
    "class": "ok"
   }
@@ -141,8 +147,8 @@
    "url_withheld": "calendar id is an e-mail address; not stored",
    "feed_key": "1eb109e3d966",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-01T04:02:46+00:00",
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:54:04+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -208,7 +214,7 @@
    "language": null,
    "raw": "Weekday Mass: Wednesday & Friday at 9:15 AM",
    "source_url": "https://www.ctkmpls.org/mass-times",
-   "fetched_at": "2026-11-01T03:58:06+00:00",
+   "fetched_at": "2026-12-22T09:49:57+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -222,7 +228,7 @@
    "language": null,
    "raw": "Weekday Mass: Wednesday & Friday at 9:15 AM",
    "source_url": "https://www.ctkmpls.org/mass-times",
-   "fetched_at": "2026-11-01T03:58:06+00:00",
+   "fetched_at": "2026-12-22T09:49:57+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -236,7 +242,7 @@
    "language": null,
    "raw": "Weekday Mass: Tuesday & Thursday at 8 a.m.",
    "source_url": "https://www.ctkmpls.org/mass-times",
-   "fetched_at": "2026-11-01T03:58:06+00:00",
+   "fetched_at": "2026-12-22T09:49:57+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -250,7 +256,7 @@
    "language": null,
    "raw": "Weekday Mass: Tuesday & Thursday at 8 a.m.",
    "source_url": "https://www.ctkmpls.org/mass-times",
-   "fetched_at": "2026-11-01T03:58:06+00:00",
+   "fetched_at": "2026-12-22T09:49:57+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -290,7 +296,7 @@
    "language": null,
    "raw": "Christmas Eve: Mass will be celebrated on Thursday, December: 4:30 p.m. at Christ the King",
    "source_url": "https://www.ctkmpls.org/mass-times",
-   "fetched_at": "2026-11-01T03:58:06+00:00",
+   "fetched_at": "2026-12-22T09:49:57+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -332,7 +338,7 @@
    "language": null,
    "raw": "Christmas Day: Mass will be celebrated on Friday, December 2: 9 a.m. at Christ the King",
    "source_url": "https://www.ctkmpls.org/mass-times",
-   "fetched_at": "2026-11-01T03:58:06+00:00",
+   "fetched_at": "2026-12-22T09:49:57+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -359,8 +365,8 @@
    "time": "15:30-16:00",
    "language": null,
    "raw": "reconciliation: Saturdays from 3:30 - 4 p.m. (at the parish where the Saturday Vigil Mass is celebrated that weekend).",
-   "source_url": "https://www.ctkmpls.org/",
-   "fetched_at": "2026-11-01T03:58:03+00:00",
+   "source_url": "https://www.ctkmpls.org/sacraments",
+   "fetched_at": "2026-12-22T09:49:58+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -368,7 +374,7 @@
   }
  ],
  "source_url": "http://ctkmpls.org/",
- "fetched_at": "2026-11-01T03:58:12+00:00",
+ "fetched_at": "2026-12-22T09:50:03+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -395,8 +401,8 @@
   "unmatched": 2
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -429,6 +435,14 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:50:03+00:00",
+  "status": "ok",
+  "pages_read": 8,
+  "rows_before": 15,
+  "rows_confirmed": 7,
+  "rows_kept_unconfirmed": 8
  },
  "office_contact": {
   "email": "parishoffice@ctkmpls.org",
