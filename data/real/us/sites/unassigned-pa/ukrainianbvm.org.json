@@ -72,25 +72,6 @@
  "groups": [],
  "calendar_feeds": [
   {
-   "feed_id": "ukrainianbvm.org:ics:4d5b26af",
-   "type": "ics",
-   "platform": "Google Calendar",
-   "url": null,
-   "page_url": "https://www.ukrainianbvm.org/",
-   "label": null,
-   "status": "active",
-   "note": "Google Calendar public feed (embedded on page)",
-   "display_tz": "America/New_York",
-   "url_withheld": "calendar id is an e-mail address; not stored",
-   "feed_key": "4d5b26af8d1c",
-   "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:27:49+00:00",
-    "events_in_window": 0,
-    "kept": 0
-   }
-  },
-  {
    "feed_id": "ukrainianbvm.org:tribe_rest:9b873c95",
    "type": "tribe_rest",
    "platform": "The Events Calendar (WordPress)",
@@ -130,8 +111,8 @@
    "time": "17:00",
    "language": "English",
    "raw": "Divine Liturgy Schedule: Saturday, 5:00 PM – English",
-   "source_url": "https://www.ukrainianbvm.org/",
-   "fetched_at": "2026-11-01T20:25:39+00:00",
+   "source_url": "https://www.ukrainianbvm.org/contact/",
+   "fetched_at": "2026-11-01T20:25:43+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -143,8 +124,8 @@
    "time": "09:00",
    "language": null,
    "raw": "Divine Liturgy Schedule: Sunday 9:00 AM – Ukrainian",
-   "source_url": "https://www.ukrainianbvm.org/",
-   "fetched_at": "2026-11-01T20:25:39+00:00",
+   "source_url": "https://www.ukrainianbvm.org/contact/",
+   "fetched_at": "2026-11-01T20:25:43+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -156,8 +137,8 @@
    "time": "10:30",
    "language": null,
    "raw": "Divine Liturgy Schedule: Sunday 10:30 AM – Ukrainian (Choir)",
-   "source_url": "https://www.ukrainianbvm.org/",
-   "fetched_at": "2026-11-01T20:25:39+00:00",
+   "source_url": "https://www.ukrainianbvm.org/contact/",
+   "fetched_at": "2026-11-01T20:25:43+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -165,7 +146,7 @@
   }
  ],
  "source_url": "https://www.ukrainianbvm.org/",
- "fetched_at": "2026-11-01T20:25:44+00:00",
+ "fetched_at": "2026-12-22T09:47:19+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -202,14 +183,24 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:47:15+00:00",
+  "status": "ok",
+  "pages_read": 2,
+  "rows_before": 3,
+  "rows_confirmed": 3
  },
  "office_contact": {
   "email": null,
@@ -221,8 +212,5 @@
   },
   "fetched_at": "2026-11-01T20:25:43+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

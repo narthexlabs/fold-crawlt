@@ -40,9 +40,9 @@
   },
   {
    "category": "mass_times",
-   "url": "http://saintstanislauspncc.org/info",
-   "status": null,
-   "class": "dns"
+   "url": "https://saintstanislauspncc.org/info/",
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "ministries",
@@ -63,10 +63,28 @@
    "class": "ok"
   },
   {
+   "category": "bulletin",
+   "url": "https://saintstanislauspncc.org/info/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
    "category": "contact",
    "url": "https://saintstanislauspncc.org/contact-2/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://saintstanislauspncc.org/reconciliation/",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "adoration",
+   "url": "https://saintstanislauspncc.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -223,7 +241,7 @@
    "language": null,
    "raw": "Sunday Mass Times: 4:00 pm - Cathedral Chapel",
    "source_url": "https://saintstanislauspncc.org/",
-   "fetched_at": "2026-11-01T02:16:27+00:00",
+   "fetched_at": "2026-12-22T09:47:15+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -236,7 +254,7 @@
    "language": null,
    "raw": "The Traditional Holy Mass. We welcome all members and visito: 9:30AM Sunday",
    "source_url": "https://saintstanislauspncc.org/info/",
-   "fetched_at": "2026-11-01T02:16:28+00:00",
+   "fetched_at": "2026-12-22T09:47:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -249,7 +267,7 @@
    "language": null,
    "raw": "The Comptemporary Holy Mass. We welcome all members and visi: 11:15AM Sunday",
    "source_url": "https://saintstanislauspncc.org/info/",
-   "fetched_at": "2026-11-01T02:16:28+00:00",
+   "fetched_at": "2026-12-22T09:47:16+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -270,7 +288,7 @@
   }
  ],
  "source_url": "http://saintstanislauspncc.org/",
- "fetched_at": "2026-11-01T02:16:34+00:00",
+ "fetched_at": "2026-12-22T09:47:25+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -297,8 +315,8 @@
   "sentence": 1
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -320,5 +338,15 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:47:25+00:00",
+  "status": "ok",
+  "pages_read": 8,
+  "rows_before": 4,
+  "rows_confirmed": 3,
+  "rows_new_held": 2,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 1
  }
 }

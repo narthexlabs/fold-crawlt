@@ -55,6 +55,12 @@
    "url": "https://protectionofthebvm.org/adoration/",
    "status": 404,
    "class": "not_found"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://protectionofthebvm.org/come-see/",
+   "status": 200,
+   "class": "ok"
   }
  ],
  "cms_guess": {
@@ -77,13 +83,27 @@
    "note": "The Events Calendar (WordPress) REST API",
    "last_fetch": {
     "status": 200,
-    "fetched_at": "2026-11-02T23:26:31+00:00",
-    "events_in_window": 0,
-    "kept": 0
+    "fetched_at": "2026-12-22T09:50:20+00:00",
+    "events_in_window": 1,
+    "kept": 1
    }
   }
  ],
- "events": [],
+ "events": [
+  {
+   "id": "75147fe0f58fb40b",
+   "title": "Christmas Divine Liturgy",
+   "start": "2026-12-25T10:00:00-05:00",
+   "end": "2026-12-25T11:00:00-05:00",
+   "all_day": false,
+   "location": "Holy Protection of the Mother of God, Revloc PA",
+   "category": "liturgy",
+   "recurring": false,
+   "source_url": "https://protectionofthebvm.org/event/christmas-divine-liturgy-5/",
+   "feed_id": "protectionofthebvm.org:tribe_rest:a074fb6c",
+   "fetched_at": "2026-12-22T09:50:20+00:00"
+  }
+ ],
  "social": {
   "facebook": [
    "https://www.facebook.com/protectionofthebvm"
@@ -98,7 +118,7 @@
    "language": null,
    "raw": "11:00 AM — Divine Liturgy",
    "source_url": "https://protectionofthebvm.org/",
-   "fetched_at": "2026-11-01T20:25:06+00:00",
+   "fetched_at": "2026-12-22T09:47:15+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -106,7 +126,7 @@
   }
  ],
  "source_url": "https://protectionofthebvm.org/",
- "fetched_at": "2026-11-01T20:25:10+00:00",
+ "fetched_at": "2026-12-22T09:47:18+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -139,14 +159,24 @@
  "has_sunday": true,
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
-  "in_window": 0,
-  "kept_after_privacy": 0,
-  "stored": 0,
-  "liturgy_and_confession_instances_total": 0,
+  "in_window": 1,
+  "kept_after_privacy": 1,
+  "stored": 1,
+  "liturgy_and_confession_instances_total": 1,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:47:13+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 1,
+  "rows_confirmed": 1
  },
  "office_contact": {
   "email": null,
@@ -159,8 +189,5 @@
   },
   "fetched_at": "2026-11-01T20:25:09+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }

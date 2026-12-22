@@ -161,7 +161,7 @@
    "note": "The Events Calendar (WordPress) REST API",
    "last_fetch": {
     "status": 200,
-    "fetched_at": "2026-11-02T23:26:19+00:00",
+    "fetched_at": "2026-12-22T09:50:11+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -176,8 +176,8 @@
    "status": "active",
    "note": "All-in-One Event Calendar export (WordPress)",
    "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:26:19+00:00",
+    "status": 200,
+    "fetched_at": "2026-12-22T09:50:14+00:00",
     "events_in_window": 0,
     "kept": 0
    }
@@ -208,7 +208,7 @@
    "language": null,
    "raw": "Sunday Divine Liturgy 8:15A.M. and 10:00A.M.",
    "source_url": "https://mykhailivka.org/schedule/",
-   "fetched_at": "2026-11-01T20:25:08+00:00",
+   "fetched_at": "2026-12-22T09:47:16+00:00",
    "needs_review": true,
    "review_reason": "weekend_rescue"
   },
@@ -219,7 +219,7 @@
    "language": null,
    "raw": "Sunday Divine Liturgy 8:15A.M. and 10:00A.M.",
    "source_url": "https://mykhailivka.org/schedule/",
-   "fetched_at": "2026-11-01T20:25:08+00:00",
+   "fetched_at": "2026-12-22T09:47:16+00:00",
    "needs_review": true,
    "review_reason": "weekend_rescue"
   },
@@ -230,13 +230,13 @@
    "language": null,
    "raw": "Saturday at 6:00P.M.",
    "source_url": "https://mykhailivka.org/schedule/",
-   "fetched_at": "2026-11-01T20:25:08+00:00",
+   "fetched_at": "2026-12-22T09:47:16+00:00",
    "needs_review": true,
    "review_reason": "weekend_rescue"
   }
  ],
  "source_url": "https://mykhailivka.org/",
- "fetched_at": "2026-11-01T20:25:25+00:00",
+ "fetched_at": "2026-12-22T09:47:23+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -275,14 +275,24 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:47:14+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 3,
+  "rows_confirmed": 3
  },
  "office_contact": {
   "email": "parish@mykhailivka.org",
@@ -296,8 +306,5 @@
   },
   "fetched_at": "2026-11-01T20:25:23+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
