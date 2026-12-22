@@ -15,28 +15,34 @@
   "Pompano Beach"
  ],
  "home_url": "http://www.polishchurch.com/",
- "final_url": "https://www.polishchurch.com/",
+ "final_url": "https://polishchurch.com/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
  "robots_note": "ok",
  "pages": [
   {
    "category": "home",
-   "url": "https://www.polishchurch.com/",
+   "url": "https://polishchurch.com/",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://polishchurch.com/index.php/duszpasterstwo/msze-swiete-i-nabozenstwa",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "ministries",
-   "url": "https://www.polishchurch.com/index.php/duszpasterstwo/wspolnoty/ministranci",
+   "url": "https://polishchurch.com/index.php/duszpasterstwo/wspolnoty/ministranci",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "contact",
-   "url": "https://www.polishchurch.com/index.php?Itemid=105",
-   "status": null,
-   "class": "error:TooManyRedirects"
+   "url": "https://polishchurch.com/index.php/pages/404-page",
+   "status": 500,
+   "class": "http_5xx"
   }
  ],
  "cms_guess": {
@@ -53,7 +59,7 @@
  "bulletin": null,
  "schedule_rows": [],
  "source_url": "http://www.polishchurch.com/",
- "fetched_at": "2026-11-01T02:18:19+00:00",
+ "fetched_at": "2026-12-22T09:54:54+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -76,8 +82,8 @@
   "unmatched": 2
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -99,5 +105,14 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:54:54+00:00",
+  "status": "ok",
+  "pages_read": 3,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 6,
+  "held_because": "christmas"
  }
 }
