@@ -20,13 +20,31 @@
  "final_url": "https://www.sfdslg.org/",
  "crawl_status": "ok",
  "crawl_env": "sandbox",
- "robots_note": "not_found",
+ "robots_note": "conn_error",
  "pages": [
   {
    "category": "home",
    "url": "https://www.sfdslg.org/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "mass_times",
+   "url": "https://sfdslg.org/parish",
+   "status": null,
+   "class": "conn_error"
+  },
+  {
+   "category": "confession",
+   "url": "https://www.sfdslg.org/reconciliation/",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "adoration",
+   "url": "https://www.sfdslg.org/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -43,7 +61,7 @@
  "bulletin": null,
  "schedule_rows": [],
  "source_url": "http://www.sfdslg.org/",
- "fetched_at": "2026-11-01T02:00:13+00:00",
+ "fetched_at": "2026-12-22T09:49:04+00:00",
  "schedule_template": {
   "template": "wordpress",
   "version": "ca-sites/2",
@@ -64,8 +82,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -87,5 +105,12 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:49:04+00:00",
+  "status": "ok",
+  "pages_read": 1,
+  "rows_before": 0,
+  "rows_confirmed": 0
  }
 }

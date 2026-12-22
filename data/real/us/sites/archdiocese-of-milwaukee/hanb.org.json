@@ -36,7 +36,13 @@
   },
   {
    "category": "mass_times",
-   "url": "https://www.hanb.org/sacraments",
+   "url": "https://www.hanb.org/advent",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://www.hanb.org/reconciliation",
    "status": 200,
    "class": "ok"
   },
@@ -67,12 +73,6 @@
   {
    "category": "calendar",
    "url": "https://www.hanb.org/parish-events",
-   "status": 200,
-   "class": "ok"
-  },
-  {
-   "category": "confession",
-   "url": "https://www.hanb.org/reconciliation",
    "status": 200,
    "class": "ok"
   }
@@ -292,8 +292,8 @@
    "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=hanb&jsenabled=0",
    "page_url": "https://www.hanb.org/",
    "label": null,
-   "status": "no_public_feed",
-   "note": "CalendarWiz calendar: no feed link found"
+   "status": "blocked",
+   "note": "CalendarWiz calendar: HTTP robots_disallowed"
   }
  ],
  "events": [],
@@ -342,8 +342,8 @@
    "time": "17:00-18:00",
    "language": null,
    "raw": "The Sacrament of Reconciliation is offered every Wednesday, from 5:00 - 6:00 PM in the Welcome Center, Timothy conference room.",
-   "source_url": "https://www.hanb.org/sacraments",
-   "fetched_at": "2026-11-01T01:59:54+00:00",
+   "source_url": "https://www.hanb.org/reconciliation",
+   "fetched_at": "2026-12-22T09:49:01+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -351,7 +351,7 @@
   }
  ],
  "source_url": "http://www.hanb.org/",
- "fetched_at": "2026-11-01T02:00:00+00:00",
+ "fetched_at": "2026-12-22T09:49:06+00:00",
  "schedule_template": {
   "template": "wix",
   "version": "ca-sites/2",
@@ -379,8 +379,8 @@
   "noise": 2
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -413,5 +413,14 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:49:06+00:00",
+  "status": "ok",
+  "pages_read": 9,
+  "rows_before": 1,
+  "rows_confirmed": 1,
+  "rows_new_held": 8,
+  "held_because": "christmas"
  }
 }

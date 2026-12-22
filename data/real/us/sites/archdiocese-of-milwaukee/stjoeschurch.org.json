@@ -30,25 +30,31 @@
   },
   {
    "category": "mass_times",
-   "url": "https://www.stjoeschurch.org/sacraments",
+   "url": "https://www.stjoeschurch.org/mass-times-popup",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "mass_times",
-   "url": "https://www.stjoeschurch.org/events/11/2026/",
+   "url": "https://www.stjoeschurch.org/im-new-here",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "confession",
+   "url": "https://www.stjoeschurch.org/sacraments",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "bulletin",
-   "url": "https://www.stjoeschurch.org/publications",
+   "url": "https://www.stjoeschurch.org/bulletin",
    "status": 200,
    "class": "ok"
   },
   {
    "category": "calendar",
-   "url": "https://www.stjoeschurch.org/events",
+   "url": "https://www.stjoeschurch.org/calendar",
    "status": 200,
    "class": "ok"
   },
@@ -65,7 +71,26 @@
  },
  "template": "generic-html:unknown",
  "groups": [],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "stjoeschurch.org:ics:85a2a69a",
+   "type": "ics",
+   "platform": "Google Calendar",
+   "url": null,
+   "page_url": "https://www.stjoeschurch.org/calendar",
+   "label": null,
+   "status": "active",
+   "note": "Google Calendar public feed (website-builder widget)",
+   "url_withheld": "calendar id is an e-mail address; not stored",
+   "feed_key": "85a2a69a46b6",
+   "last_fetch": {
+    "status": "robots_disallowed",
+    "fetched_at": "2026-12-22T09:52:58+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {
   "facebook": [
@@ -79,11 +104,11 @@
   ]
  },
  "bulletin": {
-  "url": "https://container.parishesonline.com/bulletins/01/1731/20261101B.pdf",
-  "date": "2026-11-01",
-  "kind": "lpi_pdf",
-  "text": "",
-  "source_url": "https://www.stjoeschurch.org/publications"
+  "url": "https://www.4lpi.com/weconnect-sponsorship-advertising-form",
+  "date": null,
+  "kind": "lpi",
+  "text": "Visit Website",
+  "source_url": "https://www.stjoeschurch.org/"
  },
  "schedule_rows": [
   {
@@ -93,7 +118,7 @@
    "language": null,
    "raw": "Weekday Mass is held on Wednesdays at 8 AM; Reconcilliation to follow Mass; Adoration of the Blessed Sacrament will be held the third Wednesday of the month, following Mass.",
    "source_url": "https://www.stjoeschurch.org/",
-   "fetched_at": "2026-11-01T02:00:22+00:00",
+   "fetched_at": "2026-12-22T09:49:54+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -106,7 +131,7 @@
    "language": null,
    "raw": "Saturday Vigil Mass (November thru April) (4:00 PM) is live-streamed on Facebook;",
    "source_url": "https://www.stjoeschurch.org/",
-   "fetched_at": "2026-11-01T02:00:22+00:00",
+   "fetched_at": "2026-12-22T09:49:54+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -118,8 +143,8 @@
    "time": "10:30",
    "language": null,
    "raw": "Sunday Mass is at 10:30 AM",
-   "source_url": "https://www.stjoeschurch.org/",
-   "fetched_at": "2026-11-01T02:00:22+00:00",
+   "source_url": "https://www.stjoeschurch.org/im-new-here",
+   "fetched_at": "2026-12-22T09:49:56+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -153,7 +178,7 @@
   }
  ],
  "source_url": "http://www.stjoeschurch.org/",
- "fetched_at": "2026-11-01T02:01:12+00:00",
+ "fetched_at": "2026-12-22T09:50:01+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -182,8 +207,8 @@
   "unmatched": 2
  },
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -207,5 +232,15 @@
   ],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:50:01+00:00",
+  "status": "ok",
+  "pages_read": 7,
+  "rows_before": 5,
+  "rows_confirmed": 3,
+  "rows_new_held": 3,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 2
  }
 }
