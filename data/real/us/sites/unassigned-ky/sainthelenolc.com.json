@@ -27,6 +27,36 @@
    "url": "https://sainthelenolc.com/",
    "status": 200,
    "class": "ok"
+  },
+  {
+   "category": "bulletin",
+   "url": "https://sainthelenolc.com/?page_id=14",
+   "status": 200,
+   "class": "ok"
+  },
+  {
+   "category": "calendar",
+   "url": "https://sainthelenolc.com/?page_id=720",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "contact",
+   "url": "https://sainthelenolc.com/?page_id=557",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "confession",
+   "url": "https://sainthelenolc.com/reconciliation/",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "adoration",
+   "url": "https://sainthelenolc.com/adoration/",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -35,13 +65,36 @@
  },
  "template": "generic-html:unknown",
  "groups": [],
- "calendar_feeds": [],
+ "calendar_feeds": [
+  {
+   "feed_id": "sainthelenolc.com:tribe_rest:b9f131be",
+   "type": "tribe_rest",
+   "platform": "The Events Calendar (WordPress)",
+   "url": "https://sainthelenolc.com/wp-json/tribe/events/v1/events",
+   "page_url": "https://sainthelenolc.com/",
+   "label": null,
+   "status": "active",
+   "note": "The Events Calendar (WordPress) REST API",
+   "last_fetch": {
+    "status": 200,
+    "fetched_at": "2026-12-22T10:02:01+00:00",
+    "events_in_window": 0,
+    "kept": 0
+   }
+  }
+ ],
  "events": [],
  "social": {},
- "bulletin": null,
+ "bulletin": {
+  "url": "https://sainthelenolc.com/wp-content/uploads/2026/12/December-20-2026-bulletin-of-StHelenOLC-Bulletin-.pdf",
+  "date": "2026-12-20",
+  "kind": "pdf",
+  "text": "_December 20, 2026 bulletin of StHelenOLC Bulletin",
+  "source_url": "https://sainthelenolc.com/"
+ },
  "schedule_rows": [],
  "source_url": "https://sainthelenolc.com/",
- "fetched_at": "2026-11-01T09:04:58+00:00",
+ "fetched_at": "2026-12-22T09:57:53+00:00",
  "schedule_template": {
   "template": "generic_strict",
   "version": "ca-sites/2",
@@ -63,8 +116,8 @@
  "has_sunday": false,
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-01",
-  "window_end_exclusive": "2027-01-30",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -86,5 +139,14 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:57:53+00:00",
+  "status": "ok",
+  "pages_read": 4,
+  "rows_before": 0,
+  "rows_confirmed": 0,
+  "rows_new_held": 4,
+  "held_because": "christmas"
  }
 }
