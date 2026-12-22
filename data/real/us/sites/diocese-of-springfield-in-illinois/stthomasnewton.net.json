@@ -96,20 +96,14 @@
  ],
  "calendar_feeds": [
   {
-   "feed_id": "stthomasnewton.net:ics:db240c5a",
-   "type": "ics",
+   "feed_id": "stthomasnewton.net:ccb_page:61b14d81",
+   "type": "ccb_page",
    "platform": "CCB / Pushpay ChMS",
-   "url": "https://dio.ccbchurch.com/w_calendar_sub.ics",
+   "url": "https://dio.ccbchurch.com/goto/events/public",
    "page_url": "https://www.stthomasnewton.net/",
    "label": null,
-   "status": "active",
-   "note": "CCB public calendar iCal",
-   "last_fetch": {
-    "status": "parse_error:ModuleNotFoundError",
-    "fetched_at": "2026-11-02T23:33:24+00:00",
-    "events_in_window": 0,
-    "kept": 0
-   }
+   "status": "blocked",
+   "note": "CCB public events page: HTTP robots_disallowed"
   }
  ],
  "events": [],
@@ -134,7 +128,7 @@
    "language": null,
    "raw": "Reconciliation Schedule: 8:00-9:00 a.m. Saturdays",
    "source_url": "https://www.stthomasnewton.net/",
-   "fetched_at": "2026-11-01T17:21:29+00:00",
+   "fetched_at": "2026-12-22T09:56:06+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -147,7 +141,7 @@
    "language": null,
    "raw": "Reconciliation Schedule: 3:30-4:00 p.m. Saturdays",
    "source_url": "https://www.stthomasnewton.net/",
-   "fetched_at": "2026-11-01T17:21:29+00:00",
+   "fetched_at": "2026-12-22T09:56:06+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -202,7 +196,7 @@
    "language": null,
    "raw": "9:00 a.m. - Rosary at St. Thomas",
    "source_url": "https://www.stthomasnewton.net/",
-   "fetched_at": "2026-11-01T17:21:29+00:00",
+   "fetched_at": "2026-12-22T09:56:06+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -215,7 +209,7 @@
    "language": null,
    "raw": "Wednesday: 8:30 a.m. School Mass",
    "source_url": "https://www.stthomasnewton.net/",
-   "fetched_at": "2026-11-01T17:21:29+00:00",
+   "fetched_at": "2026-12-22T09:56:06+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -228,7 +222,7 @@
    "language": null,
    "raw": "Friday: 8:30 a.m. Mass",
    "source_url": "https://www.stthomasnewton.net/",
-   "fetched_at": "2026-11-01T17:21:29+00:00",
+   "fetched_at": "2026-12-22T09:56:06+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -241,7 +235,7 @@
    "language": null,
    "raw": "Saturday: 4:30 p.m. Mass",
    "source_url": "https://www.stthomasnewton.net/",
-   "fetched_at": "2026-11-01T17:21:29+00:00",
+   "fetched_at": "2026-12-22T09:56:06+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -254,7 +248,7 @@
    "language": null,
    "raw": "Sunday: 7:00 a.m. Mass",
    "source_url": "https://www.stthomasnewton.net/",
-   "fetched_at": "2026-11-01T17:21:29+00:00",
+   "fetched_at": "2026-12-22T09:56:06+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "high",
@@ -267,7 +261,7 @@
    "language": null,
    "raw": "10:00 a.m. Mass",
    "source_url": "https://www.stthomasnewton.net/",
-   "fetched_at": "2026-11-01T17:21:29+00:00",
+   "fetched_at": "2026-12-22T09:56:06+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -275,7 +269,7 @@
   }
  ],
  "source_url": "https://www.stthomasnewton.net/",
- "fetched_at": "2026-11-01T17:21:32+00:00",
+ "fetched_at": "2026-12-22T09:56:06+00:00",
  "topup": {
   "kinds": [
    "adoration",
@@ -314,14 +308,27 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-11-02",
-  "window_end_exclusive": "2027-01-31",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
   "stored": 0,
   "liturgy_and_confession_instances_total": 0,
   "excluded_by_reason": {}
+ },
+ "privacy": {
+  "screened_by": "ingest/public/privacy.py screen()"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:56:05+00:00",
+  "status": "ok",
+  "pages_read": 1,
+  "rows_before": 11,
+  "rows_confirmed": 8,
+  "rows_new_held": 3,
+  "held_because": "christmas",
+  "rows_kept_unconfirmed": 3
  },
  "office_contact": {
   "email": "parishoffice@stthomasnewton.net",
@@ -334,8 +341,5 @@
   },
   "fetched_at": "2026-11-01T17:21:29+00:00",
   "kind": "parish office (institutional contact; named people's e-mails and phones are never kept)"
- },
- "privacy": {
-  "screened_by": "ingest/public/privacy.py screen()"
  }
 }
