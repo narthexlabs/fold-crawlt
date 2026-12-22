@@ -37,20 +37,20 @@
   {
    "category": "mass_times",
    "url": "https://stfrancistorwaco.org/liturgical-ministries-1",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "ministries",
    "url": "https://stfrancistorwaco.org/organizations",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "ministries",
    "url": "https://stfrancistorwaco.org/faith-formation",
-   "status": null,
-   "class": "conn_error"
+   "status": 200,
+   "class": "ok"
   },
   {
    "category": "contact",
@@ -61,14 +61,26 @@
   {
    "category": "bulletin",
    "url": "https://stfrancistorwaco.org/bulletins",
-   "status": null,
-   "class": "conn_error"
+   "status": 404,
+   "class": "not_found"
   },
   {
    "category": "bulletin",
    "url": "https://stfrancistorwaco.org/bulletin",
-   "status": null,
-   "class": "conn_error"
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "confession",
+   "url": "https://stfrancistorwaco.org/reconciliation",
+   "status": 404,
+   "class": "not_found"
+  },
+  {
+   "category": "adoration",
+   "url": "https://stfrancistorwaco.org/adoration",
+   "status": 404,
+   "class": "not_found"
   }
  ],
  "cms_guess": {
@@ -104,7 +116,7 @@
    "language": "Spanish",
    "raw": "Regular Mass Schedule: Saturday: 7:00 pm Spanish",
    "source_url": "https://stfrancistorwaco.org/mass-times",
-   "fetched_at": "2026-11-01T03:03:50+00:00",
+   "fetched_at": "2026-12-22T09:47:56+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -117,7 +129,7 @@
    "language": "Spanish",
    "raw": "Regular Mass Schedule: Sunday: 8:00 am Spanish",
    "source_url": "https://stfrancistorwaco.org/mass-times",
-   "fetched_at": "2026-11-01T03:03:50+00:00",
+   "fetched_at": "2026-12-22T09:47:56+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -130,7 +142,7 @@
    "language": "English",
    "raw": "Regular Mass Schedule: 10:30 am English",
    "source_url": "https://stfrancistorwaco.org/mass-times",
-   "fetched_at": "2026-11-01T03:03:50+00:00",
+   "fetched_at": "2026-12-22T09:47:56+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -143,7 +155,7 @@
    "language": "Spanish",
    "raw": "Regular Mass Schedule: 12:00 pm Spanish",
    "source_url": "https://stfrancistorwaco.org/mass-times",
-   "fetched_at": "2026-11-01T03:03:50+00:00",
+   "fetched_at": "2026-12-22T09:47:56+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "low",
@@ -156,7 +168,7 @@
    "language": "Spanish",
    "raw": "Regular Mass Schedule: Tuesday: 7:00 pm Spanish",
    "source_url": "https://stfrancistorwaco.org/mass-times",
-   "fetched_at": "2026-11-01T03:03:50+00:00",
+   "fetched_at": "2026-12-22T09:47:56+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -169,7 +181,7 @@
    "language": "Bilingual",
    "raw": "Regular Mass Schedule: Wednesday: 7:00 pm Bilingual",
    "source_url": "https://stfrancistorwaco.org/mass-times",
-   "fetched_at": "2026-11-01T03:03:50+00:00",
+   "fetched_at": "2026-12-22T09:47:56+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -182,7 +194,7 @@
    "language": "Spanish",
    "raw": "Regular Mass Schedule: Thursday: 12:00 pm Spanish",
    "source_url": "https://stfrancistorwaco.org/mass-times",
-   "fetched_at": "2026-11-01T03:03:50+00:00",
+   "fetched_at": "2026-12-22T09:47:56+00:00",
    "needs_review": false,
    "review_reason": null,
    "confidence": "medium",
@@ -190,7 +202,7 @@
   }
  ],
  "source_url": "https://stfrancistorwaco.org/",
- "fetched_at": "2026-11-01T03:05:04+00:00",
+ "fetched_at": "2026-12-22T09:48:04+00:00",
  "schedule_template": {
   "template": "godaddy",
   "version": "ca-sites/2",
@@ -215,8 +227,8 @@
  },
  "groups_dropped": {},
  "event_counts": {
-  "window_start": "2026-10-31",
-  "window_end_exclusive": "2027-01-29",
+  "window_start": "2026-12-22",
+  "window_end_exclusive": "2027-03-22",
   "days": 90,
   "in_window": 0,
   "kept_after_privacy": 0,
@@ -238,5 +250,12 @@
   "found": [],
   "rows_added": 0,
   "mode": "merge"
+ },
+ "refresh": {
+  "at": "2026-12-22T09:48:04+00:00",
+  "status": "ok",
+  "pages_read": 6,
+  "rows_before": 7,
+  "rows_confirmed": 7
  }
 }
