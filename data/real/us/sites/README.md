@@ -250,10 +250,10 @@ From a clean clone: `bash scripts/us/sites_chunk.sh` (pull, 100 minutes over the
 | unassigned-id | 22 | 39 | 23 | 6 | 2 | 8 | 0 |
 | diocese-of-alexandria | 21 | 21 | 10 | 6 | 0 | 5 | 0 |
 | diocese-of-gallup | 18 | 18 | 15 | 2 | 0 | 1 | 0 |
+| unassigned-xx | 18 | 1 | 0 | 0 | 0 | 1 | 0 |
 | diocese-of-fairbanks | 17 | 18 | 6 | 6 | 0 | 5 | 1 |
 | unassigned-nc | 17 | 23 | 14 | 0 | 0 | 9 | 0 |
 | unassigned-nv | 17 | 51 | 27 | 19 | 0 | 5 | 0 |
-| unassigned-xx | 17 | 1 | 0 | 0 | 0 | 1 | 0 |
 | unassigned-nh | 16 | 99 | 56 | 33 | 0 | 10 | 0 |
 | unassigned-wy | 15 | 33 | 17 | 12 | 0 | 4 | 0 |
 | unassigned-unresolved | 13 | 9 | 6 | 0 | 0 | 3 | 0 |
@@ -273,8 +273,6 @@ Diocese directory probe: {'challenge': 73, 'rest-pages': 49, 'html': 41, 'open-r
 
 ## Chunk log
 
-- 2026-12-27T23:41:04+00:00: fetched {}; parsed 0 dioceses
-- 2026-12-27T23:41:09+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
 - 2026-12-27T23:41:41+00:00: fetched {}; parsed 0 dioceses
 - 2026-12-27T23:41:48+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
 - 2026-12-27T23:42:23+00:00: fetched {}; parsed 0 dioceses
@@ -288,3 +286,5 @@ Diocese directory probe: {'challenge': 73, 'rest-pages': 49, 'html': 41, 'open-r
 - 2026-12-27T23:44:06+00:00: fetched {}; parsed 0 dioceses
 - 2026-12-27T23:44:12+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
 - 2026-12-27T23:44:25+00:00: fetched {}; parsed 0 dioceses
+- 2026-12-27T23:44:31+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
+- 2026-12-28T05:56:30+00:00: fetched {}; parsed 0 dioceses
