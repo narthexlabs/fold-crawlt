@@ -273,18 +273,18 @@ Diocese directory probe: {'challenge': 73, 'rest-pages': 49, 'html': 41, 'open-r
 
 ## Chunk log
 
+- 2027-01-01T01:24:27+00:00: fetched {}; parsed 0 dioceses
+- 2027-01-01T01:24:32+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
+- 2027-01-01T09:37:35+00:00: fetched {}; parsed 0 dioceses
+- 2027-01-01T09:37:41+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
+- 2027-01-01T09:37:48+00:00: fetched {}; parsed 0 dioceses
+- 2027-01-01T09:37:55+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
+- 2027-01-01T09:38:09+00:00: fetched {}; parsed 0 dioceses
+- 2027-01-01T09:38:15+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
 - 2027-01-01T09:38:29+00:00: fetched {}; parsed 0 dioceses
 - 2027-01-01T09:38:36+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
 - 2027-01-01T09:38:54+00:00: fetched {}; parsed 0 dioceses
 - 2027-01-01T09:39:00+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
 - 2027-01-01T09:39:17+00:00: fetched {}; parsed 0 dioceses
 - 2027-01-01T09:39:25+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
-- 2027-01-01T09:39:56+00:00: fetched {}; parsed 0 dioceses
-- 2027-01-01T09:40:00+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
-- 2027-01-01T09:40:12+00:00: fetched {}; parsed 0 dioceses
-- 2027-01-01T09:40:17+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
-- 2027-01-01T09:40:39+00:00: fetched {}; parsed 0 dioceses
-- 2027-01-01T09:40:44+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
-- 2027-01-01T09:40:52+00:00: fetched {}; parsed 0 dioceses
-- 2027-01-01T09:40:59+00:00: top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left
-- 2027-01-01T09:41:13+00:00: fetched {}; parsed 0 dioceses
+- 2027-01-01T09:39:52+00:00: fetched {}; parsed 0 dioceses
