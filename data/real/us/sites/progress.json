@@ -1,17 +1,6 @@
 {
  "chunks": [
   {
-   "started_at": "2026-12-31T19:48:19+00:00",
-   "ended_at": "2026-12-31T19:48:21+00:00",
-   "result": "fetched {}; parsed 0 dioceses",
-   "touched": []
-  },
-  {
-   "started_at": "2026-12-31T19:48:25+00:00",
-   "result": "top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left",
-   "touched": []
-  },
-  {
    "started_at": "2026-12-31T19:49:01+00:00",
    "ended_at": "2026-12-31T19:49:03+00:00",
    "result": "fetched {}; parsed 0 dioceses",
@@ -329,6 +318,17 @@
    "started_at": "2027-01-01T09:40:17+00:00",
    "result": "top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left",
    "touched": []
+  },
+  {
+   "started_at": "2027-01-01T09:40:39+00:00",
+   "ended_at": "2027-01-01T09:40:41+00:00",
+   "result": "fetched {}; parsed 0 dioceses",
+   "touched": []
+  },
+  {
+   "started_at": "2027-01-01T09:40:44+00:00",
+   "result": "top-up ('confession', 'adoration', 'liturgy'): {}; 0 sites left",
+   "touched": []
   }
  ],
  "dioceses": {
@@ -346,10 +346,10 @@
     "timeout": 11,
     "parked": 10,
     "robots_disallowed": 8,
-    "not_found": 7,
     "unreachable_via_proxy": 7,
-    "conn_error": 6,
+    "not_found": 7,
     "http_5xx": 6,
+    "conn_error": 6,
     "social_only": 3,
     "error:TooManyRedirects": 1
    }
@@ -369,11 +369,11 @@
     "parked": 6,
     "not_found": 5,
     "unreachable_via_proxy": 5,
-    "timeout": 2,
     "http_5xx": 2,
-    "http_202": 1,
+    "timeout": 2,
     "robots_disallowed": 1,
-    "blocked_403": 1
+    "blocked_403": 1,
+    "http_202": 1
    }
   },
   "archdiocese-of-boston": {
@@ -392,8 +392,8 @@
     "http_5xx": 4,
     "timeout": 3,
     "dns": 3,
-    "robots_disallowed": 2,
-    "parked": 2
+    "parked": 2,
+    "robots_disallowed": 2
    }
   },
   "unassigned-ca": {
@@ -405,11 +405,11 @@
     "ok": 36,
     "challenge": 8,
     "unreachable_via_proxy": 4,
-    "dns": 2,
     "ssl_error": 2,
+    "dns": 2,
     "conn_error": 2,
-    "parked": 1,
-    "robots_disallowed": 1
+    "robots_disallowed": 1,
+    "parked": 1
    }
   },
   "archdiocese-of-newark": {
@@ -426,11 +426,11 @@
     "conn_error": 10,
     "not_found": 9,
     "timeout": 3,
-    "robots_disallowed": 2,
     "http_5xx": 2,
-    "parked": 1,
+    "robots_disallowed": 2,
+    "social_only": 1,
     "unreachable_via_proxy": 1,
-    "social_only": 1
+    "parked": 1
    }
   },
   "archdiocese-of-detroit": {
@@ -465,12 +465,12 @@
     "timeout": 9,
     "conn_error": 8,
     "http_5xx": 6,
-    "not_found": 4,
     "robots_disallowed": 4,
+    "not_found": 4,
     "blocked_403": 3,
+    "unreachable_via_proxy": 1,
     "http_4xx": 1,
-    "parked": 1,
-    "unreachable_via_proxy": 1
+    "parked": 1
    }
   },
   "archdiocese-of-st-paul-and-minneapolis": {
@@ -485,10 +485,10 @@
     "ssl_error": 15,
     "conn_error": 8,
     "timeout": 4,
-    "not_found": 3,
     "social_only": 3,
-    "unreachable_via_proxy": 2,
+    "not_found": 3,
     "parked": 2,
+    "unreachable_via_proxy": 2,
     "http_5xx": 1
    }
   },
@@ -505,9 +505,9 @@
     "ssl_error": 6,
     "timeout": 5,
     "social_only": 2,
+    "http_5xx": 1,
     "conn_error": 1,
-    "not_found": 1,
-    "http_5xx": 1
+    "not_found": 1
    }
   },
   "diocese-of-cleveland": {
@@ -541,13 +541,13 @@
     "dns": 19,
     "timeout": 9,
     "parked": 7,
-    "robots_disallowed": 3,
     "not_found": 3,
-    "blocked_403": 2,
-    "social_only": 2,
+    "robots_disallowed": 3,
     "conn_error": 2,
-    "http_4xx": 1,
-    "http_202": 1
+    "social_only": 2,
+    "blocked_403": 2,
+    "http_202": 1,
+    "http_4xx": 1
    }
   },
   "archdiocese-of-st-louis": {
@@ -563,10 +563,10 @@
     "not_found": 10,
     "social_only": 4,
     "parked": 3,
-    "timeout": 3,
     "wayback": 3,
-    "conn_error": 2,
+    "timeout": 3,
     "http_5xx": 2,
+    "conn_error": 2,
     "unreachable_via_proxy": 1,
     "robots_disallowed": 1
    }
@@ -583,11 +583,11 @@
     "ssl_error": 8,
     "social_only": 5,
     "unreachable_via_proxy": 4,
-    "not_found": 3,
     "timeout": 3,
+    "not_found": 3,
     "http_202": 2,
-    "conn_error": 1,
     "parked": 1,
+    "conn_error": 1,
     "http_5xx": 1
    }
   },
@@ -606,12 +606,12 @@
     "conn_error": 4,
     "parked": 3,
     "not_found": 2,
+    "blocked_403": 1,
+    "blocked_429": 1,
     "not_html": 1,
     "unreachable_via_proxy": 1,
-    "blocked_429": 1,
-    "blocked_403": 1,
-    "http_5xx": 1,
-    "robots_disallowed": 1
+    "robots_disallowed": 1,
+    "http_5xx": 1
    }
   },
   "archdiocese-of-portland-in-oregon": {
@@ -628,10 +628,10 @@
     "parked": 3,
     "ssl_error": 3,
     "not_found": 2,
-    "robots_disallowed": 1,
     "blocked_403": 1,
-    "http_202": 1,
-    "http_5xx": 1
+    "robots_disallowed": 1,
+    "http_5xx": 1,
+    "http_202": 1
    }
   },
   "archdiocese-of-galveston-houston": {
@@ -645,8 +645,8 @@
     "challenge": 30,
     "dns": 25,
     "ssl_error": 7,
-    "conn_error": 3,
     "timeout": 3,
+    "conn_error": 3,
     "parked": 2,
     "robots_disallowed": 1
    }
@@ -663,11 +663,11 @@
     "ssl_error": 11,
     "not_found": 6,
     "http_5xx": 6,
-    "wayback": 3,
     "timeout": 3,
+    "wayback": 3,
     "conn_error": 2,
-    "unreachable_via_proxy": 1,
     "parked": 1,
+    "unreachable_via_proxy": 1,
     "http_4xx": 1
    }
   },
@@ -684,12 +684,12 @@
     "ssl_error": 7,
     "conn_error": 6,
     "http_5xx": 4,
-    "wayback": 3,
     "parked": 3,
+    "wayback": 3,
     "unreachable_via_proxy": 2,
-    "error:TooManyRedirects": 1,
+    "blocked_403": 1,
     "not_html": 1,
-    "blocked_403": 1
+    "error:TooManyRedirects": 1
    }
   },
   "archdiocese-of-washington": {
@@ -703,11 +703,11 @@
     "ssl_error": 4,
     "dns": 3,
     "unreachable_via_proxy": 2,
-    "parked": 1,
     "conn_error": 1,
-    "not_found": 1,
     "blocked_403": 1,
-    "http_5xx": 1
+    "http_5xx": 1,
+    "parked": 1,
+    "not_found": 1
    }
   },
   "diocese-of-buffalo": {
@@ -722,14 +722,14 @@
     "ssl_error": 12,
     "not_found": 9,
     "parked": 4,
-    "http_5xx": 3,
     "conn_error": 3,
+    "http_5xx": 3,
     "timeout": 2,
     "unreachable_via_proxy": 2,
-    "robots_disallowed": 1,
+    "not_html": 1,
     "http_202": 1,
     "blocked_403": 1,
-    "not_html": 1
+    "robots_disallowed": 1
    }
   },
   "archdiocese-of-baltimore": {
@@ -745,11 +745,11 @@
     "challenge": 10,
     "timeout": 3,
     "not_found": 3,
-    "unreachable_via_proxy": 2,
     "http_5xx": 2,
+    "unreachable_via_proxy": 2,
     "blocked_403": 1,
-    "parked": 1,
-    "conn_error": 1
+    "conn_error": 1,
+    "parked": 1
    }
   },
   "diocese-of-rockville-centre": {
@@ -764,11 +764,11 @@
     "unreachable_via_proxy": 13,
     "ssl_error": 9,
     "http_202": 9,
-    "parked": 5,
     "not_found": 5,
+    "parked": 5,
     "timeout": 4,
-    "conn_error": 2,
     "http_5xx": 2,
+    "conn_error": 2,
     "robots_disallowed": 1,
     "http_4xx": 1
    }
@@ -780,8 +780,8 @@
    "ok": 138,
    "by_status": {
     "ok": 138,
-    "challenge": 19,
     "timeout": 19,
+    "challenge": 19,
     "dns": 18,
     "ssl_error": 7,
     "not_found": 5,
@@ -805,8 +805,8 @@
     "social_only": 6,
     "not_found": 4,
     "timeout": 2,
-    "parked": 1,
-    "http_5xx": 1
+    "http_5xx": 1,
+    "parked": 1
    }
   },
   "diocese-of-albany": {
@@ -821,13 +821,13 @@
     "unreachable_via_proxy": 9,
     "ssl_error": 7,
     "not_found": 6,
-    "robots_disallowed": 3,
-    "timeout": 3,
     "conn_error": 3,
-    "http_5xx": 1,
-    "http_4xx": 1,
-    "social_only": 1,
+    "timeout": 3,
+    "robots_disallowed": 3,
     "blocked_429": 1,
+    "social_only": 1,
+    "http_4xx": 1,
+    "http_5xx": 1,
     "not_html": 1
    }
   },
@@ -844,12 +844,12 @@
     "timeout": 4,
     "robots_disallowed": 3,
     "unreachable_via_proxy": 2,
-    "social_only": 2,
     "http_5xx": 2,
-    "blocked_403": 1,
+    "social_only": 2,
     "not_found": 1,
-    "parked": 1,
-    "conn_error": 1
+    "conn_error": 1,
+    "blocked_403": 1,
+    "parked": 1
    }
   },
   "diocese-of-richmond": {
@@ -862,10 +862,10 @@
     "challenge": 24,
     "dns": 13,
     "not_found": 12,
-    "timeout": 3,
     "ssl_error": 3,
-    "conn_error": 2,
+    "timeout": 3,
     "robots_disallowed": 2,
+    "conn_error": 2,
     "http_5xx": 2
    }
   },
@@ -878,13 +878,13 @@
     "ok": 111,
     "challenge": 39,
     "not_found": 5,
-    "ssl_error": 3,
-    "wayback": 3,
     "timeout": 3,
-    "dns": 2,
+    "wayback": 3,
+    "ssl_error": 3,
     "robots_disallowed": 2,
-    "social_only": 1,
-    "conn_error": 1
+    "dns": 2,
+    "conn_error": 1,
+    "social_only": 1
    }
   },
   "archdiocese-of-san-antonio": {
@@ -900,10 +900,10 @@
     "dns": 10,
     "social_only": 9,
     "conn_error": 4,
-    "robots_disallowed": 2,
-    "not_found": 2,
     "parked": 2,
     "timeout": 2,
+    "robots_disallowed": 2,
+    "not_found": 2,
     "http_5xx": 1
    }
   },
@@ -917,12 +917,12 @@
     "dns": 13,
     "wayback": 9,
     "ssl_error": 6,
-    "conn_error": 3,
     "not_found": 3,
+    "conn_error": 3,
     "timeout": 3,
     "unreachable_via_proxy": 2,
-    "http_5xx": 1,
-    "challenge": 1
+    "challenge": 1,
+    "http_5xx": 1
    }
   },
   "unassigned-nm": {
@@ -936,11 +936,11 @@
     "dns": 25,
     "ssl_error": 10,
     "not_found": 5,
-    "timeout": 3,
     "robots_disallowed": 3,
+    "timeout": 3,
     "parked": 2,
-    "http_5xx": 1,
-    "blocked_403": 1
+    "blocked_403": 1,
+    "http_5xx": 1
    }
   },
   "archdiocese-of-miami": {
@@ -952,12 +952,12 @@
     "ok": 105,
     "dns": 21,
     "wayback": 9,
-    "timeout": 7,
     "ssl_error": 7,
+    "timeout": 7,
     "not_found": 6,
+    "robots_disallowed": 1,
     "parked": 1,
-    "social_only": 1,
-    "robots_disallowed": 1
+    "social_only": 1
    }
   },
   "unassigned-wi": {
@@ -971,12 +971,12 @@
     "dns": 25,
     "ssl_error": 10,
     "not_found": 8,
+    "robots_disallowed": 3,
     "blocked_403": 3,
     "timeout": 3,
-    "robots_disallowed": 3,
     "unreachable_via_proxy": 2,
-    "conn_error": 1,
-    "parked": 1
+    "parked": 1,
+    "conn_error": 1
    }
   },
   "diocese-of-la-crosse": {
@@ -992,8 +992,8 @@
     "timeout": 4,
     "conn_error": 3,
     "blocked_403": 2,
-    "social_only": 2,
     "robots_disallowed": 2,
+    "social_only": 2,
     "not_found": 1
    }
   },
@@ -1007,12 +1007,12 @@
     "ok": 27,
     "challenge": 19,
     "dns": 12,
-    "conn_error": 2,
     "timeout": 2,
-    "not_found": 2,
+    "conn_error": 2,
     "ssl_error": 2,
-    "parked": 1,
-    "http_5xx": 1
+    "not_found": 2,
+    "http_5xx": 1,
+    "parked": 1
    }
   },
   "diocese-of-raleigh": {
@@ -1027,10 +1027,10 @@
     "ssl_error": 4,
     "conn_error": 3,
     "http_5xx": 2,
-    "blocked_403": 1,
-    "unreachable_via_proxy": 1,
     "parked": 1,
     "not_found": 1,
+    "unreachable_via_proxy": 1,
+    "blocked_403": 1,
     "http_4xx": 1
    }
   },
@@ -1045,11 +1045,11 @@
     "dns": 26,
     "timeout": 15,
     "ssl_error": 4,
-    "not_found": 3,
     "conn_error": 3,
+    "not_found": 3,
     "blocked_403": 2,
-    "unreachable_via_proxy": 1,
     "blocked_429": 1,
+    "unreachable_via_proxy": 1,
     "http_5xx": 1
    }
   },
@@ -1063,11 +1063,11 @@
     "ok": 31,
     "unreachable_via_proxy": 11,
     "ssl_error": 5,
-    "conn_error": 3,
     "timeout": 3,
+    "conn_error": 3,
+    "not_found": 2,
     "dns": 2,
     "http_5xx": 2,
-    "not_found": 2,
     "social_only": 1
    }
   },
@@ -1082,8 +1082,8 @@
     "challenge": 22,
     "ssl_error": 5,
     "conn_error": 3,
-    "not_found": 3,
     "timeout": 3,
+    "not_found": 3,
     "http_5xx": 2,
     "parked": 2,
     "robots_disallowed": 1,
@@ -1101,13 +1101,13 @@
     "ok": 99,
     "wayback": 13,
     "dns": 11,
-    "ssl_error": 7,
     "challenge": 7,
+    "ssl_error": 7,
     "timeout": 2,
-    "unreachable_via_proxy": 1,
     "robots_disallowed": 1,
+    "blocked_403": 1,
     "not_found": 1,
-    "blocked_403": 1
+    "unreachable_via_proxy": 1
    }
   },
   "diocese-of-st-cloud": {
@@ -1120,13 +1120,13 @@
     "dns": 19,
     "not_found": 11,
     "ssl_error": 9,
-    "challenge": 5,
     "conn_error": 5,
+    "challenge": 5,
     "unreachable_via_proxy": 4,
-    "blocked_429": 1,
+    "timeout": 1,
     "social_only": 1,
-    "http_5xx": 1,
-    "timeout": 1
+    "blocked_429": 1,
+    "http_5xx": 1
    }
   },
   "diocese-of-peoria": {
@@ -1157,9 +1157,9 @@
     "ssl_error": 7,
     "timeout": 3,
     "not_found": 2,
+    "blocked_403": 1,
     "conn_error": 1,
     "parked": 1,
-    "blocked_403": 1,
     "social_only": 1
    }
   },
@@ -1177,9 +1177,9 @@
     "conn_error": 3,
     "timeout": 1,
     "not_found": 1,
-    "http_5xx": 1,
     "robots_disallowed": 1,
-    "unreachable_via_proxy": 1
+    "unreachable_via_proxy": 1,
+    "http_5xx": 1
    }
   },
   "unassigned-tx": {
@@ -1194,12 +1194,12 @@
     "ssl_error": 5,
     "not_found": 4,
     "timeout": 3,
-    "social_only": 2,
     "robots_disallowed": 2,
+    "social_only": 2,
+    "http_202": 1,
     "unreachable_via_proxy": 1,
     "blocked_403": 1,
-    "http_4xx": 1,
-    "http_202": 1
+    "http_4xx": 1
    }
   },
   "diocese-of-paterson": {
@@ -1212,10 +1212,10 @@
     "ok": 15,
     "dns": 7,
     "parked": 2,
+    "not_found": 1,
     "unreachable_via_proxy": 1,
-    "blocked_429": 1,
     "timeout": 1,
-    "not_found": 1
+    "blocked_429": 1
    }
   },
   "archdiocese-of-los-angeles": {
@@ -1229,9 +1229,9 @@
     "robots_disallowed": 5,
     "challenge": 2,
     "ssl_error": 2,
-    "parked": 1,
+    "unreachable_via_proxy": 1,
     "dns": 1,
-    "unreachable_via_proxy": 1
+    "parked": 1
    }
   },
   "diocese-of-charlotte": {
@@ -1260,8 +1260,8 @@
     "ssl_error": 5,
     "dns": 4,
     "parked": 3,
-    "robots_disallowed": 2,
     "http_5xx": 2,
+    "robots_disallowed": 2,
     "conn_error": 2
    }
   },
@@ -1276,13 +1276,13 @@
     "challenge": 24,
     "unreachable_via_proxy": 17,
     "ssl_error": 16,
-    "not_found": 4,
     "timeout": 4,
-    "http_5xx": 2,
+    "not_found": 4,
     "conn_error": 2,
-    "social_only": 1,
+    "http_5xx": 2,
     "parked": 1,
     "dns": 1,
+    "social_only": 1,
     "error:TooManyRedirects": 1
    }
   },
@@ -1298,8 +1298,8 @@
     "dns": 8,
     "timeout": 6,
     "not_found": 6,
-    "blocked_403": 2,
     "http_5xx": 2,
+    "blocked_403": 2,
     "blocked_429": 1,
     "http_202": 1
    }
@@ -1353,10 +1353,10 @@
     "ssl_error": 11,
     "dns": 7,
     "conn_error": 3,
-    "unreachable_via_proxy": 2,
     "timeout": 2,
-    "http_4xx": 1,
+    "unreachable_via_proxy": 2,
     "robots_disallowed": 1,
+    "http_4xx": 1,
     "parked": 1
    }
   },
@@ -1368,10 +1368,10 @@
    "by_status": {
     "ok": 88,
     "dns": 12,
-    "ssl_error": 6,
     "challenge": 6,
-    "conn_error": 3,
+    "ssl_error": 6,
     "timeout": 3,
+    "conn_error": 3,
     "parked": 2,
     "social_only": 1,
     "unreachable_via_proxy": 1,
@@ -1405,8 +1405,8 @@
     "timeout": 6,
     "dns": 6,
     "ssl_error": 4,
-    "http_5xx": 1,
     "conn_error": 1,
+    "http_5xx": 1,
     "parked": 1
    }
   },
@@ -1418,12 +1418,12 @@
    "by_status": {
     "ok": 87,
     "challenge": 16,
-    "dns": 5,
     "ssl_error": 5,
+    "dns": 5,
     "timeout": 3,
     "parked": 2,
-    "unreachable_via_proxy": 1,
-    "robots_disallowed": 1
+    "robots_disallowed": 1,
+    "unreachable_via_proxy": 1
    }
   },
   "diocese-of-worcester": {
@@ -1454,8 +1454,8 @@
     "challenge": 4,
     "timeout": 3,
     "conn_error": 2,
-    "unreachable_via_proxy": 1,
-    "parked": 1
+    "parked": 1,
+    "unreachable_via_proxy": 1
    }
   },
   "unassigned-nj": {
@@ -1471,8 +1471,8 @@
     "timeout": 7,
     "social_only": 5,
     "blocked_403": 4,
-    "robots_disallowed": 3,
     "conn_error": 3,
+    "robots_disallowed": 3,
     "http_202": 2,
     "blocked_429": 1,
     "not_found": 1
@@ -1488,12 +1488,12 @@
     "challenge": 32,
     "unreachable_via_proxy": 8,
     "dns": 7,
-    "ssl_error": 5,
     "social_only": 5,
+    "ssl_error": 5,
     "conn_error": 4,
     "not_found": 4,
-    "blocked_403": 1,
-    "wayback": 1
+    "wayback": 1,
+    "blocked_403": 1
    }
   },
   "diocese-of-metuchen": {
@@ -1533,10 +1533,10 @@
     "challenge": 40,
     "dns": 11,
     "ssl_error": 7,
+    "social_only": 1,
     "parked": 1,
-    "not_html": 1,
     "robots_disallowed": 1,
-    "social_only": 1
+    "not_html": 1
    }
   },
   "diocese-of-dallas": {
@@ -1565,9 +1565,9 @@
     "dns": 18,
     "ssl_error": 6,
     "unreachable_via_proxy": 2,
-    "timeout": 1,
     "not_found": 1,
-    "parked": 1
+    "parked": 1,
+    "timeout": 1
    }
   },
   "archdiocese-of-omaha": {
@@ -1580,13 +1580,13 @@
     "wayback": 7,
     "ssl_error": 5,
     "challenge": 4,
-    "social_only": 3,
     "not_found": 3,
-    "robots_disallowed": 2,
-    "unreachable_via_proxy": 2,
+    "social_only": 3,
     "timeout": 2,
-    "dns": 1,
+    "unreachable_via_proxy": 2,
+    "robots_disallowed": 2,
     "conn_error": 1,
+    "dns": 1,
     "blocked_429": 1
    }
   },
@@ -1603,12 +1603,12 @@
     "unreachable_via_proxy": 7,
     "social_only": 5,
     "conn_error": 5,
+    "http_5xx": 2,
     "timeout": 2,
     "parked": 2,
-    "http_5xx": 2,
     "robots_disallowed": 2,
-    "http_4xx": 1,
-    "not_found": 1
+    "not_found": 1,
+    "http_4xx": 1
    }
   },
   "diocese-of-youngstown": {
@@ -1621,11 +1621,11 @@
     "dns": 15,
     "challenge": 10,
     "ssl_error": 8,
-    "not_found": 4,
     "timeout": 4,
+    "not_found": 4,
     "parked": 3,
-    "social_only": 3,
     "conn_error": 3,
+    "social_only": 3,
     "unreachable_via_proxy": 1
    }
   },
@@ -1640,9 +1640,9 @@
     "dns": 5,
     "not_found": 4,
     "ssl_error": 3,
+    "parked": 1,
     "robots_disallowed": 1,
-    "conn_error": 1,
-    "parked": 1
+    "conn_error": 1
    }
   },
   "diocese-of-bridgeport": {
@@ -1655,8 +1655,8 @@
     "challenge": 13,
     "dns": 11,
     "ssl_error": 3,
-    "social_only": 2,
     "not_found": 2,
+    "social_only": 2,
     "conn_error": 1
    }
   },
@@ -1669,9 +1669,9 @@
     "ok": 70,
     "dns": 18,
     "challenge": 6,
-    "conn_error": 3,
-    "robots_disallowed": 3,
     "timeout": 3,
+    "robots_disallowed": 3,
+    "conn_error": 3,
     "ssl_error": 2,
     "parked": 1,
     "http_5xx": 1
@@ -1689,9 +1689,9 @@
     "social_only": 4,
     "not_found": 4,
     "parked": 3,
-    "ssl_error": 2,
     "http_5xx": 2,
-    "timeout": 2
+    "timeout": 2,
+    "ssl_error": 2
    }
   },
   "diocese-of-tucson": {
@@ -1703,11 +1703,11 @@
     "ok": 49,
     "challenge": 26,
     "dns": 12,
+    "ssl_error": 4,
     "timeout": 4,
     "social_only": 4,
-    "ssl_error": 4,
-    "not_found": 3,
     "parked": 3,
+    "not_found": 3,
     "conn_error": 1
    }
   },
@@ -1741,9 +1741,9 @@
     "ssl_error": 3,
     "not_found": 3,
     "conn_error": 3,
+    "parked": 1,
     "robots_disallowed": 1,
-    "blocked_429": 1,
-    "parked": 1
+    "blocked_429": 1
    }
   },
   "diocese-of-allentown": {
@@ -1753,14 +1753,14 @@
    "ok": 73,
    "by_status": {
     "ok": 73,
-    "dns": 8,
     "challenge": 8,
+    "dns": 8,
     "ssl_error": 6,
     "conn_error": 5,
     "unreachable_via_proxy": 2,
-    "robots_disallowed": 1,
     "parked": 1,
-    "http_5xx": 1
+    "http_5xx": 1,
+    "robots_disallowed": 1
    }
   },
   "unassigned-ma": {
@@ -1774,9 +1774,9 @@
     "dns": 9,
     "unreachable_via_proxy": 6,
     "ssl_error": 3,
+    "conn_error": 2,
     "blocked_403": 2,
     "not_found": 2,
-    "conn_error": 2,
     "timeout": 2,
     "robots_disallowed": 1
    }
@@ -1795,8 +1795,8 @@
     "unreachable_via_proxy": 3,
     "timeout": 2,
     "not_found": 2,
-    "blocked_403": 1,
-    "http_5xx": 1
+    "http_5xx": 1,
+    "blocked_403": 1
    }
   },
   "unassigned-ne": {
@@ -1806,12 +1806,12 @@
    "ok": 163,
    "by_status": {
     "ok": 163,
-    "timeout": 20,
     "challenge": 20,
+    "timeout": 20,
     "dns": 11,
     "ssl_error": 6,
-    "not_found": 2,
     "conn_error": 2,
+    "not_found": 2,
     "unreachable_via_proxy": 1
    }
   },
@@ -1825,8 +1825,8 @@
     "challenge": 22,
     "dns": 12,
     "ssl_error": 9,
-    "not_found": 2,
     "unreachable_via_proxy": 2,
+    "not_found": 2,
     "timeout": 1
    }
   },
@@ -1839,8 +1839,8 @@
     "ok": 66,
     "challenge": 31,
     "ssl_error": 2,
-    "not_found": 1,
-    "conn_error": 1
+    "conn_error": 1,
+    "not_found": 1
    }
   },
   "diocese-of-norwich": {
@@ -1851,15 +1851,15 @@
    "by_status": {
     "ok": 52,
     "dns": 20,
-    "ssl_error": 8,
     "challenge": 8,
+    "ssl_error": 8,
     "conn_error": 4,
     "timeout": 4,
     "http_5xx": 3,
     "robots_disallowed": 2,
     "unreachable_via_proxy": 1,
-    "parked": 1,
-    "social_only": 1
+    "social_only": 1,
+    "parked": 1
    }
   },
   "diocese-of-pittsburgh": {
@@ -1873,10 +1873,10 @@
     "ok": 12,
     "dns": 4,
     "http_5xx": 2,
-    "parked": 1,
-    "social_only": 1,
     "timeout": 1,
-    "not_found": 1
+    "social_only": 1,
+    "not_found": 1,
+    "parked": 1
    }
   },
   "diocese-of-rockford": {
@@ -1892,8 +1892,8 @@
     "timeout": 2,
     "blocked_429": 1,
     "http_5xx": 1,
-    "parked": 1,
-    "not_found": 1
+    "not_found": 1,
+    "parked": 1
    }
   },
   "archdiocese-of-indianapolis": {
@@ -1907,8 +1907,8 @@
     "timeout": 17,
     "dns": 4,
     "ssl_error": 2,
-    "social_only": 1,
-    "wayback": 1
+    "wayback": 1,
+    "social_only": 1
    }
   },
   "diocese-of-belleville": {
@@ -1959,8 +1959,8 @@
     "timeout": 4,
     "blocked_403": 2,
     "challenge": 1,
-    "conn_error": 1,
-    "social_only": 1
+    "social_only": 1,
+    "conn_error": 1
    }
   },
   "diocese-of-arlington": {
@@ -2004,11 +2004,11 @@
     "challenge": 5,
     "dns": 4,
     "timeout": 3,
-    "conn_error": 1,
-    "http_202": 1,
     "http_5xx": 1,
+    "conn_error": 1,
     "not_found": 1,
-    "blocked_403": 1
+    "blocked_403": 1,
+    "http_202": 1
    }
   },
   "diocese-of-greensburg": {
@@ -2021,9 +2021,9 @@
     "challenge": 8,
     "dns": 6,
     "timeout": 2,
-    "not_found": 1,
     "conn_error": 1,
-    "ssl_error": 1
+    "ssl_error": 1,
+    "not_found": 1
    }
   },
   "diocese-of-ogdensburg": {
@@ -2040,11 +2040,11 @@
     "unreachable_via_proxy": 3,
     "not_found": 2,
     "social_only": 2,
-    "http_300": 1,
-    "timeout": 1,
     "conn_error": 1,
-    "http_5xx": 1,
-    "blocked_403": 1
+    "blocked_403": 1,
+    "timeout": 1,
+    "http_300": 1,
+    "http_5xx": 1
    }
   },
   "diocese-of-wichita": {
@@ -2055,11 +2055,11 @@
    "by_status": {
     "ok": 44,
     "blocked_429": 39,
-    "challenge": 6,
     "dns": 6,
+    "challenge": 6,
     "ssl_error": 1,
-    "timeout": 1,
-    "not_found": 1
+    "not_found": 1,
+    "timeout": 1
    }
   },
   "diocese-of-las-cruces": {
@@ -2106,9 +2106,9 @@
     "dns": 11,
     "ssl_error": 8,
     "parked": 5,
-    "conn_error": 1,
+    "blocked_403": 1,
     "timeout": 1,
-    "blocked_403": 1
+    "conn_error": 1
    }
   },
   "unassigned-mo": {
@@ -2124,11 +2124,11 @@
     "ssl_error": 6,
     "timeout": 4,
     "parked": 3,
-    "http_5xx": 2,
     "robots_disallowed": 2,
+    "http_5xx": 2,
+    "blocked_403": 1,
     "error:TooManyRedirects": 1,
     "http_307": 1,
-    "blocked_403": 1,
     "http_4xx": 1
    }
   },
@@ -2143,8 +2143,8 @@
     "ssl_error": 4,
     "unreachable_via_proxy": 3,
     "dns": 2,
-    "http_5xx": 1,
-    "not_found": 1
+    "not_found": 1,
+    "http_5xx": 1
    }
   },
   "diocese-of-lansing": {
@@ -2157,8 +2157,8 @@
     "challenge": 29,
     "dns": 9,
     "ssl_error": 5,
-    "not_found": 3,
     "timeout": 3,
+    "not_found": 3,
     "conn_error": 2,
     "blocked_429": 1
    }
@@ -2184,12 +2184,12 @@
    "by_status": {
     "ok": 109,
     "dns": 16,
-    "challenge": 6,
     "ssl_error": 6,
+    "challenge": 6,
     "http_5xx": 5,
     "timeout": 4,
-    "conn_error": 3,
     "not_found": 3,
+    "conn_error": 3,
     "social_only": 2,
     "robots_disallowed": 1
    }
@@ -2204,9 +2204,9 @@
     "unreachable_via_proxy": 9,
     "challenge": 6,
     "wayback": 5,
+    "ssl_error": 2,
     "dns": 2,
     "conn_error": 2,
-    "ssl_error": 2,
     "https_only": 1,
     "parked": 1
    }
@@ -2223,11 +2223,11 @@
     "dns": 7,
     "blocked_429": 3,
     "timeout": 2,
-    "http_5xx": 1,
-    "not_found": 1,
-    "social_only": 1,
     "conn_error": 1,
-    "ssl_error": 1
+    "social_only": 1,
+    "ssl_error": 1,
+    "http_5xx": 1,
+    "not_found": 1
    }
   },
   "diocese-of-altoona-johnstown": {
@@ -2240,13 +2240,13 @@
     "challenge": 12,
     "dns": 7,
     "social_only": 6,
-    "ssl_error": 4,
     "conn_error": 4,
+    "ssl_error": 4,
     "robots_disallowed": 1,
     "parked": 1,
-    "not_found": 1,
+    "http_5xx": 1,
     "unreachable_via_proxy": 1,
-    "http_5xx": 1
+    "not_found": 1
    }
   },
   "archdiocese-of-mobile": {
@@ -2278,10 +2278,10 @@
     "timeout": 6,
     "conn_error": 5,
     "not_found": 4,
+    "http_5xx": 2,
     "robots_disallowed": 2,
     "blocked_429": 2,
     "http_202": 2,
-    "http_5xx": 2,
     "unreachable_via_proxy": 1,
     "blocked_403": 1
    }
@@ -2299,8 +2299,8 @@
     "ssl_error": 2,
     "dns": 2,
     "not_found": 1,
-    "parked": 1,
-    "robots_disallowed": 1
+    "robots_disallowed": 1,
+    "parked": 1
    }
   },
   "diocese-of-venice": {
@@ -2313,8 +2313,8 @@
     "challenge": 9,
     "not_found": 8,
     "ssl_error": 4,
-    "dns": 1,
-    "parked": 1
+    "parked": 1,
+    "dns": 1
    }
   },
   "diocese-of-toledo": {
@@ -2325,11 +2325,11 @@
    "by_status": {
     "ok": 59,
     "dns": 13,
-    "challenge": 4,
     "ssl_error": 4,
+    "challenge": 4,
     "parked": 2,
-    "not_found": 1,
     "blocked_403": 1,
+    "not_found": 1,
     "timeout": 1
    }
   },
@@ -2358,8 +2358,8 @@
     "ok": 48,
     "challenge": 16,
     "dns": 10,
-    "conn_error": 3,
     "ssl_error": 3,
+    "conn_error": 3,
     "unreachable_via_proxy": 2,
     "timeout": 2,
     "not_found": 1
@@ -2376,9 +2376,9 @@
     "dns": 7,
     "ssl_error": 4,
     "not_found": 3,
+    "unreachable_via_proxy": 1,
     "social_only": 1,
     "conn_error": 1,
-    "unreachable_via_proxy": 1,
     "timeout": 1
    }
   },
@@ -2390,11 +2390,11 @@
    "by_status": {
     "ok": 50,
     "unreachable_via_proxy": 7,
-    "challenge": 6,
     "dns": 6,
+    "challenge": 6,
     "social_only": 4,
-    "not_found": 2,
     "timeout": 2,
+    "not_found": 2,
     "conn_error": 1
    }
   },
@@ -2425,8 +2425,8 @@
     "challenge": 16,
     "unreachable_via_proxy": 12,
     "social_only": 11,
-    "ssl_error": 3,
     "conn_error": 3,
+    "ssl_error": 3,
     "parked": 1,
     "robots_disallowed": 1
    }
@@ -2458,9 +2458,9 @@
     "ssl_error": 12,
     "dns": 10,
     "not_found": 4,
+    "http_5xx": 1,
     "blocked_403": 1,
     "conn_error": 1,
-    "http_5xx": 1,
     "http_4xx": 1
    }
   },
@@ -2488,8 +2488,8 @@
     "ok": 49,
     "unreachable_via_proxy": 10,
     "challenge": 7,
-    "ssl_error": 4,
     "dns": 4,
+    "ssl_error": 4,
     "conn_error": 1,
     "timeout": 1
    }
@@ -2503,11 +2503,11 @@
     "unreachable_via_proxy": 16,
     "challenge": 15,
     "ok": 13,
+    "conn_error": 1,
+    "not_found": 1,
     "ssl_error": 1,
     "blocked_403": 1,
-    "http_4xx": 1,
-    "not_found": 1,
-    "conn_error": 1
+    "http_4xx": 1
    }
   },
   "diocese-of-lafayette-in-louisiana": {
@@ -2524,9 +2524,9 @@
     "ssl_error": 3,
     "not_found": 2,
     "http_5xx": 1,
-    "robots_disallowed": 1,
+    "parked": 1,
     "blocked_429": 1,
-    "parked": 1
+    "robots_disallowed": 1
    }
   },
   "diocese-of-sioux-city": {
@@ -2538,8 +2538,8 @@
     "challenge": 42,
     "dns": 15,
     "ok": 9,
-    "ssl_error": 3,
     "parked": 3,
+    "ssl_error": 3,
     "social_only": 2,
     "not_found": 1
    }
@@ -2555,11 +2555,11 @@
     "dns": 10,
     "ssl_error": 6,
     "conn_error": 3,
-    "not_found": 2,
     "timeout": 2,
+    "not_found": 2,
+    "unreachable_via_proxy": 1,
     "http_4xx": 1,
-    "social_only": 1,
-    "unreachable_via_proxy": 1
+    "social_only": 1
    }
   },
   "diocese-of-san-diego": {
@@ -2582,11 +2582,11 @@
     "dns": 14,
     "challenge": 9,
     "social_only": 5,
-    "not_found": 1,
-    "conn_error": 1,
-    "ssl_error": 1,
+    "unreachable_via_proxy": 1,
     "timeout": 1,
-    "unreachable_via_proxy": 1
+    "not_found": 1,
+    "ssl_error": 1,
+    "conn_error": 1
    }
   },
   "unassigned-mn": {
@@ -2602,9 +2602,9 @@
     "not_found": 4,
     "robots_disallowed": 3,
     "conn_error": 3,
+    "http_5xx": 1,
     "blocked_429": 1,
     "http_202": 1,
-    "http_5xx": 1,
     "unreachable_via_proxy": 1
    }
   },
@@ -2618,9 +2618,9 @@
     "challenge": 17,
     "dns": 11,
     "ssl_error": 10,
-    "not_found": 1,
+    "conn_error": 1,
     "blocked_403": 1,
-    "conn_error": 1
+    "not_found": 1
    }
   },
   "diocese-of-des-moines": {
@@ -2635,10 +2635,10 @@
     "ssl_error": 3,
     "social_only": 2,
     "blocked_403": 1,
-    "conn_error": 1,
-    "robots_disallowed": 1,
     "timeout": 1,
-    "unreachable_via_proxy": 1
+    "robots_disallowed": 1,
+    "unreachable_via_proxy": 1,
+    "conn_error": 1
    }
   },
   "unassigned-in": {
@@ -2653,9 +2653,9 @@
     "dns": 7,
     "ssl_error": 5,
     "conn_error": 2,
+    "robots_disallowed": 1,
     "blocked_403": 1,
-    "unreachable_via_proxy": 1,
-    "robots_disallowed": 1
+    "unreachable_via_proxy": 1
    }
   },
   "diocese-of-nashville": {
@@ -2668,10 +2668,10 @@
     "challenge": 23,
     "dns": 11,
     "ssl_error": 7,
-    "timeout": 1,
-    "robots_disallowed": 1,
     "not_found": 1,
-    "conn_error": 1
+    "conn_error": 1,
+    "timeout": 1,
+    "robots_disallowed": 1
    }
   },
   "diocese-of-evansville": {
@@ -2715,10 +2715,10 @@
     "challenge": 21,
     "dns": 9,
     "blocked_403": 2,
+    "robots_disallowed": 1,
     "http_5xx": 1,
-    "ssl_error": 1,
     "conn_error": 1,
-    "robots_disallowed": 1
+    "ssl_error": 1
    }
   },
   "diocese-of-pueblo": {
@@ -2732,11 +2732,11 @@
     "challenge": 13,
     "social_only": 5,
     "not_found": 4,
-    "robots_disallowed": 2,
-    "conn_error": 2,
     "ssl_error": 2,
-    "unreachable_via_proxy": 1,
+    "conn_error": 2,
+    "robots_disallowed": 2,
     "http_5xx": 1,
+    "unreachable_via_proxy": 1,
     "blocked_403": 1
    }
   },
@@ -2751,10 +2751,10 @@
     "timeout": 5,
     "dns": 5,
     "ssl_error": 3,
-    "blocked_429": 1,
-    "not_found": 1,
     "social_only": 1,
-    "robots_disallowed": 1
+    "not_found": 1,
+    "robots_disallowed": 1,
+    "blocked_429": 1
    }
   },
   "unassigned-ky": {
@@ -2769,11 +2769,11 @@
     "ssl_error": 7,
     "timeout": 3,
     "not_found": 3,
+    "parked": 2,
     "blocked_403": 2,
     "conn_error": 2,
-    "parked": 2,
-    "unreachable_via_proxy": 1,
-    "blocked_429": 1
+    "blocked_429": 1,
+    "unreachable_via_proxy": 1
    }
   },
   "diocese-of-baton-rouge": {
@@ -2786,11 +2786,11 @@
     "challenge": 15,
     "unreachable_via_proxy": 11,
     "not_found": 3,
+    "social_only": 1,
     "ssl_error": 1,
-    "parked": 1,
-    "conn_error": 1,
     "dns": 1,
-    "social_only": 1
+    "conn_error": 1,
+    "parked": 1
    }
   },
   "diocese-of-palm-beach": {
@@ -2801,13 +2801,13 @@
    "by_status": {
     "ok": 45,
     "challenge": 8,
-    "ssl_error": 4,
     "dns": 4,
+    "ssl_error": 4,
     "social_only": 2,
-    "http_5xx": 1,
+    "timeout": 1,
     "conn_error": 1,
     "parked": 1,
-    "timeout": 1
+    "http_5xx": 1
    }
   },
   "unassigned-az": {
@@ -2822,8 +2822,8 @@
     "ssl_error": 5,
     "conn_error": 4,
     "blocked_403": 2,
-    "timeout": 1,
-    "unreachable_via_proxy": 1
+    "unreachable_via_proxy": 1,
+    "timeout": 1
    }
   },
   "diocese-of-bismarck": {
@@ -2847,8 +2847,8 @@
    "by_status": {
     "ok": 45,
     "challenge": 17,
-    "not_found": 2,
     "ssl_error": 2,
+    "not_found": 2,
     "blocked_403": 1,
     "conn_error": 1
    }
@@ -2880,8 +2880,8 @@
     "timeout": 10,
     "dns": 5,
     "ssl_error": 4,
-    "robots_disallowed": 2,
     "conn_error": 2,
+    "robots_disallowed": 2,
     "unreachable_via_proxy": 1,
     "not_found": 1
    }
@@ -2924,8 +2924,8 @@
     "conn_error": 4,
     "dns": 4,
     "timeout": 2,
-    "social_only": 1,
-    "unreachable_via_proxy": 1
+    "unreachable_via_proxy": 1,
+    "social_only": 1
    }
   },
   "diocese-of-knoxville": {
@@ -2937,9 +2937,9 @@
     "challenge": 28,
     "ok": 21,
     "dns": 8,
-    "social_only": 1,
+    "timeout": 1,
     "ssl_error": 1,
-    "timeout": 1
+    "social_only": 1
    }
   },
   "diocese-of-superior": {
@@ -2964,8 +2964,8 @@
     "dns": 9,
     "not_found": 4,
     "timeout": 2,
-    "ssl_error": 2,
     "unreachable_via_proxy": 2,
+    "ssl_error": 2,
     "http_5xx": 1,
     "robots_disallowed": 1
    }
@@ -3010,9 +3010,9 @@
     "challenge": 14,
     "dns": 4,
     "blocked_403": 3,
-    "http_202": 1,
     "parked": 1,
-    "timeout": 1
+    "timeout": 1,
+    "http_202": 1
    }
   },
   "diocese-of-lincoln": {
@@ -3051,8 +3051,8 @@
     "challenge": 8,
     "not_found": 4,
     "parked": 1,
-    "conn_error": 1,
-    "timeout": 1
+    "timeout": 1,
+    "conn_error": 1
    }
   },
   "diocese-of-honolulu": {
@@ -3077,10 +3077,10 @@
     "unreachable_via_proxy": 4,
     "robots_disallowed": 3,
     "ssl_error": 2,
-    "social_only": 1,
-    "conn_error": 1,
     "dns": 1,
-    "not_found": 1
+    "social_only": 1,
+    "not_found": 1,
+    "conn_error": 1
    }
   },
   "diocese-of-gaylord": {
@@ -3092,10 +3092,10 @@
     "ok": 46,
     "dns": 4,
     "ssl_error": 2,
-    "social_only": 1,
+    "not_found": 1,
     "timeout": 1,
-    "challenge": 1,
-    "not_found": 1
+    "social_only": 1,
+    "challenge": 1
    }
   },
   "diocese-of-lafayette-in-indiana": {
@@ -3107,8 +3107,8 @@
     "challenge": 44,
     "dns": 7,
     "ssl_error": 2,
-    "timeout": 1,
-    "robots_disallowed": 1
+    "robots_disallowed": 1,
+    "timeout": 1
    }
   },
   "diocese-of-salt-lake-city": {
@@ -3121,8 +3121,8 @@
     "dns": 6,
     "challenge": 3,
     "ssl_error": 2,
-    "http_5xx": 1,
-    "parked": 1
+    "parked": 1,
+    "http_5xx": 1
    }
   },
   "diocese-of-marquette": {
@@ -3136,8 +3136,8 @@
     "dns": 6,
     "ssl_error": 3,
     "not_found": 2,
-    "social_only": 1,
-    "conn_error": 1
+    "conn_error": 1,
+    "social_only": 1
    }
   },
   "diocese-of-amarillo": {
@@ -3149,9 +3149,9 @@
     "challenge": 47,
     "unreachable_via_proxy": 2,
     "dns": 1,
+    "ssl_error": 1,
     "not_found": 1,
-    "parked": 1,
-    "ssl_error": 1
+    "parked": 1
    }
   },
   "diocese-of-santa-rosa": {
@@ -3175,12 +3175,12 @@
     "challenge": 20,
     "ok": 15,
     "unreachable_via_proxy": 7,
-    "social_only": 2,
-    "ssl_error": 2,
     "conn_error": 2,
     "not_found": 2,
-    "robots_disallowed": 1,
-    "http_5xx": 1
+    "ssl_error": 2,
+    "social_only": 2,
+    "http_5xx": 1,
+    "robots_disallowed": 1
    }
   },
   "diocese-of-spokane": {
@@ -3191,9 +3191,9 @@
    "by_status": {
     "challenge": 28,
     "ok": 20,
+    "dns": 1,
     "not_found": 1,
-    "ssl_error": 1,
-    "dns": 1
+    "ssl_error": 1
    }
   },
   "diocese-of-colorado-springs": {
@@ -3206,12 +3206,12 @@
     "timeout": 7,
     "unreachable_via_proxy": 6,
     "challenge": 4,
-    "ssl_error": 3,
     "conn_error": 3,
+    "ssl_error": 3,
     "not_found": 2,
-    "dns": 1,
     "parked": 1,
-    "blocked_403": 1
+    "blocked_403": 1,
+    "dns": 1
    }
   },
   "diocese-of-crookston": {
@@ -3225,8 +3225,8 @@
     "not_found": 3,
     "unreachable_via_proxy": 2,
     "conn_error": 2,
-    "parked": 1,
-    "dns": 1
+    "dns": 1,
+    "parked": 1
    }
   },
   "diocese-of-biloxi": {
@@ -3240,8 +3240,8 @@
     "unreachable_via_proxy": 5,
     "dns": 3,
     "parked": 1,
-    "social_only": 1,
-    "not_found": 1
+    "not_found": 1,
+    "social_only": 1
    }
   },
   "diocese-of-jackson": {
@@ -3265,13 +3265,13 @@
    "ok": 29,
    "by_status": {
     "ok": 29,
-    "social_only": 5,
     "dns": 5,
+    "social_only": 5,
     "ssl_error": 4,
     "challenge": 3,
-    "not_found": 1,
     "timeout": 1,
-    "conn_error": 1
+    "conn_error": 1,
+    "not_found": 1
    }
   },
   "diocese-of-san-jose": {
@@ -3281,8 +3281,8 @@
    "ok": 3,
    "by_status": {
     "ok": 3,
-    "challenge": 1,
-    "unreachable_via_proxy": 1
+    "unreachable_via_proxy": 1,
+    "challenge": 1
    }
   },
   "diocese-of-helena": {
@@ -3294,8 +3294,8 @@
     "ok": 30,
     "challenge": 13,
     "ssl_error": 2,
-    "social_only": 1,
-    "dns": 1
+    "dns": 1,
+    "social_only": 1
    }
   },
   "diocese-of-el-paso": {
@@ -3325,12 +3325,12 @@
     "dns": 5,
     "parked": 2,
     "blocked_429": 2,
-    "robots_disallowed": 1,
-    "timeout": 1,
-    "unreachable_via_proxy": 1,
-    "not_found": 1,
     "blocked_403": 1,
-    "conn_error": 1
+    "conn_error": 1,
+    "robots_disallowed": 1,
+    "unreachable_via_proxy": 1,
+    "timeout": 1,
+    "not_found": 1
    }
   },
   "byzantine-catholic-eparchy-of-passaic": {
@@ -3357,8 +3357,8 @@
     "unreachable_via_proxy": 2,
     "ssl_error": 2,
     "parked": 1,
-    "not_found": 1,
-    "robots_disallowed": 1
+    "robots_disallowed": 1,
+    "not_found": 1
    }
   },
   "diocese-of-steubenville": {
@@ -3369,12 +3369,12 @@
    "by_status": {
     "ok": 23,
     "challenge": 10,
-    "timeout": 3,
     "dns": 3,
+    "timeout": 3,
     "social_only": 2,
-    "not_found": 1,
     "http_202": 1,
-    "ssl_error": 1
+    "ssl_error": 1,
+    "not_found": 1
    }
   },
   "diocese-of-springfield-massachusetts": {
@@ -3403,8 +3403,8 @@
     "dns": 6,
     "ssl_error": 5,
     "timeout": 4,
-    "blocked_403": 1,
     "http_5xx": 1,
+    "blocked_403": 1,
     "not_found": 1
    }
   },
@@ -3431,11 +3431,11 @@
     "conn_error": 3,
     "ssl_error": 3,
     "unreachable_via_proxy": 2,
-    "http_5xx": 1,
     "blocked_403": 1,
+    "http_5xx": 1,
+    "timeout": 1,
     "not_found": 1,
     "parked": 1,
-    "timeout": 1,
     "robots_disallowed": 1
    }
   },
@@ -3448,8 +3448,8 @@
     "ok": 14,
     "challenge": 10,
     "wayback": 9,
-    "dns": 2,
     "ssl_error": 2,
+    "dns": 2,
     "social_only": 1,
     "conn_error": 1
    }
@@ -3461,14 +3461,14 @@
    "ok": 29,
    "by_status": {
     "ok": 29,
-    "unreachable_via_proxy": 2,
-    "conn_error": 2,
     "dns": 2,
-    "ssl_error": 2,
     "challenge": 2,
     "timeout": 2,
-    "blocked_429": 1,
-    "http_5xx": 1
+    "conn_error": 2,
+    "unreachable_via_proxy": 2,
+    "ssl_error": 2,
+    "http_5xx": 1,
+    "blocked_429": 1
    }
   },
   "diocese-of-monterey": {
@@ -3505,9 +3505,9 @@
    "by_status": {
     "challenge": 31,
     "dns": 4,
-    "conn_error": 1,
+    "timeout": 1,
     "ok": 1,
-    "timeout": 1
+    "conn_error": 1
    }
   },
   "unassigned-mt": {
@@ -3533,11 +3533,11 @@
    "by_status": {
     "ok": 48,
     "challenge": 47,
-    "robots_disallowed": 1,
-    "dns": 1,
-    "ssl_error": 1,
     "timeout": 1,
-    "not_found": 1
+    "dns": 1,
+    "not_found": 1,
+    "robots_disallowed": 1,
+    "ssl_error": 1
    }
   },
   "diocese-of-laredo": {
@@ -3592,9 +3592,9 @@
     "ssl_error": 3,
     "challenge": 3,
     "dns": 2,
+    "robots_disallowed": 1,
     "not_found": 1,
-    "unreachable_via_proxy": 1,
-    "robots_disallowed": 1
+    "unreachable_via_proxy": 1
    }
   },
   "diocese-of-lexington": {
@@ -3606,10 +3606,10 @@
     "ok": 17,
     "challenge": 11,
     "ssl_error": 3,
-    "dns": 1,
-    "conn_error": 1,
+    "not_found": 1,
     "social_only": 1,
-    "not_found": 1
+    "dns": 1,
+    "conn_error": 1
    }
   },
   "diocese-of-yakima": {
@@ -3662,12 +3662,12 @@
     "challenge": 8,
     "parked": 3,
     "not_found": 2,
-    "blocked_403": 1,
-    "conn_error": 1,
-    "ssl_error": 1,
-    "robots_disallowed": 1,
     "http_4xx": 1,
-    "timeout": 1
+    "timeout": 1,
+    "robots_disallowed": 1,
+    "blocked_403": 1,
+    "ssl_error": 1,
+    "conn_error": 1
    }
   },
   "unassigned-tn": {
@@ -3680,10 +3680,10 @@
     "challenge": 50,
     "ssl_error": 4,
     "timeout": 2,
-    "robots_disallowed": 1,
     "dns": 1,
+    "not_found": 1,
     "unreachable_via_proxy": 1,
-    "not_found": 1
+    "robots_disallowed": 1
    }
   },
   "unassigned-vt": {
@@ -3697,9 +3697,9 @@
     "dns": 4,
     "ssl_error": 2,
     "timeout": 2,
+    "not_found": 1,
     "http_5xx": 1,
-    "blocked_429": 1,
-    "not_found": 1
+    "blocked_429": 1
    }
   },
   "eparchy-of-parma": {
@@ -3722,9 +3722,9 @@
    "ok": 18,
    "by_status": {
     "ok": 18,
-    "challenge": 3,
     "blocked_429": 3,
     "timeout": 3,
+    "challenge": 3,
     "unreachable_via_proxy": 2,
     "social_only": 1
    }
@@ -3739,8 +3739,8 @@
     "challenge": 9,
     "conn_error": 2,
     "unreachable_via_proxy": 1,
-    "dns": 1,
-    "robots_disallowed": 1
+    "robots_disallowed": 1,
+    "dns": 1
    }
   },
   "holy-protection-of-mary-byzantine-catholic-eparchy-of-phoenix": {
@@ -3752,9 +3752,9 @@
     "ok": 23,
     "timeout": 2,
     "http_4xx": 2,
+    "ssl_error": 1,
     "dns": 1,
-    "challenge": 1,
-    "ssl_error": 1
+    "challenge": 1
    }
   },
   "diocese-of-reno": {
@@ -3778,12 +3778,12 @@
     "challenge": 41,
     "ok": 37,
     "dns": 7,
-    "timeout": 3,
     "unreachable_via_proxy": 3,
+    "timeout": 3,
     "ssl_error": 2,
-    "social_only": 1,
-    "not_found": 1,
     "blocked_403": 1,
+    "not_found": 1,
+    "social_only": 1,
     "conn_error": 1
    }
   },
@@ -3796,12 +3796,12 @@
     "ok": 14,
     "challenge": 11,
     "social_only": 4,
-    "blocked_403": 2,
     "dns": 2,
-    "unreachable_via_proxy": 1,
-    "conn_error": 1,
+    "blocked_403": 2,
     "timeout": 1,
-    "ssl_error": 1
+    "ssl_error": 1,
+    "unreachable_via_proxy": 1,
+    "conn_error": 1
    }
   },
   "eparchy-of-st-maron-of-brooklyn": {
@@ -3813,9 +3813,9 @@
     "ok": 22,
     "robots_disallowed": 2,
     "ssl_error": 1,
-    "dns": 1,
+    "social_only": 1,
     "conn_error": 1,
-    "social_only": 1
+    "dns": 1
    }
   },
   "unassigned-ut": {
@@ -3825,14 +3825,14 @@
    "ok": 35,
    "by_status": {
     "ok": 35,
-    "ssl_error": 3,
     "dns": 3,
+    "ssl_error": 3,
     "challenge": 2,
-    "unreachable_via_proxy": 1,
-    "not_found": 1,
+    "conn_error": 1,
     "http_4xx": 1,
+    "not_found": 1,
     "http_5xx": 1,
-    "conn_error": 1
+    "unreachable_via_proxy": 1
    }
   },
   "unassigned-ar": {
@@ -3845,8 +3845,8 @@
     "dns": 7,
     "challenge": 5,
     "timeout": 3,
-    "ssl_error": 1,
-    "http_5xx": 1
+    "http_5xx": 1,
+    "ssl_error": 1
    }
   },
   "unassigned-hi": {
@@ -3873,8 +3873,8 @@
     "ok": 30,
     "challenge": 7,
     "timeout": 2,
-    "robots_disallowed": 1,
-    "conn_error": 1
+    "conn_error": 1,
+    "robots_disallowed": 1
    }
   },
   "diocese-of-lake-charles": {
@@ -3885,8 +3885,8 @@
    "by_status": {
     "ok": 12,
     "challenge": 11,
-    "blocked_403": 1,
     "timeout": 1,
+    "blocked_403": 1,
     "dns": 1
    }
   },
@@ -3916,8 +3916,8 @@
     "timeout": 3,
     "blocked_403": 2,
     "robots_disallowed": 1,
-    "conn_error": 1,
-    "http_4xx": 1
+    "http_4xx": 1,
+    "conn_error": 1
    }
   },
   "unassigned-me": {
@@ -3967,8 +3967,8 @@
     "ok": 23,
     "challenge": 6,
     "dns": 5,
-    "timeout": 2,
     "blocked_403": 2,
+    "timeout": 2,
     "ssl_error": 1
    }
   },
@@ -4013,8 +4013,8 @@
    "by_status": {
     "challenge": 6,
     "ok": 6,
-    "ssl_error": 2,
     "not_found": 2,
+    "ssl_error": 2,
     "social_only": 1,
     "dns": 1
    }
@@ -4027,8 +4027,8 @@
    "by_status": {
     "ok": 14,
     "dns": 6,
-    "ssl_error": 1,
     "http_5xx": 1,
+    "ssl_error": 1,
     "conn_error": 1
    }
   },
@@ -4041,8 +4041,8 @@
     "ok": 27,
     "challenge": 19,
     "dns": 3,
-    "timeout": 1,
-    "conn_error": 1
+    "conn_error": 1,
+    "timeout": 1
    }
   },
   "unassigned-nh": {
@@ -4079,9 +4079,9 @@
    "ok": 6,
    "by_status": {
     "ok": 6,
+    "conn_error": 1,
     "not_html": 1,
-    "ssl_error": 1,
-    "conn_error": 1
+    "ssl_error": 1
    }
   },
   "maronite-eparchy-of-our-lady-of-lebanon": {
@@ -4137,8 +4137,8 @@
     "conn_error": 3,
     "ssl_error": 2,
     "dns": 2,
-    "unreachable_via_proxy": 1,
-    "http_5xx": 1
+    "http_5xx": 1,
+    "unreachable_via_proxy": 1
    }
   },
   "chaldean-eparchy-of-saint-thomas-the-apostle": {
@@ -4167,8 +4167,8 @@
    "ok": 4,
    "by_status": {
     "ok": 4,
-    "not_found": 1,
-    "dns": 1
+    "dns": 1,
+    "not_found": 1
    }
   },
   "armenian-catholic-eparchy-of-our-lady-of-nareg-in-the-usa-canada": {
@@ -4194,8 +4194,8 @@
    "finished": true,
    "ok": 1,
    "by_status": {
-    "ssl_error": 1,
-    "ok": 1
+    "ok": 1,
+    "ssl_error": 1
    }
   }
  },
@@ -4205,5 +4205,5 @@
   "ok": 13292
  },
  "us_parish_pages_discovermass": 20147,
- "updated_at": "2027-01-01T09:40:18+00:00"
+ "updated_at": "2027-01-01T09:40:45+00:00"
 }
